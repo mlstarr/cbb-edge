@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 15:06",
+ "generated": "2026-11-28 18:48",
  "yesterday": {
   "date": "2026-11-27",
   "summary": {
@@ -500,17 +500,43 @@
   ],
   "games": [
    {
-    "away": "Maine Black Bears",
-    "home": "Le Moyne Dolphins",
-    "final": "90-86",
-    "model_margin": 3.2,
-    "model_total": 134.2,
-    "line_spread": 1.5,
-    "line_total": 139.5,
+    "away": "Virginia Cavaliers",
+    "home": "Xavier Musketeers",
+    "final": "83-71",
+    "model_margin": -7.3,
+    "model_total": 153.5,
+    "line_spread": 7.5,
+    "line_total": 156.5,
     "ats": "L",
+    "tot": "W",
+    "err_margin": 4.7,
+    "err_total": -0.5
+   },
+   {
+    "away": "Navy Midshipmen",
+    "home": "Fairfield Stags",
+    "final": "59-75",
+    "model_margin": 1.4,
+    "model_total": 133.4,
+    "line_spread": -4.5,
+    "line_total": 136.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -14.6,
+    "err_total": -0.6
+   },
+   {
+    "away": "Radford Highlanders",
+    "home": "American University Eagles",
+    "final": "62-64",
+    "model_margin": 6.5,
+    "model_total": 147.9,
+    "line_spread": -7.5,
+    "line_total": 145.5,
+    "ats": "W",
     "tot": "L",
-    "err_margin": 7.2,
-    "err_total": -41.8
+    "err_margin": 4.5,
+    "err_total": 21.9
    },
    {
     "away": "UMBC Retrievers",
@@ -617,17 +643,17 @@
     "err_total": 7.6
    },
    {
-    "away": "Navy Midshipmen",
-    "home": "Fairfield Stags",
-    "final": "59-75",
-    "model_margin": 1.4,
-    "model_total": 133.4,
-    "line_spread": -4.5,
-    "line_total": 136.5,
+    "away": "Maine Black Bears",
+    "home": "Le Moyne Dolphins",
+    "final": "90-86",
+    "model_margin": 3.2,
+    "model_total": 134.2,
+    "line_spread": 1.5,
+    "line_total": 139.5,
     "ats": "L",
-    "tot": "W",
-    "err_margin": -14.6,
-    "err_total": -0.6
+    "tot": "L",
+    "err_margin": 7.2,
+    "err_total": -41.8
    },
    {
     "away": "Wake Forest Demon Deacons",
@@ -682,32 +708,6 @@
     "err_total": 11.4
    },
    {
-    "away": "Virginia Cavaliers",
-    "home": "Xavier Musketeers",
-    "final": "83-71",
-    "model_margin": -7.3,
-    "model_total": 153.5,
-    "line_spread": 7.5,
-    "line_total": 156.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 4.7,
-    "err_total": -0.5
-   },
-   {
-    "away": "Radford Highlanders",
-    "home": "American University Eagles",
-    "final": "62-64",
-    "model_margin": 6.5,
-    "model_total": 147.9,
-    "line_spread": -7.5,
-    "line_total": 145.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 4.5,
-    "err_total": 21.9
-   },
-   {
     "away": "Arkansas-Pine Bluff Golden Lions",
     "home": "Missouri Tigers",
     "final": "61-97",
@@ -745,6 +745,19 @@
     "tot": "W",
     "err_margin": -0.4,
     "err_total": 6.3
+   },
+   {
+    "away": "Old Dominion Monarchs",
+    "home": "Virginia Tech Hokies",
+    "final": "61-70",
+    "model_margin": 13.0,
+    "model_total": 153.2,
+    "line_spread": -18.5,
+    "line_total": 144.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 4.0,
+    "err_total": 22.2
    },
    {
     "away": "Western Kentucky Hilltoppers",
@@ -825,45 +838,6 @@
     "err_total": 0.9
    },
    {
-    "away": "Old Dominion Monarchs",
-    "home": "Virginia Tech Hokies",
-    "final": "61-70",
-    "model_margin": 13.0,
-    "model_total": 153.2,
-    "line_spread": -18.5,
-    "line_total": 144.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 4.0,
-    "err_total": 22.2
-   },
-   {
-    "away": "Idaho Vandals",
-    "home": "Washington State Cougars",
-    "final": "61-69",
-    "model_margin": 10.8,
-    "model_total": 153.8,
-    "line_spread": -11.5,
-    "line_total": 148.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 2.8,
-    "err_total": 23.8
-   },
-   {
-    "away": "Missouri State Bears",
-    "home": "Oral Roberts Golden Eagles",
-    "final": "66-72",
-    "model_margin": -0.4,
-    "model_total": 145.6,
-    "line_spread": -4.5,
-    "line_total": 142.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -6.4,
-    "err_total": 7.6
-   },
-   {
     "away": "Tennessee Volunteers",
     "home": "Louisville Cardinals",
     "final": "64-84",
@@ -903,6 +877,19 @@
     "err_total": -1.3
    },
    {
+    "away": "Missouri State Bears",
+    "home": "Oral Roberts Golden Eagles",
+    "final": "66-72",
+    "model_margin": -0.4,
+    "model_total": 145.6,
+    "line_spread": -4.5,
+    "line_total": 142.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -6.4,
+    "err_total": 7.6
+   },
+   {
     "away": "North Dakota State Bison",
     "home": "North Texas Mean Green",
     "final": "73-75",
@@ -914,6 +901,19 @@
     "tot": "L",
     "err_margin": 3.9,
     "err_total": -6.6
+   },
+   {
+    "away": "Idaho Vandals",
+    "home": "Washington State Cougars",
+    "final": "61-69",
+    "model_margin": 10.8,
+    "model_total": 153.8,
+    "line_spread": -11.5,
+    "line_total": 148.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 2.8,
+    "err_total": 23.8
    },
    {
     "away": "Pacific Tigers",
@@ -994,6 +994,19 @@
     "err_total": 26.6
    },
    {
+    "away": "Texas Tech Red Raiders",
+    "home": "San Diego State Aztecs",
+    "final": "75-78",
+    "model_margin": -3.6,
+    "model_total": 137.3,
+    "line_spread": -8.5,
+    "line_total": 141.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -6.6,
+    "err_total": -15.7
+   },
+   {
     "away": "Creighton Bluejays",
     "home": "Gonzaga Bulldogs",
     "final": "97-89",
@@ -1018,19 +1031,6 @@
     "tot": "W",
     "err_margin": 3.3,
     "err_total": 0.5
-   },
-   {
-    "away": "Texas Tech Red Raiders",
-    "home": "San Diego State Aztecs",
-    "final": "75-78",
-    "model_margin": -3.6,
-    "model_total": 137.3,
-    "line_spread": -8.5,
-    "line_total": 141.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -6.6,
-    "err_total": -15.7
    },
    {
     "away": "Oregon Ducks",
@@ -1502,8 +1502,8 @@
      "pnl": -1.0,
      "legs": [
       "Under 158.5 (Boise/Nebraska) L",
-      "Over 145.5 (Cleveland/Alabama) W",
-      "Saint Louis Billikens -6.5 L"
+      "Saint Louis Billikens -6.5 L",
+      "Over 145.5 (Cleveland/Alabama) W"
      ]
     },
     "lotto": {
@@ -1512,8 +1512,8 @@
      "pnl": -0.25,
      "legs": [
       "Under 158.5 (Boise/Nebraska) L",
-      "Over 145.5 (Cleveland/Alabama) W",
       "Saint Louis Billikens -6.5 L",
+      "Over 145.5 (Cleveland/Alabama) W",
       "New Haven Chargers +24.5 L",
       "Over 153.5 (Cal/North) L",
       "Rhode Island Rams -7.5 L",
@@ -1529,9 +1529,9 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Florida A&M Rattlers +19.5 L",
+      "Prairie View A&M Panthers +33.5 W",
       "UMBC Retrievers +2.5 W",
-      "Prairie View A&M Panthers +33.5 W"
+      "Florida A&M Rattlers +19.5 L"
      ]
     },
     "lotto": {
@@ -1539,9 +1539,9 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Florida A&M Rattlers +19.5 L",
-      "UMBC Retrievers +2.5 W",
       "Prairie View A&M Panthers +33.5 W",
+      "UMBC Retrievers +2.5 W",
+      "Florida A&M Rattlers +19.5 L",
       "Grambling Tigers +28.5 L",
       "Tulsa Golden Hurricane -5.5 L",
       "Central Arkansas Bears +18.5 L",
@@ -1570,8 +1570,8 @@
       "Hofstra Pride +11.5 L",
       "Old Dominion Monarchs +26.5 W",
       "Georgia Southern Eagles +1.5 L",
-      "Maryland Eastern Shore Hawks +30.5 L",
       "Rider Broncs +41.5 L",
+      "Maryland Eastern Shore Hawks +30.5 L",
       "Under 179.5 (Kennesaw/Alabama) L",
       "Nicholls Colonels +27.5 L",
       "Under 153.5 (Lindenwood/Northern) L"
@@ -1582,12 +1582,12 @@
     "date": "2026-11-18",
     "small": {
      "k": 3,
-     "result": "L",
-     "pnl": -1.0,
+     "result": "W",
+     "pnl": 5.96,
      "legs": [
       "UL Monroe Warhawks +37.5 W",
-      "Over 155.5 (Cornell/Syracuse) W",
-      "Northern Colorado Bears +28.5 L"
+      "Campbell Fighting Camels +20.5 W",
+      "Over 155.5 (Cornell/Syracuse) W"
      ]
     },
     "lotto": {
@@ -1596,11 +1596,11 @@
      "pnl": -0.25,
      "legs": [
       "UL Monroe Warhawks +37.5 W",
+      "Campbell Fighting Camels +20.5 W",
       "Over 155.5 (Cornell/Syracuse) W",
       "Northern Colorado Bears +28.5 L",
-      "Campbell Fighting Camels +20.5 W",
-      "UNC Asheville Bulldogs +3.5 L",
       "LSU New Orleans Privateers +35.5 L",
+      "UNC Asheville Bulldogs +3.5 L",
       "Youngstown State Penguins +28.5 L",
       "Over 137.5 (Washington/Hawai'i) W"
      ]
@@ -1642,8 +1642,8 @@
      "pnl": -1.0,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Under 131.5 (North/App) L",
-      "Loyola Maryland Greyhounds +41.5 L"
+      "Loyola Maryland Greyhounds +41.5 L",
+      "Under 131.5 (North/App) L"
      ]
     },
     "lotto": {
@@ -1652,8 +1652,8 @@
      "pnl": -0.25,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Under 131.5 (North/App) L",
       "Loyola Maryland Greyhounds +41.5 L",
+      "Under 131.5 (North/App) L",
       "Over 139.5 (Western/UAlbany) L",
       "Over 147.5 (South/SMU) W",
       "Monmouth Hawks +3.5 L",
@@ -1861,8 +1861,8 @@
   ],
   "small": {
    "n": 14,
-   "hit": 0,
-   "units": -14.0
+   "hit": 1,
+   "units": -7.04
   },
   "lotto": {
    "n": 14,
