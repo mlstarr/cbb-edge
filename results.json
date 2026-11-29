@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 18:48",
+ "generated": "2026-11-29 00:50",
  "yesterday": {
   "date": "2026-11-27",
   "summary": {
@@ -479,16 +479,6 @@
    },
    {
     "date": "2026-11-27",
-    "game": "Pacific Tigers @ UC Davis Aggies",
-    "final": "78-61",
-    "kind": "Spread",
-    "pick": "UC Davis Aggies +6.5",
-    "edge": 3.0,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-27",
     "game": "Charleston Southern Buccaneers @ East Tennessee State Buccaneers",
     "final": "76-67",
     "kind": "Spread",
@@ -496,22 +486,19 @@
     "edge": 3.0,
     "result": "L",
     "units": -1.0
+   },
+   {
+    "date": "2026-11-27",
+    "game": "Pacific Tigers @ UC Davis Aggies",
+    "final": "78-61",
+    "kind": "Spread",
+    "pick": "UC Davis Aggies +6.5",
+    "edge": 3.0,
+    "result": "L",
+    "units": -1.0
    }
   ],
   "games": [
-   {
-    "away": "Virginia Cavaliers",
-    "home": "Xavier Musketeers",
-    "final": "83-71",
-    "model_margin": -7.3,
-    "model_total": 153.5,
-    "line_spread": 7.5,
-    "line_total": 156.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 4.7,
-    "err_total": -0.5
-   },
    {
     "away": "Navy Midshipmen",
     "home": "Fairfield Stags",
@@ -825,6 +812,19 @@
     "err_total": 37.0
    },
    {
+    "away": "Virginia Cavaliers",
+    "home": "Xavier Musketeers",
+    "final": "83-71",
+    "model_margin": -7.3,
+    "model_total": 153.5,
+    "line_spread": 7.5,
+    "line_total": 156.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 4.7,
+    "err_total": -0.5
+   },
+   {
     "away": "Marquette Golden Eagles",
     "home": "Texas A&M Aggies",
     "final": "76-78",
@@ -877,19 +877,6 @@
     "err_total": -1.3
    },
    {
-    "away": "Missouri State Bears",
-    "home": "Oral Roberts Golden Eagles",
-    "final": "66-72",
-    "model_margin": -0.4,
-    "model_total": 145.6,
-    "line_spread": -4.5,
-    "line_total": 142.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -6.4,
-    "err_total": 7.6
-   },
-   {
     "away": "North Dakota State Bison",
     "home": "North Texas Mean Green",
     "final": "73-75",
@@ -901,6 +888,19 @@
     "tot": "L",
     "err_margin": 3.9,
     "err_total": -6.6
+   },
+   {
+    "away": "Missouri State Bears",
+    "home": "Oral Roberts Golden Eagles",
+    "final": "66-72",
+    "model_margin": -0.4,
+    "model_total": 145.6,
+    "line_spread": -4.5,
+    "line_total": 142.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -6.4,
+    "err_total": 7.6
    },
    {
     "away": "Idaho Vandals",
@@ -916,17 +916,17 @@
     "err_total": 23.8
    },
    {
-    "away": "Pacific Tigers",
-    "home": "UC Davis Aggies",
-    "final": "78-61",
-    "model_margin": -3.5,
-    "model_total": 136.5,
-    "line_spread": 6.5,
-    "line_total": 137.5,
-    "ats": "L",
+    "away": "Oakland Golden Grizzlies",
+    "home": "Houston Cougars",
+    "final": "46-77",
+    "model_margin": 35.2,
+    "model_total": 149.6,
+    "line_spread": -36.5,
+    "line_total": 143.5,
+    "ats": "W",
     "tot": "L",
-    "err_margin": 13.5,
-    "err_total": -2.5
+    "err_margin": 4.2,
+    "err_total": 26.6
    },
    {
     "away": "UCF Knights",
@@ -981,30 +981,17 @@
     "err_total": -2.9
    },
    {
-    "away": "Oakland Golden Grizzlies",
-    "home": "Houston Cougars",
-    "final": "46-77",
-    "model_margin": 35.2,
-    "model_total": 149.6,
-    "line_spread": -36.5,
-    "line_total": 143.5,
-    "ats": "W",
+    "away": "Pacific Tigers",
+    "home": "UC Davis Aggies",
+    "final": "78-61",
+    "model_margin": -3.5,
+    "model_total": 136.5,
+    "line_spread": 6.5,
+    "line_total": 137.5,
+    "ats": "L",
     "tot": "L",
-    "err_margin": 4.2,
-    "err_total": 26.6
-   },
-   {
-    "away": "Texas Tech Red Raiders",
-    "home": "San Diego State Aztecs",
-    "final": "75-78",
-    "model_margin": -3.6,
-    "model_total": 137.3,
-    "line_spread": -8.5,
-    "line_total": 141.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -6.6,
-    "err_total": -15.7
+    "err_margin": 13.5,
+    "err_total": -2.5
    },
    {
     "away": "Creighton Bluejays",
@@ -1033,17 +1020,17 @@
     "err_total": 0.5
    },
    {
-    "away": "Oregon Ducks",
-    "home": "Maryland Terrapins",
-    "final": "73-88",
-    "model_margin": -0.6,
-    "model_total": 149.3,
-    "line_spread": null,
-    "line_total": null,
-    "ats": "",
-    "tot": "",
-    "err_margin": -15.6,
-    "err_total": -11.7
+    "away": "Texas Tech Red Raiders",
+    "home": "San Diego State Aztecs",
+    "final": "75-78",
+    "model_margin": -3.6,
+    "model_total": 137.3,
+    "line_spread": -8.5,
+    "line_total": 141.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -6.6,
+    "err_total": -15.7
    },
    {
     "away": "TCU Horned Frogs",
@@ -1070,6 +1057,19 @@
     "tot": "",
     "err_margin": -0.2,
     "err_total": 14.6
+   },
+   {
+    "away": "Oregon Ducks",
+    "home": "Maryland Terrapins",
+    "final": "73-88",
+    "model_margin": -0.6,
+    "model_total": 149.3,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -15.6,
+    "err_total": -11.7
    },
    {
     "away": "St. John's Red Storm",
