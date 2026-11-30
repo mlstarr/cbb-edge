@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 15:07:04.324171",
+ "generated": "2026-11-29 19:22:35.636094",
  "data_through": "2026-11-28",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -1214,7 +1214,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -22.5,
+   "line_spread": -23.5,
    "line_total": 142.5
   },
   {
@@ -1253,7 +1253,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": -10.5,
-   "line_total": 155.5
+   "line_total": 156.5
   },
   {
    "game_id": "401925881",
@@ -1293,8 +1293,8 @@
     "Daivion Traylor (29 mpg, auto 50%)",
     "Davee Flowers (18 mpg, auto 50%)"
    ],
-   "line_spread": -14.5,
-   "line_total": 134.5
+   "line_spread": -13.5,
+   "line_total": 135.5
   },
   {
    "game_id": "401919737",
@@ -1357,7 +1357,7 @@
    "out_away": [
     "Clayton Jewell (19 mpg, auto 50%)"
    ],
-   "line_spread": -20.5,
+   "line_spread": -19.5,
    "line_total": 150.5
   },
   {
@@ -1378,8 +1378,8 @@
    "out_away": [
     "Ralph Martino Jr. (20 mpg, auto 50%)"
    ],
-   "line_spread": -24.5,
-   "line_total": 153.5
+   "line_spread": -25.5,
+   "line_total": 154.5
   },
   {
    "game_id": "401925633",
@@ -1419,8 +1419,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -2.5,
-   "line_total": 136.5
+   "line_spread": -3.5,
+   "line_total": 137.5
   },
   {
    "game_id": "401920687",
@@ -1463,8 +1463,8 @@
    "out_away": [
     "Max Garcia-Plata (18 mpg, auto 50%)"
    ],
-   "line_spread": -30.5,
-   "line_total": 152.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401925898",
@@ -1487,8 +1487,8 @@
    "out_away": [
     "J.C. Riley Jr. (17 mpg, auto 50%)"
    ],
-   "line_spread": -22.5,
-   "line_total": 144.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401925830",
@@ -1506,8 +1506,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -1.5,
-   "line_total": 141.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401929182",
@@ -1529,8 +1529,8 @@
    "out_away": [
     "Kalen Garry (26 mpg, auto 50%)"
    ],
-   "line_spread": -1.5,
-   "line_total": 150.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401916320",
@@ -1551,8 +1551,8 @@
     "Devyn Martin (22 mpg, auto 50%)",
     "Kennedy Okpara (17 mpg, auto 50%)"
    ],
-   "line_spread": -25.5,
-   "line_total": 162.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401925067",
