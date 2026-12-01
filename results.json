@@ -1,92 +1,75 @@
 {
- "generated": "2026-12-01 02:42",
+ "generated": "2026-12-01 09:26",
  "yesterday": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "summary": {
-   "games": 45,
-   "with_lines": 45,
+   "games": 10,
+   "with_lines": 9,
    "spread_all": {
-    "w": 25,
-    "l": 20,
+    "w": 7,
+    "l": 2,
     "p": 0,
-    "units": 2.73,
-    "pct": 0.556
+    "units": 4.36,
+    "pct": 0.778
    },
    "spread_edge": {
-    "w": 7,
-    "l": 10,
+    "w": 3,
+    "l": 1,
     "p": 0,
-    "units": -3.64,
-    "pct": 0.412
+    "units": 1.73,
+    "pct": 0.75
    },
    "total_all": {
-    "w": 19,
-    "l": 26,
+    "w": 6,
+    "l": 3,
     "p": 0,
-    "units": -8.73,
-    "pct": 0.422
+    "units": 2.45,
+    "pct": 0.667
    },
    "total_edge": {
-    "w": 5,
-    "l": 9,
+    "w": 4,
+    "l": 1,
     "p": 0,
-    "units": -4.45,
-    "pct": 0.357
+    "units": 2.64,
+    "pct": 0.8
    },
    "buckets": [
     {
      "bucket": "0-2",
      "spread": {
-      "w": 12,
-      "l": 8,
+      "w": 2,
+      "l": 1,
       "p": 0,
-      "units": 2.91,
-      "pct": 0.6
+      "units": 0.82,
+      "pct": 0.667
      },
      "total": {
-      "w": 11,
-      "l": 8,
+      "w": 1,
+      "l": 2,
       "p": 0,
-      "units": 2.0,
-      "pct": 0.579
+      "units": -1.09,
+      "pct": 0.333
      }
     },
     {
      "bucket": "2-4",
      "spread": {
-      "w": 10,
-      "l": 5,
+      "w": 3,
+      "l": 0,
       "p": 0,
-      "units": 4.09,
-      "pct": 0.667
+      "units": 2.73,
+      "pct": 1.0
      },
      "total": {
-      "w": 3,
-      "l": 9,
+      "w": 1,
+      "l": 0,
       "p": 0,
-      "units": -6.27,
-      "pct": 0.25
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
      "bucket": "4-6",
-     "spread": {
-      "w": 2,
-      "l": 6,
-      "p": 0,
-      "units": -4.18,
-      "pct": 0.25
-     },
-     "total": {
-      "w": 4,
-      "l": 5,
-      "p": 0,
-      "units": -1.36,
-      "pct": 0.444
-     }
-    },
-    {
-     "bucket": "6-10",
      "spread": {
       "w": 1,
       "l": 1,
@@ -95,11 +78,28 @@
       "pct": 0.5
      },
      "total": {
-      "w": 1,
-      "l": 4,
+      "w": 2,
+      "l": 0,
       "p": 0,
-      "units": -3.09,
-      "pct": 0.2
+      "units": 1.82,
+      "pct": 1.0
+     }
+    },
+    {
+     "bucket": "6-10",
+     "spread": {
+      "w": 1,
+      "l": 0,
+      "p": 0,
+      "units": 0.91,
+      "pct": 1.0
+     },
+     "total": {
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "units": 0.82,
+      "pct": 0.667
      }
     },
     {
@@ -122,1028 +122,353 @@
    ],
    "curve": [
     {
-     "date": "2026-11-29",
-     "spread": -3.64,
-     "total": -4.45
+     "date": "2026-11-30",
+     "spread": 1.73,
+     "total": 2.64
     }
    ],
    "cum": [
     {
-     "date": "2026-11-29",
-     "sw": 7,
-     "sl": 10,
-     "tw": 5,
-     "tl": 9,
-     "asw": 25,
-     "asl": 20,
-     "atw": 19,
-     "atl": 26
+     "date": "2026-11-30",
+     "sw": 3,
+     "sl": 1,
+     "tw": 4,
+     "tl": 1,
+     "asw": 7,
+     "asl": 2,
+     "atw": 6,
+     "atl": 3
     }
    ],
-   "mae_margin": 9.04,
-   "mae_total": 15.87,
-   "bias_margin": -0.03,
-   "bias_total": -3.13,
-   "su": 0.8
+   "mae_margin": 7.36,
+   "mae_total": 14.02,
+   "bias_margin": 2.72,
+   "bias_total": -0.96,
+   "su": 1.0
   },
   "plays": [
    {
-    "date": "2026-11-29",
-    "game": "Quinnipiac Bobcats @ Yale Bulldogs",
-    "final": "56-63",
+    "date": "2026-11-30",
+    "game": "Florida A&M Rattlers @ Kennesaw State Owls",
+    "final": "54-70",
     "kind": "Total",
-    "pick": "Over 140.5",
-    "edge": 8.0,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Grambling Tigers @ Southern Miss Golden Eagles",
-    "final": "70-59",
-    "kind": "Total",
-    "pick": "Over 151.5",
-    "edge": 7.3,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Nicholls Colonels @ Texas State Bobcats",
-    "final": "61-82",
-    "kind": "Spread",
-    "pick": "Nicholls Colonels +20.5",
-    "edge": 7.0,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Rice Owls @ Arkansas State Red Wolves",
-    "final": "115-118",
-    "kind": "Total",
-    "pick": "Under 170.5",
-    "edge": 6.6,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Merrimack Warriors @ Colgate Raiders",
-    "final": "54-61",
-    "kind": "Total",
-    "pick": "Over 128.5",
-    "edge": 6.5,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "West Florida Argonauts @ Florida State Seminoles",
-    "final": "72-93",
-    "kind": "Spread",
-    "pick": "West Florida Argonauts +27.5",
-    "edge": 6.4,
+    "pick": "Under 156.5",
+    "edge": 6.9,
     "result": "W",
     "units": 0.91
    },
    {
-    "date": "2026-11-29",
-    "game": "Florida Gulf Coast Eagles @ LSU New Orleans Privateers",
-    "final": "95-86",
+    "date": "2026-11-30",
+    "game": "Chicago State Cougars @ Evansville Purple Aces",
+    "final": "81-85",
+    "kind": "Total",
+    "pick": "Over 132.5",
+    "edge": 6.9,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Montana Grizzlies @ Arizona State Sun Devils",
+    "final": "57-72",
+    "kind": "Spread",
+    "pick": "Montana Grizzlies +23.5",
+    "edge": 6.1,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Montana Grizzlies @ Arizona State Sun Devils",
+    "final": "57-72",
+    "kind": "Total",
+    "pick": "Over 142.5",
+    "edge": 6.1,
+    "result": "L",
+    "units": -1.0
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Washington State Cougars @ Murray State Racers",
+    "final": "72-76",
+    "kind": "Spread",
+    "pick": "Washington State Cougars +10.5",
+    "edge": 5.5,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Rider Broncs @ UConn Huskies",
+    "final": "49-103",
+    "kind": "Spread",
+    "pick": "Rider Broncs +44.5",
+    "edge": 5.1,
+    "result": "L",
+    "units": -1.0
+   },
+   {
+    "date": "2026-11-30",
+    "game": "Montana State Bobcats @ South Dakota Coyotes",
+    "final": "84-72",
     "kind": "Total",
     "pick": "Over 146.5",
-    "edge": 6.2,
+    "edge": 5.1,
     "result": "W",
     "units": 0.91
    },
    {
-    "date": "2026-11-29",
-    "game": "Tennessee State Tigers @ Oklahoma State Cowboys",
-    "final": "71-85",
+    "date": "2026-11-30",
+    "game": "Western Illinois Leathernecks @ Houston Christian Huskies",
+    "final": "65-80",
     "kind": "Total",
-    "pick": "Under 172.5",
-    "edge": 5.9,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Queens University Royals @ Houston Cougars",
-    "final": "60-95",
-    "kind": "Total",
-    "pick": "Over 155.5",
-    "edge": 5.8,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Dartmouth Big Green @ App State Mountaineers",
-    "final": "84-85",
-    "kind": "Spread",
-    "pick": "App State Mountaineers -9.5",
-    "edge": 5.8,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "North Dakota Fighting Hawks @ Green Bay Phoenix",
-    "final": "75-67",
-    "kind": "Total",
-    "pick": "Over 148.5",
-    "edge": 5.6,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Vermont Catamounts @ Hofstra Pride",
-    "final": "64-82",
-    "kind": "Total",
-    "pick": "Over 131.5",
-    "edge": 5.0,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Norfolk State Spartans @ Washington Huskies",
-    "final": "59-68",
-    "kind": "Total",
-    "pick": "Over 144.5",
-    "edge": 5.0,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Tarleton State Texans @ Texas Southern Tigers",
-    "final": "76-55",
-    "kind": "Spread",
-    "pick": "Texas Southern Tigers +6.5",
-    "edge": 4.9,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Radford Highlanders @ UMass Lowell River Hawks",
-    "final": "76-69",
-    "kind": "Total",
-    "pick": "Over 141.5",
-    "edge": 4.9,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Incarnate Word Cardinals @ Grand Canyon Lopes",
-    "final": "71-91",
-    "kind": "Spread",
-    "pick": "Incarnate Word Cardinals +30.5",
-    "edge": 4.9,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Vermont Catamounts @ Hofstra Pride",
-    "final": "64-82",
-    "kind": "Spread",
-    "pick": "Hofstra Pride -1.5",
-    "edge": 4.8,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Utah State Aggies @ New Mexico Lobos",
-    "final": "71-77",
-    "kind": "Spread",
-    "pick": "Utah State Aggies -1.5",
-    "edge": 4.5,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "North Dakota State Bison @ Boise State Broncos",
-    "final": "73-97",
-    "kind": "Total",
-    "pick": "Over 154.5",
-    "edge": 4.4,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Quinnipiac Bobcats @ Yale Bulldogs",
-    "final": "56-63",
-    "kind": "Spread",
-    "pick": "Yale Bulldogs -9.5",
-    "edge": 4.4,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Central Connecticut Blue Devils @ Fairfield Stags",
-    "final": "46-71",
-    "kind": "Total",
-    "pick": "Over 133.5",
-    "edge": 4.4,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Maryland Eastern Shore Hawks @ Longwood Lancers",
-    "final": "68-86",
-    "kind": "Spread",
-    "pick": "Maryland Eastern Shore Hawks +14.5",
-    "edge": 4.4,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "New Hampshire Wildcats @ Holy Cross Crusaders",
-    "final": "70-64",
-    "kind": "Spread",
-    "pick": "Holy Cross Crusaders +4.5",
+    "pick": "Over 135.5",
     "edge": 4.3,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Lipscomb Bisons @ Ohio State Buckeyes",
-    "final": "71-93",
-    "kind": "Total",
-    "pick": "Under 162.5",
-    "edge": 4.3,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Central Connecticut Blue Devils @ Fairfield Stags",
-    "final": "46-71",
-    "kind": "Spread",
-    "pick": "Central Connecticut Blue Devils +8.5",
-    "edge": 3.9,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "IU Indianapolis Jaguars @ Tulsa Golden Hurricane",
-    "final": "62-93",
-    "kind": "Spread",
-    "pick": "Tulsa Golden Hurricane -12.5",
-    "edge": 3.6,
     "result": "W",
     "units": 0.91
    },
    {
-    "date": "2026-11-29",
-    "game": "Drake Bulldogs @ North Texas Mean Green",
-    "final": "62-47",
+    "date": "2026-11-30",
+    "game": "Montana State Bobcats @ South Dakota Coyotes",
+    "final": "84-72",
     "kind": "Spread",
-    "pick": "North Texas Mean Green -1.5",
-    "edge": 3.5,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Howard Bison @ Charleston Cougars",
-    "final": "78-86",
-    "kind": "Spread",
-    "pick": "Howard Bison +8.5",
-    "edge": 3.3,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "Lipscomb Bisons @ Ohio State Buckeyes",
-    "final": "71-93",
-    "kind": "Spread",
-    "pick": "Lipscomb Bisons +25.5",
-    "edge": 3.3,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-11-29",
-    "game": "UL Monroe Warhawks @ Tulane Green Wave",
-    "final": "68-88",
-    "kind": "Spread",
-    "pick": "UL Monroe Warhawks +10.5",
+    "pick": "Montana State Bobcats -4.5",
     "edge": 3.2,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-11-29",
-    "game": "North Dakota Fighting Hawks @ Green Bay Phoenix",
-    "final": "75-67",
-    "kind": "Spread",
-    "pick": "North Dakota Fighting Hawks +9.5",
-    "edge": 3.0,
     "result": "W",
     "units": 0.91
    }
   ],
   "games": [
    {
-    "away": "Nicholls Colonels",
-    "home": "Texas State Bobcats",
-    "final": "61-82",
-    "model_margin": 13.5,
-    "model_total": 141.9,
-    "line_spread": -20.5,
-    "line_total": 142.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -7.5,
-    "err_total": -1.1
-   },
-   {
-    "away": "Florida Gulf Coast Eagles",
-    "home": "LSU New Orleans Privateers",
-    "final": "95-86",
-    "model_margin": -2.5,
-    "model_total": 152.7,
-    "line_spread": 1.5,
-    "line_total": 146.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 6.5,
-    "err_total": -28.3
-   },
-   {
-    "away": "Queens University Royals",
-    "home": "Houston Cougars",
-    "final": "60-95",
-    "model_margin": 33.9,
-    "model_total": 161.3,
-    "line_spread": -36.5,
-    "line_total": 155.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -1.1,
-    "err_total": 6.3
-   },
-   {
-    "away": "Morehead State Eagles",
-    "home": "East Tennessee State Buccaneers",
-    "final": "77-81",
-    "model_margin": 13.6,
-    "model_total": 136.4,
-    "line_spread": -13.5,
+    "away": "Rider Broncs",
+    "home": "UConn Huskies",
+    "final": "49-103",
+    "model_margin": 39.4,
+    "model_total": 137.4,
+    "line_spread": -44.5,
     "line_total": 138.5,
     "ats": "L",
     "tot": "L",
-    "err_margin": 9.6,
-    "err_total": -21.6
+    "err_margin": -14.6,
+    "err_total": -14.6
    },
    {
-    "away": "Grambling Tigers",
-    "home": "Southern Miss Golden Eagles",
-    "final": "70-59",
-    "model_margin": 8.8,
-    "model_total": 158.8,
-    "line_spread": -8.5,
-    "line_total": 151.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 19.8,
-    "err_total": 29.8
-   },
-   {
-    "away": "UTSA Roadrunners",
-    "home": "SIU Edwardsville Cougars",
-    "final": "65-81",
-    "model_margin": 2.9,
-    "model_total": 142.4,
-    "line_spread": -1.5,
-    "line_total": 143.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -13.1,
-    "err_total": -3.6
-   },
-   {
-    "away": "North Dakota State Bison",
-    "home": "Boise State Broncos",
-    "final": "73-97",
-    "model_margin": 12.9,
-    "model_total": 158.9,
-    "line_spread": -10.5,
-    "line_total": 154.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -11.1,
-    "err_total": -11.1
-   },
-   {
-    "away": "Iona Gaels",
-    "home": "Bryant Bulldogs",
-    "final": "72-83",
-    "model_margin": 0.6,
-    "model_total": 129.8,
-    "line_spread": -1.5,
-    "line_total": 126.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -10.4,
-    "err_total": -25.2
-   },
-   {
-    "away": "William & Mary Tribe",
-    "home": "James Madison Dukes",
-    "final": "86-90",
-    "model_margin": 6.7,
-    "model_total": 160.8,
-    "line_spread": -6.5,
-    "line_total": 159.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 2.7,
-    "err_total": -15.2
-   },
-   {
-    "away": "Tarleton State Texans",
-    "home": "Texas Southern Tigers",
-    "final": "76-55",
-    "model_margin": -1.6,
-    "model_total": 155.8,
-    "line_spread": 6.5,
-    "line_total": 152.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 19.4,
-    "err_total": 24.8
-   },
-   {
-    "away": "Portland Pilots",
-    "home": "Stanford Cardinal",
-    "final": "60-81",
-    "model_margin": 16.6,
-    "model_total": 150.4,
-    "line_spread": -16.5,
-    "line_total": 146.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -4.4,
-    "err_total": 9.4
-   },
-   {
-    "away": "Hampton Pirates",
-    "home": "American University Eagles",
-    "final": "61-78",
-    "model_margin": 9.9,
-    "model_total": 135.1,
-    "line_spread": -8.5,
-    "line_total": 134.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -7.1,
-    "err_total": -3.9
-   },
-   {
-    "away": "Quinnipiac Bobcats",
-    "home": "Yale Bulldogs",
-    "final": "56-63",
-    "model_margin": 13.9,
-    "model_total": 148.5,
-    "line_spread": -9.5,
-    "line_total": 140.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 6.9,
-    "err_total": 29.5
-   },
-   {
-    "away": "Western Carolina Catamounts",
-    "home": "Charlotte 49ers",
-    "final": "77-84",
-    "model_margin": 10.5,
-    "model_total": 147.0,
-    "line_spread": -11.5,
-    "line_total": 146.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 3.5,
-    "err_total": -14.0
-   },
-   {
-    "away": "Merrimack Warriors",
-    "home": "Colgate Raiders",
-    "final": "54-61",
-    "model_margin": 3.4,
-    "model_total": 135.0,
-    "line_spread": -1.5,
-    "line_total": 128.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -3.6,
-    "err_total": 20.0
-   },
-   {
-    "away": "Niagara Purple Eagles",
-    "home": "Maine Black Bears",
-    "final": "89-80",
-    "model_margin": 4.3,
-    "model_total": 133.2,
-    "line_spread": -2.5,
+    "away": "Binghamton Bearcats",
+    "home": "Fairleigh Dickinson Knights",
+    "final": "70-76",
+    "model_margin": 3.3,
+    "model_total": 139.3,
+    "line_spread": -3.5,
     "line_total": 136.5,
     "ats": "L",
-    "tot": "L",
-    "err_margin": 13.3,
-    "err_total": -35.8
-   },
-   {
-    "away": "Dartmouth Big Green",
-    "home": "App State Mountaineers",
-    "final": "84-85",
-    "model_margin": 15.3,
-    "model_total": 139.7,
-    "line_spread": -9.5,
-    "line_total": 138.5,
-    "ats": "L",
     "tot": "W",
-    "err_margin": 14.3,
-    "err_total": -29.3
+    "err_margin": -2.7,
+    "err_total": -6.7
    },
    {
-    "away": "Radford Highlanders",
-    "home": "UMass Lowell River Hawks",
-    "final": "76-69",
-    "model_margin": -0.6,
-    "model_total": 146.4,
-    "line_spread": -1.5,
-    "line_total": 141.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 6.4,
-    "err_total": 1.4
-   },
-   {
-    "away": "Loyola Chicago Ramblers",
-    "home": "Massachusetts Minutemen",
-    "final": "62-66",
-    "model_margin": -0.9,
-    "model_total": 145.7,
-    "line_spread": 1.5,
-    "line_total": 144.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -4.9,
-    "err_total": 17.7
-   },
-   {
-    "away": "Memphis Tigers",
-    "home": "Dayton Flyers",
-    "final": "70-78",
-    "model_margin": -5.1,
-    "model_total": 154.5,
-    "line_spread": 6.5,
-    "line_total": 152.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -13.1,
-    "err_total": 6.5
-   },
-   {
-    "away": "Canisius Golden Griffins",
-    "home": "UIC Flames",
-    "final": "66-83",
-    "model_margin": 21.4,
-    "model_total": 134.6,
-    "line_spread": -22.5,
-    "line_total": 137.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 4.4,
-    "err_total": -14.4
-   },
-   {
-    "away": "West Georgia Wolves",
-    "home": "South Carolina Upstate Spartans",
-    "final": "72-82",
-    "model_margin": -0.9,
-    "model_total": 148.4,
-    "line_spread": -1.5,
-    "line_total": 149.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -10.9,
-    "err_total": -5.6
-   },
-   {
-    "away": "UL Monroe Warhawks",
-    "home": "Tulane Green Wave",
-    "final": "68-88",
-    "model_margin": 7.3,
-    "model_total": 152.3,
-    "line_spread": -10.5,
-    "line_total": 151.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -12.7,
-    "err_total": -3.7
-   },
-   {
-    "away": "NJIT Highlanders",
-    "home": "Sacred Heart Pioneers",
-    "final": "103-108",
-    "model_margin": 7.9,
-    "model_total": 151.5,
-    "line_spread": -7.5,
-    "line_total": 149.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 2.9,
-    "err_total": -59.5
-   },
-   {
-    "away": "Rice Owls",
-    "home": "Arkansas State Red Wolves",
-    "final": "115-118",
-    "model_margin": 5.9,
-    "model_total": 163.9,
-    "line_spread": -6.5,
-    "line_total": 170.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 2.9,
-    "err_total": -69.1
-   },
-   {
-    "away": "South Florida Bulls",
-    "home": "Saint Louis Billikens",
-    "final": "87-84",
-    "model_margin": 7.5,
-    "model_total": 166.1,
-    "line_spread": -5.5,
-    "line_total": 166.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 10.5,
-    "err_total": -4.9
-   },
-   {
-    "away": "New Hampshire Wildcats",
-    "home": "Holy Cross Crusaders",
-    "final": "70-64",
-    "model_margin": -0.2,
-    "model_total": 135.7,
-    "line_spread": 4.5,
-    "line_total": 139.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 5.8,
-    "err_total": 1.7
-   },
-   {
-    "away": "Central Connecticut Blue Devils",
-    "home": "Fairfield Stags",
-    "final": "46-71",
-    "model_margin": 4.6,
-    "model_total": 137.9,
-    "line_spread": -8.5,
-    "line_total": 133.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -20.4,
-    "err_total": 20.9
-   },
-   {
-    "away": "Utah State Aggies",
-    "home": "New Mexico Lobos",
-    "final": "71-77",
-    "model_margin": -6.0,
-    "model_total": 162.2,
-    "line_spread": 1.5,
-    "line_total": 162.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -12.0,
-    "err_total": 14.2
-   },
-   {
-    "away": "IU Indianapolis Jaguars",
-    "home": "Tulsa Golden Hurricane",
-    "final": "62-93",
-    "model_margin": 16.1,
-    "model_total": 157.5,
-    "line_spread": -12.5,
-    "line_total": 156.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -14.9,
-    "err_total": 2.5
-   },
-   {
-    "away": "Howard Bison",
-    "home": "Charleston Cougars",
-    "final": "78-86",
-    "model_margin": 5.2,
-    "model_total": 154.7,
-    "line_spread": -8.5,
-    "line_total": 156.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -2.8,
-    "err_total": -9.3
-   },
-   {
-    "away": "North Dakota Fighting Hawks",
-    "home": "Green Bay Phoenix",
-    "final": "75-67",
-    "model_margin": 6.5,
-    "model_total": 154.1,
-    "line_spread": -9.5,
-    "line_total": 148.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 14.5,
-    "err_total": 12.1
-   },
-   {
-    "away": "Le Moyne Dolphins",
-    "home": "Lafayette Leopards",
-    "final": "64-75",
-    "model_margin": 7.1,
-    "model_total": 148.0,
-    "line_spread": -6.5,
-    "line_total": 144.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -3.9,
-    "err_total": 9.0
-   },
-   {
-    "away": "Vermont Catamounts",
-    "home": "Hofstra Pride",
-    "final": "64-82",
-    "model_margin": 6.3,
-    "model_total": 136.5,
-    "line_spread": -1.5,
-    "line_total": 131.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -11.7,
-    "err_total": -9.5
-   },
-   {
-    "away": "Milwaukee Panthers",
-    "home": "Oregon State Beavers",
-    "final": "76-85",
-    "model_margin": 16.1,
-    "model_total": 154.9,
-    "line_spread": -18.5,
-    "line_total": 158.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 7.1,
-    "err_total": -6.1
-   },
-   {
-    "away": "Tennessee State Tigers",
-    "home": "Oklahoma State Cowboys",
-    "final": "71-85",
-    "model_margin": 22.0,
-    "model_total": 166.6,
-    "line_spread": -23.5,
-    "line_total": 172.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 8.0,
-    "err_total": 10.6
-   },
-   {
-    "away": "Eastern Washington Eagles",
-    "home": "Wyoming Cowboys",
-    "final": "45-88",
-    "model_margin": 12.4,
-    "model_total": 150.2,
-    "line_spread": -12.5,
-    "line_total": 150.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -30.6,
-    "err_total": 17.2
-   },
-   {
-    "away": "Maryland Eastern Shore Hawks",
-    "home": "Longwood Lancers",
-    "final": "68-86",
-    "model_margin": 10.1,
-    "model_total": 140.7,
-    "line_spread": -14.5,
-    "line_total": 140.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -7.9,
-    "err_total": -13.3
-   },
-   {
-    "away": "West Florida Argonauts",
-    "home": "Florida State Seminoles",
-    "final": "72-93",
-    "model_margin": 21.1,
-    "model_total": 155.5,
-    "line_spread": -27.5,
-    "line_total": 154.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 0.1,
-    "err_total": -9.5
-   },
-   {
-    "away": "Davidson Wildcats",
-    "home": "Florida Atlantic Owls",
-    "final": "78-72",
-    "model_margin": -3.5,
-    "model_total": 143.0,
-    "line_spread": 1.5,
-    "line_total": 144.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 2.5,
-    "err_total": -7.0
-   },
-   {
-    "away": "Lipscomb Bisons",
-    "home": "Ohio State Buckeyes",
-    "final": "71-93",
-    "model_margin": 22.2,
-    "model_total": 158.2,
-    "line_spread": -25.5,
-    "line_total": 162.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 0.2,
-    "err_total": -5.8
-   },
-   {
-    "away": "Drake Bulldogs",
-    "home": "North Texas Mean Green",
-    "final": "62-47",
-    "model_margin": 5.0,
-    "model_total": 139.6,
-    "line_spread": -1.5,
-    "line_total": 141.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 20.0,
-    "err_total": 30.6
-   },
-   {
-    "away": "Norfolk State Spartans",
-    "home": "Washington Huskies",
-    "final": "59-68",
-    "model_margin": 23.3,
-    "model_total": 149.5,
-    "line_spread": -22.5,
-    "line_total": 144.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 14.3,
-    "err_total": 22.5
-   },
-   {
-    "away": "Incarnate Word Cardinals",
-    "home": "Grand Canyon Lopes",
-    "final": "71-91",
-    "model_margin": 25.6,
+    "away": "Florida A&M Rattlers",
+    "home": "Kennesaw State Owls",
+    "final": "54-70",
+    "model_margin": 23.2,
     "model_total": 149.6,
-    "line_spread": -30.5,
-    "line_total": 152.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 5.6,
-    "err_total": -12.4
-   },
-   {
-    "away": "South Dakota State Jackrabbits",
-    "home": "Fresno State Bulldogs",
-    "final": "79-81",
-    "model_margin": 3.6,
-    "model_total": 151.8,
-    "line_spread": -1.5,
-    "line_total": 150.5,
+    "line_spread": -25.5,
+    "line_total": 156.5,
     "ats": "W",
     "tot": "W",
-    "err_margin": 1.6,
-    "err_total": -8.2
+    "err_margin": 7.2,
+    "err_total": 25.6
+   },
+   {
+    "away": "Southeast Missouri State Redhawks",
+    "home": "Wichita State Shockers",
+    "final": "70-97",
+    "model_margin": 21.8,
+    "model_total": 149.6,
+    "line_spread": -19.5,
+    "line_total": 150.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -5.2,
+    "err_total": -17.4
+   },
+   {
+    "away": "Chicago State Cougars",
+    "home": "Evansville Purple Aces",
+    "final": "81-85",
+    "model_margin": 8.0,
+    "model_total": 139.4,
+    "line_spread": -8.5,
+    "line_total": 132.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 4.0,
+    "err_total": -26.6
+   },
+   {
+    "away": "Western Illinois Leathernecks",
+    "home": "Houston Christian Huskies",
+    "final": "65-80",
+    "model_margin": 14.3,
+    "model_total": 139.8,
+    "line_spread": -13.5,
+    "line_total": 135.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -0.7,
+    "err_total": -5.2
+   },
+   {
+    "away": "Montana State Bobcats",
+    "home": "South Dakota Coyotes",
+    "final": "84-72",
+    "model_margin": -7.7,
+    "model_total": 151.6,
+    "line_spread": 4.5,
+    "line_total": 146.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 4.3,
+    "err_total": -4.4
+   },
+   {
+    "away": "Washington State Cougars",
+    "home": "Murray State Racers",
+    "final": "72-76",
+    "model_margin": 5.0,
+    "model_total": 156.2,
+    "line_spread": -10.5,
+    "line_total": 156.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 1.0,
+    "err_total": 8.2
+   },
+   {
+    "away": "Montana Grizzlies",
+    "home": "Arizona State Sun Devils",
+    "final": "57-72",
+    "model_margin": 17.4,
+    "model_total": 148.6,
+    "line_spread": -23.5,
+    "line_total": 142.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 2.4,
+    "err_total": 19.6
+   },
+   {
+    "away": "Champion Christian Tigers",
+    "home": "McNeese Cowboys",
+    "final": "64-86",
+    "model_margin": 53.5,
+    "model_total": 161.9,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": 31.5,
+    "err_total": 11.9
    }
   ]
  },
  "season": {
-  "games": 755,
-  "with_lines": 724,
+  "games": 765,
+  "with_lines": 733,
   "spread_all": {
-   "w": 343,
-   "l": 381,
+   "w": 350,
+   "l": 383,
    "p": 0,
-   "units": -69.18,
-   "pct": 0.474
+   "units": -64.82,
+   "pct": 0.477
   },
   "spread_edge": {
-   "w": 135,
-   "l": 164,
+   "w": 138,
+   "l": 165,
    "p": 0,
-   "units": -41.27,
-   "pct": 0.452
+   "units": -39.55,
+   "pct": 0.455
   },
   "total_all": {
-   "w": 340,
-   "l": 384,
+   "w": 346,
+   "l": 387,
    "p": 0,
-   "units": -74.91,
-   "pct": 0.47
+   "units": -72.45,
+   "pct": 0.472
   },
   "total_edge": {
-   "w": 134,
-   "l": 147,
+   "w": 138,
+   "l": 148,
    "p": 0,
-   "units": -25.18,
-   "pct": 0.477
+   "units": -22.55,
+   "pct": 0.483
   },
   "buckets": [
    {
     "bucket": "0-2",
     "spread": {
-     "w": 150,
-     "l": 158,
+     "w": 152,
+     "l": 159,
      "p": 0,
-     "units": -21.64,
-     "pct": 0.487
+     "units": -20.82,
+     "pct": 0.489
     },
     "total": {
-     "w": 110,
-     "l": 125,
+     "w": 111,
+     "l": 127,
      "p": 0,
-     "units": -25.0,
-     "pct": 0.468
+     "units": -26.09,
+     "pct": 0.466
     }
    },
    {
     "bucket": "2-4",
     "spread": {
-     "w": 113,
+     "w": 116,
      "l": 107,
      "p": 0,
-     "units": -4.27,
-     "pct": 0.514
+     "units": -1.55,
+     "pct": 0.52
     },
     "total": {
-     "w": 96,
+     "w": 97,
      "l": 112,
      "p": 0,
-     "units": -24.73,
-     "pct": 0.462
+     "units": -23.82,
+     "pct": 0.464
     }
    },
    {
     "bucket": "4-6",
     "spread": {
-     "w": 48,
-     "l": 74,
+     "w": 49,
+     "l": 75,
      "p": 0,
-     "units": -30.36,
-     "pct": 0.393
+     "units": -30.45,
+     "pct": 0.395
     },
     "total": {
-     "w": 62,
+     "w": 64,
      "l": 61,
      "p": 0,
-     "units": -4.64,
-     "pct": 0.504
+     "units": -2.82,
+     "pct": 0.512
     }
    },
    {
     "bucket": "6-10",
     "spread": {
-     "w": 25,
+     "w": 26,
      "l": 39,
      "p": 0,
-     "units": -16.27,
-     "pct": 0.391
+     "units": -15.36,
+     "pct": 0.4
     },
     "total": {
-     "w": 60,
-     "l": 74,
+     "w": 62,
+     "l": 75,
      "p": 0,
-     "units": -19.45,
-     "pct": 0.448
+     "units": -18.64,
+     "pct": 0.453
     }
    },
    {
@@ -1244,6 +569,11 @@
     "date": "2026-11-29",
     "spread": -41.27,
     "total": -25.18
+   },
+   {
+    "date": "2026-11-30",
+    "spread": -39.55,
+    "total": -22.55
    }
   ],
   "cum": [
@@ -1422,44 +752,27 @@
     "asl": 381,
     "atw": 340,
     "atl": 384
+   },
+   {
+    "date": "2026-11-30",
+    "sw": 138,
+    "sl": 165,
+    "tw": 138,
+    "tl": 148,
+    "asw": 350,
+    "asl": 383,
+    "atw": 346,
+    "atl": 387
    }
   ],
-  "mae_margin": 10.54,
+  "mae_margin": 10.5,
   "mae_total": 14.21,
-  "bias_margin": 0.13,
-  "bias_total": -0.03,
-  "su": 0.713
+  "bias_margin": 0.17,
+  "bias_total": -0.04,
+  "su": 0.716
  },
  "parlays": {
   "days": [
-   {
-    "date": "2026-11-16",
-    "small": {
-     "k": 3,
-     "result": "L",
-     "pnl": -1.0,
-     "legs": [
-      "Prairie View A&M Panthers +33.5 W",
-      "UMBC Retrievers +2.5 W",
-      "Florida A&M Rattlers +19.5 L"
-     ]
-    },
-    "lotto": {
-     "k": 8,
-     "result": "L",
-     "pnl": -0.25,
-     "legs": [
-      "Prairie View A&M Panthers +33.5 W",
-      "UMBC Retrievers +2.5 W",
-      "Florida A&M Rattlers +19.5 L",
-      "Grambling Tigers +28.5 L",
-      "Tulsa Golden Hurricane -5.5 L",
-      "Central Arkansas Bears +18.5 L",
-      "The Citadel Bulldogs +24.5 L",
-      "Over 150.5 (Richmond/Virginia) W"
-     ]
-    }
-   },
    {
     "date": "2026-11-17",
     "small": {
@@ -1492,12 +805,12 @@
     "date": "2026-11-18",
     "small": {
      "k": 3,
-     "result": "W",
-     "pnl": 5.96,
+     "result": "L",
+     "pnl": -1.0,
      "legs": [
       "UL Monroe Warhawks +37.5 W",
-      "Over 155.5 (Cornell/Syracuse) W",
-      "Campbell Fighting Camels +20.5 W"
+      "Campbell Fighting Camels +20.5 W",
+      "Northern Colorado Bears +28.5 L"
      ]
     },
     "lotto": {
@@ -1506,12 +819,12 @@
      "pnl": -0.25,
      "legs": [
       "UL Monroe Warhawks +37.5 W",
-      "Over 155.5 (Cornell/Syracuse) W",
       "Campbell Fighting Camels +20.5 W",
       "Northern Colorado Bears +28.5 L",
       "LSU New Orleans Privateers +35.5 L",
       "UNC Asheville Bulldogs +3.5 L",
       "Youngstown State Penguins +28.5 L",
+      "Over 155.5 (Cornell/Syracuse) W",
       "Over 137.5 (Washington/Hawai'i) W"
      ]
     }
@@ -1822,17 +1135,44 @@
       "Hofstra Pride -1.5 W"
      ]
     }
+   },
+   {
+    "date": "2026-11-30",
+    "small": {
+     "k": 2,
+     "result": "W",
+     "pnl": 2.64,
+     "legs": [
+      "Montana Grizzlies +23.5 W",
+      "Washington State Cougars +10.5 W"
+     ]
+    },
+    "lotto": {
+     "k": 8,
+     "result": "L",
+     "pnl": -0.25,
+     "legs": [
+      "Montana Grizzlies +23.5 W",
+      "Washington State Cougars +10.5 W",
+      "Rider Broncs +44.5 L",
+      "Under 156.5 (Florida/Kennesaw) W",
+      "Over 132.5 (Chicago/Evansville) W",
+      "Over 146.5 (Montana/South) W",
+      "Over 135.5 (Western/Houston) W",
+      "Wichita State Shockers -19.5 W"
+     ]
+    }
    }
   ],
   "small": {
-   "n": 16,
+   "n": 17,
    "hit": 1,
-   "units": -9.04
+   "units": -13.36
   },
   "lotto": {
-   "n": 16,
+   "n": 17,
    "hit": 0,
-   "units": -4.0
+   "units": -4.25
   },
   "note": "Flat stakes: small parlay 1u, lotto 0.25u, -110 legs, one leg per game, last logged line before the game."
  },
@@ -1860,26 +1200,34 @@
    "market_m": 9.34,
    "model_t": 14.81,
    "market_t": 13.79
+  },
+  {
+   "week": "2026-11-30",
+   "n": 9,
+   "model_m": 4.68,
+   "market_m": 6.39,
+   "model_t": 14.26,
+   "market_t": 16.28
   }
  ],
  "model_only": {
   "season": {
-   "n": 1329,
-   "mae_margin": 10.67,
+   "n": 1339,
+   "mae_margin": 10.64,
    "mae_total": 14.12,
-   "bias_margin": 0.69,
+   "bias_margin": 0.71,
    "bias_total": -0.27,
-   "su": 0.75
+   "su": 0.752
   },
   "last7": {
-   "n": 351,
-   "mae_margin": 9.85,
-   "mae_total": 14.56,
-   "bias_margin": 0.91,
-   "bias_total": 0.73,
-   "su": 0.701
+   "n": 326,
+   "mae_margin": 9.83,
+   "mae_total": 14.42,
+   "bias_margin": 1.23,
+   "bias_total": 0.57,
+   "su": 0.699
   },
-  "through": "2026-11-29",
+  "through": "2026-11-30",
   "weekly": [
    {
     "week": 0,
@@ -1904,27 +1252,27 @@
     "n": 309,
     "mae_margin": 11.34,
     "mae_total": 13.69,
-    "bias_margin": -0.31,
+    "bias_margin": -0.32,
     "bias_total": -1.81,
     "su": 0.748
    },
    {
     "week": 3,
     "n": 344,
-    "mae_margin": 10.13,
-    "mae_total": 14.16,
+    "mae_margin": 10.14,
+    "mae_total": 14.17,
     "bias_margin": 0.95,
     "bias_total": 0.81,
     "su": 0.672
    },
    {
     "week": 4,
-    "n": 45,
-    "mae_margin": 8.97,
-    "mae_total": 15.85,
-    "bias_margin": -0.32,
-    "bias_total": -3.12,
-    "su": 0.822
+    "n": 55,
+    "mae_margin": 8.7,
+    "mae_total": 15.5,
+    "bias_margin": 0.2,
+    "bias_total": -2.72,
+    "su": 0.855
    }
   ],
   "weekly_prev": [
