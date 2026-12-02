@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 06:02",
+ "generated": "2026-12-02 06:28",
  "yesterday": {
   "date": "2026-12-01",
   "summary": {
@@ -2309,5 +2309,128 @@
    }
   ],
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
+ },
+ "clv": {
+  "n_games": 703,
+  "spread": {
+   "n": 274,
+   "avg": 0.92,
+   "beat": 0.493,
+   "lost": 0.142,
+   "at_open": {
+    "w": 149,
+    "l": 125,
+    "pct": 0.544,
+    "units": 10.45
+   }
+  },
+  "total": {
+   "n": 252,
+   "avg": 0.3,
+   "beat": 0.405,
+   "lost": 0.337,
+   "at_open": {
+    "w": 129,
+    "l": 123,
+    "pct": 0.512,
+    "units": -5.73
+   }
+  },
+  "spread_split": {
+   "market moved toward us": {
+    "n": 135,
+    "rec": {
+     "w": 84,
+     "l": 51,
+     "pct": 0.622,
+     "units": 25.36
+    }
+   },
+   "no move": {
+    "n": 100,
+    "rec": {
+     "w": 53,
+     "l": 47,
+     "pct": 0.53,
+     "units": 1.18
+    }
+   },
+   "market moved against us": {
+    "n": 39,
+    "rec": {
+     "w": 12,
+     "l": 27,
+     "pct": 0.308,
+     "units": -16.09
+    }
+   }
+  },
+  "total_split": {
+   "market moved toward us": {
+    "n": 102,
+    "rec": {
+     "w": 60,
+     "l": 42,
+     "pct": 0.588,
+     "units": 12.55
+    }
+   },
+   "no move": {
+    "n": 65,
+    "rec": {
+     "w": 34,
+     "l": 31,
+     "pct": 0.523,
+     "units": -0.09
+    }
+   },
+   "market moved against us": {
+    "n": 85,
+    "rec": {
+     "w": 35,
+     "l": 50,
+     "pct": 0.412,
+     "units": -18.18
+    }
+   }
+  },
+  "moves_spread": {
+   "n": 134,
+   "follow": {
+    "w": 67,
+    "l": 67,
+    "pct": 0.5,
+    "units": -6.09
+   },
+   "fade": {
+    "w": 67,
+    "l": 67,
+    "pct": 0.5,
+    "units": -6.09
+   },
+   "z": 0.0
+  },
+  "moves_total": {
+   "n": 253,
+   "follow": {
+    "w": 126,
+    "l": 127,
+    "pct": 0.498,
+    "units": -12.45
+   },
+   "fade": {
+    "w": 127,
+    "l": 126,
+    "pct": 0.502,
+    "units": -10.55
+   },
+   "z": -0.06
+  },
+  "verdict": "Large line moves show no reliable tendency to continue or revert yet (sample too small).",
+  "note": "Open = first line the job saw, close = last one before tip (3 snapshots a day, so approximate). CLV above 0 means the market later moved our way. Free feeds carry no ticket/handle percentages, so the public side cannot be identified directly; this tests whether line moves themselves continue or revert."
+ },
+ "recal": {
+  "last": "2026-12-02",
+  "history": []
  }
 }

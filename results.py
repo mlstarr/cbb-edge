@@ -144,6 +144,10 @@ def main():
         out["season"] = season_summary(d); out["parlays"] = parlay_tracker(d); out["gap"] = market_gap(d)
     try: out["model_only"] = model_only(int(pd.read_parquet("data/games.parquet", columns=["season"]).season.max()))
     except Exception as e: out["model_only"] = None; print("model-only skipped:", e)
+    try:
+        import clv; out["clv"] = clv.report()
+    except Exception as e: out["clv"] = None; print("clv skipped:", e)
+    out["recal"] = P.get("recal")
     json.dump(out, open("results.json", "w"), indent=1, default=str)
     if os.path.exists("index.html"):
         h = open("index.html").read()
