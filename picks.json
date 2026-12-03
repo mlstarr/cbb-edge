@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 10:09:47.953705",
+ "generated": "2026-12-03 13:50:53.891737",
  "data_through": "2026-12-01",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -2327,8 +2327,8 @@
     "Kellen Hampton (18 mpg, auto 50%)",
     "Tiger Cuff (18 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -5.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401925899",
@@ -2370,8 +2370,8 @@
     "Reece Robinson (25 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -10.5,
+   "line_total": 131.5
   },
   {
    "game_id": "401921099",
@@ -2389,8 +2389,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 1.5,
+   "line_total": 157.5
   },
   {
    "game_id": "401913532",
@@ -2410,7 +2410,7 @@
    "out_away": [
     "Nik Khamenia (19 mpg, auto 50%)"
    ],
-   "line_spread": -5.5,
+   "line_spread": -4.5,
    "line_total": 160.5
   },
   {
@@ -2429,8 +2429,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -32.5,
+   "line_total": 140.5
   },
   {
    "game_id": "401924812",
@@ -2448,8 +2448,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -4.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401924797",
@@ -2470,8 +2470,8 @@
     "Jaden Slaughter (32 mpg, auto 50%)",
     "Jo Van Buggenhout (19 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -3.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401924765",
@@ -2491,8 +2491,8 @@
    "out_away": [
     "Ben Tweedy (23 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -8.5,
+   "line_total": 141.5
   },
   {
    "game_id": "401921193",
@@ -2515,8 +2515,8 @@
    "out_away": [
     "Tayeshawn Cunningham-Pemberton (28 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -3.5,
+   "line_total": 133.5
   },
   {
    "game_id": "401920416",
@@ -2597,8 +2597,8 @@
    "out_away": [
     "Matt Gilhool (16 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -10.5,
+   "line_total": 146.5
   },
   {
    "game_id": "401920925",
@@ -2616,8 +2616,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -2.5,
+   "line_total": 143.5
   },
   {
    "game_id": "401924706",
@@ -2740,7 +2740,7 @@
     "Tony Duckett (31 mpg, auto 50%)"
    ],
    "line_spread": -9.5,
-   "line_total": 141.5
+   "line_total": 143.5
   },
   {
    "game_id": "401917375",
@@ -2762,7 +2762,7 @@
    ],
    "out_away": [],
    "line_spread": 6.5,
-   "line_total": 143.5
+   "line_total": 145.5
   },
   {
    "game_id": "401917374",
@@ -2806,7 +2806,7 @@
    ],
    "out_away": [],
    "line_spread": -4.5,
-   "line_total": 153.5
+   "line_total": 154.5
   },
   {
    "game_id": "401917378",
@@ -2845,8 +2845,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -5.5,
-   "line_total": 157.5
+   "line_spread": -6.5,
+   "line_total": 158.5
   },
   {
    "game_id": "401913418",
@@ -2888,7 +2888,7 @@
    ],
    "out_away": [],
    "line_spread": -10.5,
-   "line_total": 159.5
+   "line_total": 158.5
   },
   {
    "game_id": "401928391",
@@ -2908,7 +2908,7 @@
    "out_away": [
     "Isaiah Miranda (20 mpg, auto 50%)"
    ],
-   "line_spread": -9.5,
+   "line_spread": -8.5,
    "line_total": 144.5
   },
   {
@@ -2949,7 +2949,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": 1.5,
-   "line_total": 151.5
+   "line_total": 153.5
   },
   {
    "game_id": "401919207",
@@ -3033,8 +3033,8 @@
    "out_away": [
     "Brayden Fagbemi (30 mpg, auto 50%)"
    ],
-   "line_spread": -4.5,
-   "line_total": 141.5
+   "line_spread": -5.5,
+   "line_total": 143.5
   },
   {
    "game_id": "401919206",
@@ -3147,7 +3147,7 @@
     "Josiah Brown (15 mpg, auto 50%)"
    ],
    "line_spread": -30.5,
-   "line_total": 137.5
+   "line_total": 138.5
   },
   {
    "game_id": "401911281",
