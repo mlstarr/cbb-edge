@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 14:52",
+ "generated": "2026-12-03 10:09",
  "yesterday": {
   "date": "2026-12-01",
   "summary": {
@@ -189,16 +189,6 @@
    },
    {
     "date": "2026-12-01",
-    "game": "Brown Bears @ Rhode Island Rams",
-    "final": "63-78",
-    "kind": "Spread",
-    "pick": "Rhode Island Rams -10.5",
-    "edge": 6.9,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-01",
     "game": "Iowa Hawkeyes @ Purdue Boilermakers",
     "final": "67-66",
     "kind": "Total",
@@ -206,6 +196,16 @@
     "edge": 6.9,
     "result": "L",
     "units": -1.0
+   },
+   {
+    "date": "2026-12-01",
+    "game": "Brown Bears @ Rhode Island Rams",
+    "final": "63-78",
+    "kind": "Spread",
+    "pick": "Rhode Island Rams -10.5",
+    "edge": 6.9,
+    "result": "W",
+    "units": 0.91
    },
    {
     "date": "2026-12-01",
@@ -279,16 +279,6 @@
    },
    {
     "date": "2026-12-01",
-    "game": "Alcorn State Braves @ Iowa State Cyclones",
-    "final": "50-96",
-    "kind": "Total",
-    "pick": "Under 151.5",
-    "edge": 5.9,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-01",
     "game": "Denver Pioneers @ Air Force Falcons",
     "final": "87-75",
     "kind": "Spread",
@@ -299,10 +289,10 @@
    },
    {
     "date": "2026-12-01",
-    "game": "Alabama A&M Bulldogs @ Chattanooga Mocs",
-    "final": "85-74",
+    "game": "Alcorn State Braves @ Iowa State Cyclones",
+    "final": "50-96",
     "kind": "Total",
-    "pick": "Over 144.5",
+    "pick": "Under 151.5",
     "edge": 5.9,
     "result": "W",
     "units": 0.91
@@ -313,6 +303,16 @@
     "final": "80-83",
     "kind": "Total",
     "pick": "Over 148.5",
+    "edge": 5.9,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-12-01",
+    "game": "Alabama A&M Bulldogs @ Chattanooga Mocs",
+    "final": "85-74",
+    "kind": "Total",
+    "pick": "Over 144.5",
     "edge": 5.9,
     "result": "W",
     "units": 0.91
@@ -581,17 +581,17 @@
     "err_total": -14.2
    },
    {
-    "away": "Alcorn State Braves",
-    "home": "Iowa State Cyclones",
-    "final": "50-96",
-    "model_margin": 42.3,
-    "model_total": 145.6,
-    "line_spread": -42.5,
-    "line_total": 151.5,
+    "away": "Mississippi Valley State Delta Devils",
+    "home": "Michigan Wolverines",
+    "final": "67-90",
+    "model_margin": 40.8,
+    "model_total": 154.2,
+    "line_spread": -40.5,
+    "line_total": 160.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": -3.7,
-    "err_total": -0.4
+    "err_margin": 17.8,
+    "err_total": -2.8
    },
    {
     "away": "Denver Pioneers",
@@ -659,19 +659,6 @@
     "err_total": 20.7
    },
    {
-    "away": "Mississippi Valley State Delta Devils",
-    "home": "Michigan Wolverines",
-    "final": "67-90",
-    "model_margin": 40.8,
-    "model_total": 154.2,
-    "line_spread": -40.5,
-    "line_total": 160.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 17.8,
-    "err_total": -2.8
-   },
-   {
     "away": "Hofstra Pride",
     "home": "Saint Mary's Gaels",
     "final": "71-81",
@@ -683,6 +670,19 @@
     "tot": "W",
     "err_margin": 13.7,
     "err_total": -8.0
+   },
+   {
+    "away": "Alcorn State Braves",
+    "home": "Iowa State Cyclones",
+    "final": "50-96",
+    "model_margin": 42.3,
+    "model_total": 145.6,
+    "line_spread": -42.5,
+    "line_total": 151.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -3.7,
+    "err_total": -0.4
    },
    {
     "away": "Portland Pilots",
@@ -776,17 +776,17 @@
     "err_total": 19.1
    },
    {
-    "away": "Alabama A&M Bulldogs",
-    "home": "Chattanooga Mocs",
-    "final": "85-74",
-    "model_margin": 11.8,
-    "model_total": 150.4,
-    "line_spread": -12.5,
-    "line_total": 144.5,
+    "away": "Iowa Hawkeyes",
+    "home": "Purdue Boilermakers",
+    "final": "67-66",
+    "model_margin": -0.7,
+    "model_total": 140.4,
+    "line_spread": -1.5,
+    "line_total": 133.5,
     "ats": "W",
-    "tot": "W",
-    "err_margin": 22.8,
-    "err_total": -8.6
+    "tot": "L",
+    "err_margin": 0.3,
+    "err_total": 7.4
    },
    {
     "away": "UAlbany Great Danes",
@@ -854,17 +854,17 @@
     "err_total": 3.6
    },
    {
-    "away": "Boston University Terriers",
-    "home": "Fordham Rams",
-    "final": "55-65",
-    "model_margin": 6.8,
-    "model_total": 146.8,
-    "line_spread": -9.5,
-    "line_total": 144.5,
+    "away": "Auburn Tigers",
+    "home": "Clemson Tigers",
+    "final": "76-51",
+    "model_margin": -2.9,
+    "model_total": 149.1,
+    "line_spread": 3.5,
+    "line_total": 148.5,
     "ats": "L",
     "tot": "L",
-    "err_margin": -3.2,
-    "err_total": 26.8
+    "err_margin": 22.1,
+    "err_total": 22.1
    },
    {
     "away": "Stonehill Skyhawks",
@@ -878,19 +878,6 @@
     "tot": "L",
     "err_margin": 20.4,
     "err_total": 31.2
-   },
-   {
-    "away": "Columbia Lions",
-    "home": "St. John's Red Storm",
-    "final": "57-92",
-    "model_margin": 26.3,
-    "model_total": 155.0,
-    "line_spread": -26.5,
-    "line_total": 156.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -8.7,
-    "err_total": 6.0
    },
    {
     "away": "Villanova Wildcats",
@@ -932,30 +919,17 @@
     "err_total": 20.2
    },
    {
-    "away": "Auburn Tigers",
-    "home": "Clemson Tigers",
-    "final": "76-51",
-    "model_margin": -2.9,
-    "model_total": 149.1,
-    "line_spread": 3.5,
-    "line_total": 148.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 22.1,
-    "err_total": 22.1
-   },
-   {
-    "away": "North Alabama Lions",
-    "home": "DePaul Blue Demons",
-    "final": "75-102",
-    "model_margin": 21.9,
-    "model_total": 137.1,
-    "line_spread": -24.5,
-    "line_total": 136.5,
+    "away": "Columbia Lions",
+    "home": "St. John's Red Storm",
+    "final": "57-92",
+    "model_margin": 26.3,
+    "model_total": 155.0,
+    "line_spread": -26.5,
+    "line_total": 156.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": -5.1,
-    "err_total": -39.9
+    "err_margin": -8.7,
+    "err_total": 6.0
    },
    {
     "away": "South Carolina Gamecocks",
@@ -969,6 +943,19 @@
     "tot": "L",
     "err_margin": 13.1,
     "err_total": 12.5
+   },
+   {
+    "away": "Mercyhurst Lakers",
+    "home": "West Virginia Mountaineers",
+    "final": "46-87",
+    "model_margin": 25.8,
+    "model_total": 133.0,
+    "line_spread": -29.5,
+    "line_total": 132.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -15.2,
+    "err_total": 0.0
    },
    {
     "away": "Jacksonville Dolphins",
@@ -1140,30 +1127,43 @@
     "err_total": -19.1
    },
    {
-    "away": "Iowa Hawkeyes",
-    "home": "Purdue Boilermakers",
-    "final": "67-66",
-    "model_margin": -0.7,
-    "model_total": 140.4,
-    "line_spread": -1.5,
-    "line_total": 133.5,
+    "away": "Alabama A&M Bulldogs",
+    "home": "Chattanooga Mocs",
+    "final": "85-74",
+    "model_margin": 11.8,
+    "model_total": 150.4,
+    "line_spread": -12.5,
+    "line_total": 144.5,
     "ats": "W",
-    "tot": "L",
-    "err_margin": 0.3,
-    "err_total": 7.4
+    "tot": "W",
+    "err_margin": 22.8,
+    "err_total": -8.6
    },
    {
-    "away": "Mercyhurst Lakers",
-    "home": "West Virginia Mountaineers",
-    "final": "46-87",
-    "model_margin": 25.8,
-    "model_total": 133.0,
-    "line_spread": -29.5,
-    "line_total": 132.5,
+    "away": "North Alabama Lions",
+    "home": "DePaul Blue Demons",
+    "final": "75-102",
+    "model_margin": 21.9,
+    "model_total": 137.1,
+    "line_spread": -24.5,
+    "line_total": 136.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": -15.2,
-    "err_total": 0.0
+    "err_margin": -5.1,
+    "err_total": -39.9
+   },
+   {
+    "away": "Boston University Terriers",
+    "home": "Fordham Rams",
+    "final": "55-65",
+    "model_margin": 6.8,
+    "model_total": 146.8,
+    "line_spread": -9.5,
+    "line_total": 144.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -3.2,
+    "err_total": 26.8
    },
    {
     "away": "Ecclesia Royals",
@@ -1688,8 +1688,8 @@
      "pnl": -1.0,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Loyola Maryland Greyhounds +41.5 L",
-      "Under 131.5 (North/App) L"
+      "Under 131.5 (North/App) L",
+      "Loyola Maryland Greyhounds +41.5 L"
      ]
     },
     "lotto": {
@@ -1698,8 +1698,8 @@
      "pnl": -0.25,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Loyola Maryland Greyhounds +41.5 L",
       "Under 131.5 (North/App) L",
+      "Loyola Maryland Greyhounds +41.5 L",
       "Over 139.5 (Western/UAlbany) L",
       "Over 147.5 (South/SMU) W",
       "Monmouth Hawks +3.5 L",
@@ -1772,8 +1772,8 @@
      "pnl": -1.0,
      "legs": [
       "Over 142.5 (Yale/Belmont) L",
-      "Denver Pioneers +35.5 W",
-      "Winthrop Eagles +43.5 L"
+      "Winthrop Eagles +43.5 L",
+      "Denver Pioneers +35.5 W"
      ]
     },
     "lotto": {
@@ -1782,8 +1782,8 @@
      "pnl": -0.25,
      "legs": [
       "Over 142.5 (Yale/Belmont) L",
-      "Denver Pioneers +35.5 W",
       "Winthrop Eagles +43.5 L",
+      "Denver Pioneers +35.5 W",
       "Texas A&M-Corpus Christi Islanders +21.5 W",
       "Under 158.5 (Colorado/Arizona) L",
       "Georgia Southern Eagles +3.5 W",
@@ -1800,8 +1800,8 @@
      "pnl": -1.0,
      "legs": [
       "Michigan Wolverines -6.5 L",
-      "Georgia Southern Eagles +2.5 W",
-      "Coppin State Eagles +34.5 W"
+      "Coppin State Eagles +34.5 W",
+      "Georgia Southern Eagles +2.5 W"
      ]
     },
     "lotto": {
@@ -1810,8 +1810,8 @@
      "pnl": -0.25,
      "legs": [
       "Michigan Wolverines -6.5 L",
-      "Georgia Southern Eagles +2.5 W",
       "Coppin State Eagles +34.5 W",
+      "Georgia Southern Eagles +2.5 W",
       "UNC Asheville Bulldogs +29.5 L",
       "Saint Louis Billikens +1.5 W",
       "Over 135.5 (DePaul/Purdue) L",
@@ -1897,8 +1897,8 @@
       "Under 176.5 (Western/Illinois) L",
       "Boise State Broncos -5.5 W",
       "Tennessee Volunteers +3.5 L",
-      "Under 160.5 (Creighton/Gonzaga) L",
       "Over 138.5 (Jacksonville/Omaha) W",
+      "Under 160.5 (Creighton/Gonzaga) L",
       "Over 144.5 (Old/Virginia) L",
       "Over 146.5 (Liberty/St.) L"
      ]
