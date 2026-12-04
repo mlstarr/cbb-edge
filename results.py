@@ -11,6 +11,13 @@ P = json.load(open("data/params.json"))
 def grade_side(diff):                 # diff>0 win, <0 loss, 0 push
     return "W" if diff > 0 else "L" if diff < 0 else "P"
 
+def final_scores(gamesfile="data/games.parquet", finals="data/finals.csv"):
+    """hoopR scores, topped up with ESPN finals (fetch_finals.py) for games hoopR has not published yet."""
+    g = pd.read_parquet(gamesfile)[["game_id", "team_score_h", "team_score_a"]]; g["game_id"] = g.game_id.astype(str)
+    if os.path.exists(finals):
+        f = pd.read_csv(finals, dtype={"game_id": str}); g = pd.concat([g, f[~f.game_id.isin(g.game_id)]])
+    return g
+
 def load_graded(logfile="data/predictions_log.csv", gamesfile="data/games.parquet"):
     if not os.path.exists(logfile): return pd.DataFrame()
     L = pd.read_csv(logfile, dtype={"game_id": str}); L["run"] = pd.to_datetime(L.run)
@@ -18,7 +25,7 @@ def load_graded(logfile="data/predictions_log.csv", gamesfile="data/games.parque
     has = L.dropna(subset=["line_spread"]).groupby("game_id").tail(1)          # last snapshot that had a line
     last = L.groupby("game_id").tail(1)
     L = pd.concat([has, last[~last.game_id.isin(has.game_id)]])
-    g = pd.read_parquet(gamesfile)[["game_id", "team_score_h", "team_score_a"]]; g["game_id"] = g.game_id.astype(str)
+    g = final_scores(gamesfile)
     d = L.merge(g, on="game_id", how="inner").rename(columns={"team_score_h": "act_h", "team_score_a": "act_a"})
     d["model_margin"] = d.pts_h - d.pts_a; d["act_margin"] = d.act_h - d.act_a; d["act_total"] = d.act_h + d.act_a
     d["err_margin"] = d.model_margin - d.act_margin; d["err_total"] = d.model_total - d.act_total

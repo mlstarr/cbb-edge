@@ -14,7 +14,7 @@ def build(log="data/predictions_log.csv", hist="data/lines_history.csv", games="
     h = pd.read_csv(hist, dtype={"game_id": str}); h["fetched"] = pd.to_datetime(h.fetched); h = h.sort_values("fetched")
     f = h.groupby("game_id").agg(n=("fetched", "size"), o_s=("spread_home", "first"), c_s=("spread_home", "last"), o_t=("total", "first"), c_t=("total", "last")).reset_index()
     L = pd.read_csv(log, dtype={"game_id": str}); L["run"] = pd.to_datetime(L.run); L = L.sort_values("run").groupby("game_id").tail(1)
-    g = pd.read_parquet(games)[["game_id", "team_score_h", "team_score_a"]]; g["game_id"] = g.game_id.astype(str)
+    from results import final_scores; g = final_scores(games)
     d = f.merge(L[["game_id", "home", "away", "pts_h", "pts_a"]], on="game_id").merge(g, on="game_id")
     d["mm"] = d.pts_h - d.pts_a; d["mt"] = d.pts_h + d.pts_a; d["act_m"] = d.team_score_h - d.team_score_a; d["act_t"] = d.team_score_h + d.team_score_a
     return d[d.n > 1]
