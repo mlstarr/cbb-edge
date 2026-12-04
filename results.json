@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 03:12",
+ "generated": "2026-12-04 03:30",
  "yesterday": {
   "date": "2026-12-03",
   "summary": {
@@ -472,19 +472,6 @@
     "err_total": 3.7
    },
    {
-    "away": "Sacramento State Hornets",
-    "home": "Cal State Fullerton Titans",
-    "final": "84-94",
-    "model_margin": 13.1,
-    "model_total": 163.5,
-    "line_spread": -6.5,
-    "line_total": 166.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 3.1,
-    "err_total": -14.5
-   },
-   {
     "away": "UT Rio Grande Valley Vaqueros",
     "home": "Nicholls Colonels",
     "final": "77-72",
@@ -587,6 +574,19 @@
     "tot": "W",
     "err_margin": -15.9,
     "err_total": 3.9
+   },
+   {
+    "away": "Sacramento State Hornets",
+    "home": "Cal State Fullerton Titans",
+    "final": "84-94",
+    "model_margin": 13.1,
+    "model_total": 163.5,
+    "line_spread": -6.5,
+    "line_total": 166.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 3.1,
+    "err_total": -14.5
    },
    {
     "away": "Eastern Washington Eagles",
@@ -1074,8 +1074,8 @@
      "pnl": -1.0,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Loyola Maryland Greyhounds +41.5 L",
-      "Under 131.5 (North/App) L"
+      "Under 131.5 (North/App) L",
+      "Loyola Maryland Greyhounds +41.5 L"
      ]
     },
     "lotto": {
@@ -1084,8 +1084,8 @@
      "pnl": -0.25,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Loyola Maryland Greyhounds +41.5 L",
       "Under 131.5 (North/App) L",
+      "Loyola Maryland Greyhounds +41.5 L",
       "Over 139.5 (Western/UAlbany) L",
       "Over 147.5 (South/SMU) W",
       "Monmouth Hawks +3.5 L",
@@ -1458,8 +1458,8 @@
   ],
   "small": {
    "n": 20,
-   "hit": 2,
-   "units": -9.4
+   "hit": 3,
+   "units": -2.44
   },
   "lotto": {
    "n": 20,
