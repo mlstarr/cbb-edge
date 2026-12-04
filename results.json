@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 13:50",
+ "generated": "2026-12-03 18:20",
  "yesterday": {
   "date": "2026-12-01",
   "summary": {
@@ -789,6 +789,19 @@
     "err_total": -8.6
    },
    {
+    "away": "UAlbany Great Danes",
+    "home": "Penn State Nittany Lions",
+    "final": "64-97",
+    "model_margin": 19.4,
+    "model_total": 149.8,
+    "line_spread": -19.5,
+    "line_total": 152.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -13.6,
+    "err_total": -11.2
+   },
+   {
     "away": "The Citadel Bulldogs",
     "home": "Charleston Southern Buccaneers",
     "final": "75-83",
@@ -867,19 +880,6 @@
     "err_total": 31.2
    },
    {
-    "away": "UAlbany Great Danes",
-    "home": "Penn State Nittany Lions",
-    "final": "64-97",
-    "model_margin": 19.4,
-    "model_total": 149.8,
-    "line_spread": -19.5,
-    "line_total": 152.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -13.6,
-    "err_total": -11.2
-   },
-   {
     "away": "Columbia Lions",
     "home": "St. John's Red Storm",
     "final": "57-92",
@@ -945,6 +945,19 @@
     "err_total": 22.1
    },
    {
+    "away": "North Alabama Lions",
+    "home": "DePaul Blue Demons",
+    "final": "75-102",
+    "model_margin": 21.9,
+    "model_total": 137.1,
+    "line_spread": -24.5,
+    "line_total": 136.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -5.1,
+    "err_total": -39.9
+   },
+   {
     "away": "South Carolina Gamecocks",
     "home": "NC State Wolfpack",
     "final": "72-68",
@@ -958,17 +971,17 @@
     "err_total": 12.5
    },
    {
-    "away": "Mercyhurst Lakers",
-    "home": "West Virginia Mountaineers",
-    "final": "46-87",
-    "model_margin": 25.8,
-    "model_total": 133.0,
-    "line_spread": -29.5,
-    "line_total": 132.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -15.2,
-    "err_total": 0.0
+    "away": "Jacksonville Dolphins",
+    "home": "UCF Knights",
+    "final": "72-97",
+    "model_margin": 20.9,
+    "model_total": 151.1,
+    "line_spread": -19.5,
+    "line_total": 151.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -4.1,
+    "err_total": -17.9
    },
    {
     "away": "New Haven Chargers",
@@ -1008,6 +1021,19 @@
     "tot": "L",
     "err_margin": -5.8,
     "err_total": 18.0
+   },
+   {
+    "away": "Arkansas Razorbacks",
+    "home": "North Carolina Tar Heels",
+    "final": "83-82",
+    "model_margin": 0.2,
+    "model_total": 158.5,
+    "line_spread": 1.5,
+    "line_total": 152.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 1.2,
+    "err_total": -6.5
    },
    {
     "away": "Wagner Seahawks",
@@ -1127,56 +1153,17 @@
     "err_total": 7.4
    },
    {
-    "away": "Jacksonville Dolphins",
-    "home": "UCF Knights",
-    "final": "72-97",
-    "model_margin": 20.9,
-    "model_total": 151.1,
-    "line_spread": -19.5,
-    "line_total": 151.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -4.1,
-    "err_total": -17.9
-   },
-   {
-    "away": "North Alabama Lions",
-    "home": "DePaul Blue Demons",
-    "final": "75-102",
-    "model_margin": 21.9,
-    "model_total": 137.1,
-    "line_spread": -24.5,
-    "line_total": 136.5,
+    "away": "Mercyhurst Lakers",
+    "home": "West Virginia Mountaineers",
+    "final": "46-87",
+    "model_margin": 25.8,
+    "model_total": 133.0,
+    "line_spread": -29.5,
+    "line_total": 132.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": -5.1,
-    "err_total": -39.9
-   },
-   {
-    "away": "Arkansas Razorbacks",
-    "home": "North Carolina Tar Heels",
-    "final": "83-82",
-    "model_margin": 0.2,
-    "model_total": 158.5,
-    "line_spread": 1.5,
-    "line_total": 152.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 1.2,
-    "err_total": -6.5
-   },
-   {
-    "away": "Champion Christian Tigers",
-    "home": "Southern Jaguars",
-    "final": "57-109",
-    "model_margin": 29.2,
-    "model_total": 162.6,
-    "line_spread": null,
-    "line_total": null,
-    "ats": "",
-    "tot": "",
-    "err_margin": -22.8,
-    "err_total": -3.4
+    "err_margin": -15.2,
+    "err_total": 0.0
    },
    {
     "away": "Ecclesia Royals",
@@ -1190,6 +1177,19 @@
     "tot": "",
     "err_margin": -13.6,
     "err_total": -18.8
+   },
+   {
+    "away": "Champion Christian Tigers",
+    "home": "Southern Jaguars",
+    "final": "57-109",
+    "model_margin": 29.2,
+    "model_total": 162.6,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -22.8,
+    "err_total": -3.4
    },
    {
     "away": "Virginia Lynchburg Dragons",
@@ -1688,8 +1688,8 @@
      "pnl": -1.0,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Under 131.5 (North/App) L",
-      "Loyola Maryland Greyhounds +41.5 L"
+      "Loyola Maryland Greyhounds +41.5 L",
+      "Under 131.5 (North/App) L"
      ]
     },
     "lotto": {
@@ -1698,8 +1698,8 @@
      "pnl": -0.25,
      "legs": [
       "Manhattan Jaspers +39.5 L",
-      "Under 131.5 (North/App) L",
       "Loyola Maryland Greyhounds +41.5 L",
+      "Under 131.5 (North/App) L",
       "Over 139.5 (Western/UAlbany) L",
       "Over 147.5 (South/SMU) W",
       "Monmouth Hawks +3.5 L",
