@@ -2429,3 +2429,84 @@ game_id,date,home_id,away_id,home,away,neutral,spread_home,total,provider,fetche
 401909497,2026-12-05,156,158,Creighton Bluejays,Nebraska Cornhuskers,False,1.5,156.5,Draft Kings,2026-12-04T10:29
 401909777,2026-12-06,66,2509,Iowa State Cyclones,Purdue Boilermakers,False,-6.5,141.5,Draft Kings,2026-12-04T10:29
 401926138,2026-12-06,26,2250,UCLA Bruins,Gonzaga Bulldogs,True,-1.5,152.5,Draft Kings,2026-12-04T10:29
+401924706,2026-12-04,2441,171,New Haven Chargers,Columbia Lions,False,8.5,130.5,DraftKings,2026-12-04T22:26
+401911708,2026-12-04,2634,2755,Tennessee State Tigers,Grambling Tigers,True,-8.5,153.5,DraftKings,2026-12-04T22:26
+401911314,2026-12-04,2803,225,Bryant Bulldogs,Brown Bears,False,-1.5,136.5,DraftKings,2026-12-04T22:26
+401920925,2026-12-04,315,116,Niagara Purple Eagles,Mount St. Mary's Mountaineers,False,-2.5,145.5,DraftKings,2026-12-04T22:26
+401913532,2026-12-05,356,41,Illinois Fighting Illini,UConn Huskies,True,-4.5,163.5,DraftKings,2026-12-04T22:26
+401909569,2026-12-05,150,108,Duke Blue Devils,Harvard Crimson,False,-32.5,141.5,DraftKings,2026-12-04T22:26
+401924812,2026-12-05,2561,2771,Siena Saints,Merrimack Warriors,False,-3.5,151.5,DraftKings,2026-12-04T22:26
+401924797,2026-12-05,2368,2529,Marist Red Foxes,Sacred Heart Pioneers,False,-2.5,142.5,DraftKings,2026-12-04T22:26
+401924765,2026-12-05,2217,2363,Fairfield Stags,Manhattan Jaspers,False,-7.5,143.5,DraftKings,2026-12-04T22:26
+401921193,2026-12-05,314,2514,Iona Gaels,Quinnipiac Bobcats,False,-3.5,135.5,DraftKings,2026-12-04T22:26
+401920416,2026-12-05,2272,2681,High Point Panthers,Wagner Seahawks,False,-25.5,136.5,DraftKings,2026-12-04T22:26
+401920281,2026-12-05,2099,2520,Canisius Golden Griffins,Rider Broncs,False,-2.5,139.5,DraftKings,2026-12-04T22:26
+401919763,2026-12-05,161,322,Fairleigh Dickinson Knights,Lafayette Leopards,False,1.5,138.5,DraftKings,2026-12-04T22:26
+401909801,2026-12-05,2550,2306,Seton Hall Pirates,Kansas State Wildcats,False,-7.5,144.5,DraftKings,2026-12-04T22:26
+401925832,2026-12-05,249,71,North Texas Mean Green,Bradley Braves,False,-8.5,131.5,DraftKings,2026-12-04T22:26
+401921099,2026-12-05,242,2534,Rice Owls,Sam Houston Bearkats,False,1.5,157.5,DraftKings,2026-12-04T22:26
+401925899,2026-12-05,2450,50,Norfolk State Spartans,Florida A&M Rattlers,True,-7.5,137.5,DraftKings,2026-12-04T22:26
+401917557,2026-12-05,2351,62,Loyola Marymount Lions,Hawai'i Rainbow Warriors,False,-2.5,144.5,DraftKings,2026-12-04T22:26
+401909745,2026-12-05,2599,12,St. John's Red Storm,Arizona Wildcats,False,-2.5,166.5,DraftKings,2026-12-04T22:26
+401918951,2026-12-05,130,97,Michigan Wolverines,Louisville Cardinals,True,5.5,165.5,DraftKings,2026-12-04T22:26
+401909754,2026-12-05,239,235,Baylor Bears,Memphis Tigers,False,-10.5,158.5,DraftKings,2026-12-04T22:26
+401909700,2026-12-05,52,2168,Florida State Seminoles,Dayton Flyers,False,-9.5,153.5,DraftKings,2026-12-04T22:26
+401909538,2026-12-05,227,2507,Rhode Island Rams,Providence Friars,False,5.5,140.5,DraftKings,2026-12-04T22:26
+401906809,2026-12-05,201,9,Oklahoma Sooners,Arizona State Sun Devils,True,1.5,141.5,DraftKings,2026-12-04T22:26
+401911265,2026-12-05,179,2226,St. Bonaventure Bonnies,Florida Atlantic Owls,False,-6.5,150.5,DraftKings,2026-12-04T22:26
+401909497,2026-12-05,156,158,Creighton Bluejays,Nebraska Cornhuskers,False,-1.5,155.5,DraftKings,2026-12-04T22:26
+401921805,2026-12-05,96,2026,Kentucky Wildcats,App State Mountaineers,False,-17.5,144.5,DraftKings,2026-12-04T22:26
+401919213,2026-12-05,2523,2754,Robert Morris Colonials,Youngstown State Penguins,False,-1.5,141.5,DraftKings,2026-12-04T22:26
+401919210,2026-12-05,2174,94,Detroit Mercy Titans,Northern Kentucky Norse,False,4.5,151.5,DraftKings,2026-12-04T22:26
+401911821,2026-12-05,2678,2193,VMI Keydets,East Tennessee State Buccaneers,False,2.5,143.5,DraftKings,2026-12-04T22:26
+401911820,2026-12-05,2717,2643,Western Carolina Catamounts,The Citadel Bulldogs,False,-9.5,147.5,DraftKings,2026-12-04T22:26
+401911041,2026-12-05,2050,2199,Ball State Cardinals,Eastern Michigan Eagles,False,3.5,128.5,DraftKings,2026-12-04T22:26
+401921812,2026-12-05,99,2275,LSU Tigers,Hofstra Pride,False,-24.5,,DraftKings,2026-12-04T22:26
+401929278,2026-12-05,2182,2325,Drexel Dragons,La Salle Explorers,False,1.5,142.5,DraftKings,2026-12-04T22:26
+401929041,2026-12-05,2815,2437,Lindenwood Lions,Omaha Mavericks,False,-2.5,146.5,DraftKings,2026-12-04T22:26
+401927370,2026-12-05,339,98,Evansville Purple Aces,Western Kentucky Hilltoppers,False,9.5,150.5,DraftKings,2026-12-04T22:26
+401920908,2026-12-05,48,43,Delaware Blue Hens,Yale Bulldogs,False,1.5,135.5,DraftKings,2026-12-04T22:26
+401919212,2026-12-05,2870,325,Purdue Fort Wayne Mastodons,Cleveland State Vikings,False,-5.5,147.5,DraftKings,2026-12-04T22:26
+401919211,2026-12-05,85,2473,IU Indianapolis Jaguars,Oakland Golden Grizzlies,False,-1.5,153.5,DraftKings,2026-12-04T22:26
+401919209,2026-12-05,2739,2750,Green Bay Phoenix,Wright State Raiders,False,6.5,143.5,DraftKings,2026-12-04T22:26
+401919051,2026-12-05,87,2628,Notre Dame Fighting Irish,TCU Horned Frogs,False,-1.5,153.5,DraftKings,2026-12-04T22:26
+401911944,2026-12-05,2433,2247,UL Monroe Warhawks,Georgia State Panthers,False,5.5,150.5,DraftKings,2026-12-04T22:26
+401911822,2026-12-05,2430,231,UNC Greensboro Spartans,Furman Paladins,False,7.5,149.5,DraftKings,2026-12-04T22:26
+401911244,2026-12-05,295,257,Old Dominion Monarchs,Richmond Spiders,False,-1.5,140.5,DraftKings,2026-12-04T22:26
+401911040,2026-12-05,189,2711,Bowling Green Falcons,Western Michigan Broncos,False,1.5,145.5,DraftKings,2026-12-04T22:26
+401909529,2026-12-05,269,275,Marquette Golden Eagles,Wisconsin Badgers,False,-6.5,142.5,DraftKings,2026-12-04T22:26
+401924899,2026-12-05,167,166,New Mexico Lobos,New Mexico State Aggies,False,-18.5,149.5,DraftKings,2026-12-04T22:26
+401925758,2026-12-05,127,2181,Michigan State Spartans,Drake Bulldogs,False,-25.5,142.5,DraftKings,2026-12-04T22:26
+401909711,2026-12-05,221,2627,Pittsburgh Panthers,Tarleton State Texans,False,-22.5,147.5,DraftKings,2026-12-04T22:26
+401929621,2026-12-05,6,2636,South Alabama Jaguars,UTSA Roadrunners,False,-5.5,144.5,DraftKings,2026-12-04T22:26
+401921760,2026-12-05,254,264,Utah Utes,Washington Huskies,False,-1.5,143.5,DraftKings,2026-12-04T22:26
+401919208,2026-12-05,2459,270,Northern Illinois Huskies,Milwaukee Panthers,False,-4.5,145.5,DraftKings,2026-12-04T22:26
+401911043,2026-12-05,2117,195,Central Michigan Chippewas,Ohio Bobcats,False,1.5,159.5,DraftKings,2026-12-04T22:26
+401917558,2026-12-05,197,2608,Oklahoma State Cowboys,Saint Mary's Gaels,False,-6.5,160.5,DraftKings,2026-12-04T22:26
+401920738,2026-12-05,252,77,BYU Cougars,Northwestern Wildcats,True,-15.5,148.5,DraftKings,2026-12-04T22:26
+401921880,2026-12-05,2483,30,Oregon Ducks,USC Trojans,False,5.5,152.5,DraftKings,2026-12-04T22:26
+401929374,2026-12-05,8,198,Arkansas Razorbacks,Oral Roberts Golden Eagles,True,-23.5,149.5,DraftKings,2026-12-04T22:26
+401913421,2026-12-05,2458,331,Northern Colorado Bears,Eastern Washington Eagles,False,2.5,152.5,DraftKings,2026-12-04T22:26
+401911823,2026-12-05,2382,2747,Mercer Bears,Wofford Terriers,False,-5.5,164.5,DraftKings,2026-12-04T22:26
+401924914,2026-12-05,21,2439,San Diego State Aztecs,UNLV Rebels,False,-7.5,153.5,DraftKings,2026-12-04T22:26
+401920384,2026-12-05,277,259,West Virginia Mountaineers,Virginia Tech Hokies,False,-7.5,146.5,DraftKings,2026-12-04T22:26
+401911042,2026-12-05,2084,193,Buffalo Bulls,Miami (OH) RedHawks,False,6.5,153.5,DraftKings,2026-12-04T22:26
+401919023,2026-12-05,2653,5,Troy Trojans,UAB Blazers,False,1.5,147.5,DraftKings,2026-12-04T22:26
+401909508,2026-12-05,305,2567,DePaul Blue Demons,SMU Mustangs,False,-7.5,147.5,DraftKings,2026-12-04T22:26
+401921067,2026-12-06,2539,233,San Francisco Dons,South Dakota Coyotes,False,-8.5,144.5,DraftKings,2026-12-04T22:26
+401921011,2026-12-06,2184,140,Duquesne Dukes,Kansas City Roos,True,-9.5,141.5,DraftKings,2026-12-04T22:26
+401919035,2026-12-06,2724,68,Wichita State Shockers,Boise State Broncos,False,-5.5,160.5,DraftKings,2026-12-04T22:26
+401917381,2026-12-06,2239,299,Cal State Fullerton Titans,Long Beach State Beach,False,-9.5,157.5,DraftKings,2026-12-04T22:26
+401929280,2026-12-06,222,2603,Villanova Wildcats,Saint Joseph's Hawks,False,-9.5,144.5,DraftKings,2026-12-04T22:26
+401920763,2026-12-06,2057,2393,Belmont Bruins,Middle Tennessee Blue Raiders,False,-6.5,141.5,DraftKings,2026-12-04T22:26
+401913424,2026-12-06,2464,147,Northern Arizona Lumberjacks,Montana State Bobcats,False,8.5,144.5,DraftKings,2026-12-04T22:26
+401911350,2026-12-06,2253,2541,Grand Canyon Lopes,Santa Clara Broncos,False,-7.5,162.5,DraftKings,2026-12-04T22:26
+401909777,2026-12-06,66,2509,Iowa State Cyclones,Purdue Boilermakers,False,-6.5,141.5,DraftKings,2026-12-04T22:26
+401909547,2026-12-06,2132,2752,Cincinnati Bearcats,Xavier Musketeers,False,-5.5,152.5,DraftKings,2026-12-04T22:26
+401929193,2026-12-06,204,2572,Oregon State Beavers,Southern Miss Golden Eagles,False,-17.5,157.5,DraftKings,2026-12-04T22:26
+401917383,2026-12-06,27,2856,UC Riverside Highlanders,California Baptist Lancers,False,-7.5,142.5,DraftKings,2026-12-04T22:26
+401913423,2026-12-06,3101,304,Utah Tech Trailblazers,Idaho State Bengals,False,-2.5,151.5,DraftKings,2026-12-04T22:26
+401911474,2026-12-06,23,2547,San José State Spartans,Seattle U Redhawks,False,2.5,144.5,DraftKings,2026-12-04T22:26
+401917384,2026-12-06,300,28,UC Irvine Anteaters,UC San Diego Tritons,False,-7.5,152.5,DraftKings,2026-12-04T22:26
+401909765,2026-12-06,38,36,Colorado Buffaloes,Colorado State Rams,False,-4.5,149.5,DraftKings,2026-12-04T22:26
+401926138,2026-12-06,26,2250,UCLA Bruins,Gonzaga Bulldogs,True,-1.5,152.5,DraftKings,2026-12-04T22:26

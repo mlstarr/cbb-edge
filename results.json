@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 03:30",
+ "generated": "2026-12-04 15:27",
  "yesterday": {
   "date": "2026-12-03",
   "summary": {
@@ -472,6 +472,19 @@
     "err_total": 3.7
    },
    {
+    "away": "Sacramento State Hornets",
+    "home": "Cal State Fullerton Titans",
+    "final": "84-94",
+    "model_margin": 13.1,
+    "model_total": 163.5,
+    "line_spread": -6.5,
+    "line_total": 166.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 3.1,
+    "err_total": -14.5
+   },
+   {
     "away": "UT Rio Grande Valley Vaqueros",
     "home": "Nicholls Colonels",
     "final": "77-72",
@@ -574,19 +587,6 @@
     "tot": "W",
     "err_margin": -15.9,
     "err_total": 3.9
-   },
-   {
-    "away": "Sacramento State Hornets",
-    "home": "Cal State Fullerton Titans",
-    "final": "84-94",
-    "model_margin": 13.1,
-    "model_total": 163.5,
-    "line_spread": -6.5,
-    "line_total": 166.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 3.1,
-    "err_total": -14.5
    },
    {
     "away": "Eastern Washington Eagles",
@@ -1408,8 +1408,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Marshall Thundering Herd +2.5 L",
-      "Texas Southern Tigers +36.5 W"
+      "Texas Southern Tigers +36.5 W",
+      "Marshall Thundering Herd +2.5 L"
      ]
     },
     "lotto": {
@@ -1418,8 +1418,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Marshall Thundering Herd +2.5 L",
       "Texas Southern Tigers +36.5 W",
+      "Marshall Thundering Herd +2.5 L",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1504,22 +1504,22 @@
  ],
  "model_only": {
   "season": {
-   "n": 1394,
-   "mae_margin": 10.57,
-   "mae_total": 14.1,
-   "bias_margin": 0.71,
-   "bias_total": -0.21,
-   "su": 0.753
+   "n": 1482,
+   "mae_margin": 10.53,
+   "mae_total": 13.98,
+   "bias_margin": 0.64,
+   "bias_total": -0.14,
+   "su": 0.748
   },
   "last7": {
-   "n": 305,
-   "mae_margin": 9.52,
-   "mae_total": 14.46,
-   "bias_margin": 1.58,
-   "bias_total": 0.55,
-   "su": 0.718
+   "n": 311,
+   "mae_margin": 9.72,
+   "mae_total": 13.83,
+   "bias_margin": 0.99,
+   "bias_total": 0.46,
+   "su": 0.723
   },
-  "through": "2026-12-01",
+  "through": "2026-12-03",
   "weekly": [
    {
     "week": 0,
@@ -1553,18 +1553,18 @@
     "n": 344,
     "mae_margin": 10.14,
     "mae_total": 14.17,
-    "bias_margin": 0.95,
+    "bias_margin": 0.94,
     "bias_total": 0.81,
     "su": 0.672
    },
    {
     "week": 4,
-    "n": 110,
-    "mae_margin": 8.8,
-    "mae_total": 14.54,
-    "bias_margin": 0.54,
-    "bias_total": -0.73,
-    "su": 0.809
+    "n": 198,
+    "mae_margin": 9.23,
+    "mae_total": 13.49,
+    "bias_margin": 0.08,
+    "bias_total": 0.03,
+    "su": 0.747
    }
   ],
   "weekly_prev": [
