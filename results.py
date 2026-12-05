@@ -18,6 +18,11 @@ def final_scores(gamesfile="data/games.parquet", finals="data/finals.csv"):
         f = pd.read_csv(finals, dtype={"game_id": str}); g = pd.concat([g, f[~f.game_id.isin(g.game_id)]])
     return g
 
+BE = 0.5238; PCT_EDGE = 7.0           # break-even cover prob at -110; default "flag by % edge" threshold used on the Today tab
+def _cdf(z): return 0.5 * (1 + np.vectorize(__import__("math").erf)(np.asarray(z, float) / 2 ** 0.5))
+def sig_margin(m): return P["sigma_margin"] / 11.79 * (11.6 + 0.11 * np.maximum(0, np.abs(m) - 10))
+def sig_total(poss): return P["sigma_total"] / 17.10 * np.clip(16.2 + 0.17 * (np.asarray(poss, float) - 64), 15.8, 18.6)
+
 def load_graded(logfile="data/predictions_log.csv", gamesfile="data/games.parquet"):
     if not os.path.exists(logfile): return pd.DataFrame()
     L = pd.read_csv(logfile, dtype={"game_id": str}); L["run"] = pd.to_datetime(L.run)
@@ -30,6 +35,7 @@ def load_graded(logfile="data/predictions_log.csv", gamesfile="data/games.parque
     d["model_margin"] = d.pts_h - d.pts_a; d["act_margin"] = d.act_h - d.act_a; d["act_total"] = d.act_h + d.act_a
     d["err_margin"] = d.model_margin - d.act_margin; d["err_total"] = d.model_total - d.act_total
     d["se"] = d.model_margin + d.line_spread; d["te"] = d.model_total - d.line_total
+    d["ps"] = _cdf(d.se.abs() / sig_margin(d.model_margin)); d["pt"] = _cdf(d.te.abs() / sig_total(d.poss))
     cov = d.act_margin + d.line_spread                                       # >0 home covers
     d["ats"] = [("" if pd.isna(s) else grade_side(c if s > 0 else -c)) for s, c in zip(d.se, cov)]
     d["tot"] = [("" if pd.isna(t) else grade_side((a - l) if t > 0 else (l - a))) for t, a, l in zip(d.te, d.act_total, d.line_total)]
@@ -66,6 +72,13 @@ def season_summary(d):
         us += (a == "W").sum() * WIN - (a == "L").sum(); ut += (t == "W").sum() * WIN - (t == "L").sum()
         cs.append(dict(date=str(day), spread=round(float(us), 2), total=round(float(ut), 2)))
     o["curve"] = cs
+    pb = []
+    for lo, hi in [(-99, 3), (3, 6), (6, 9), (9, 12), (12, 99)]:
+        m = ((d.ps - BE) * 100 >= lo) & ((d.ps - BE) * 100 < hi) & (d.ats != ""); t = ((d.pt - BE) * 100 >= lo) & ((d.pt - BE) * 100 < hi) & (d.tot != "")
+        pb.append(dict(bucket=("<3" if lo < 0 else f"{lo}-{hi}" if hi < 99 else f"{lo}+"), spread=rec(d.ats, m), total=rec(d.tot, t)))
+    o["pbuckets"] = pb
+    ms_, mt_ = ((d.ps - BE) * 100 >= PCT_EDGE) & (d.ats != ""), ((d.pt - BE) * 100 >= PCT_EDGE) & (d.tot != "")
+    o["spread_pct"] = rec(d.ats, ms_); o["total_pct"] = rec(d.tot, mt_)
     cum = dict(sw=0, sl=0, tw=0, tl=0, asw=0, asl=0, atw=0, atl=0); wl = []
     for day, x in dd.groupby("date"):
         for pre, res, m in [("s", x.ats, (x.se.abs() >= SPREAD_EDGE) & (x.ats != "")), ("t", x.tot, (x.te.abs() >= TOTAL_EDGE) & (x.tot != ""))]:
