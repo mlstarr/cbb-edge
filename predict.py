@@ -49,13 +49,15 @@ season_start = G[G.season == season].date.min()
 rows = []
 lines = pd.read_csv("data/lines.csv", dtype={"game_id": str}) if __import__("os").path.exists("data/lines.csv") else pd.DataFrame(columns=["game_id", "spread_home", "total"])
 lines = lines.set_index("game_id")
+import extras
+XF = extras.team_features(G, IDX, T, season, asof); XM, XT = extras.adjustments(XF, up.hi.values, up.ai.values, pr["poss"], p)
 for k, r in enumerate(up.itertuples()):
     mh, nh = team_miss(int(r.home_id), r.home_display_name); ma, na = team_miss(int(r.away_id), r.away_display_name)
     ph = pr["pts_h"][k] + p["tot_bias"] / 2 + p["margin_bias"] / 2 - p["k_off"] * mh + p["k_opp"] * ma
     pa = pr["pts_a"][k] + p["tot_bias"] / 2 - p["margin_bias"] / 2 - p["k_off"] * ma + p["k_opp"] * mh
     ef = float(early_factor((r.game_date - season_start).days, p))        # early-season phase adjustment (see model.early_factor)
     ph += ef * (p["early_total"] / 2 + (0 if neu[k] else p["early_margin"] / 2)); pa += ef * (p["early_total"] / 2 - (0 if neu[k] else p["early_margin"] / 2))
-    mg, tt = (ph - pa) * p.get("margin_stretch", 1.0), ph + pa                    # ratings run ~5% compressed vs real margins (backtest slope 1.06)
+    mg, tt = (ph - pa) * p.get("margin_stretch", 1.0) + XM[k], ph + pa + XT[k]                   # ratings run ~5% compressed vs real margins (backtest slope 1.06)
     ph, pa = (tt + mg) / 2, (tt - mg) / 2
     gid = str(r.game_id); ln = lines.loc[gid] if gid in lines.index else None
     rows.append(dict(game_id=gid, date=str(r.game_date.date()), home=r.home_display_name, away=r.away_display_name, neutral=bool(neu[k]),

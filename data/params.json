@@ -25,5 +25,10 @@
  "recal": {
   "last": "2026-12-02",
   "history": []
- }
+ },
+ "k_conf": 0.25,
+ "k_tr": 1.2,
+ "k_pace": 0.15,
+ "xtra_tau": 10.0,
+ "pace_mean": 69.14
 }
