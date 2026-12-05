@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 01:14",
+ "generated": "2026-12-05 05:44",
  "yesterday": {
   "date": "2026-12-04",
   "summary": {
@@ -127,6 +127,107 @@
      "total": -1.18
     }
    ],
+   "pbuckets": [
+    {
+     "bucket": "<3",
+     "spread": {
+      "w": 3,
+      "l": 5,
+      "p": 0,
+      "units": -2.27,
+      "pct": 0.375
+     },
+     "total": {
+      "w": 5,
+      "l": 4,
+      "p": 0,
+      "units": 0.55,
+      "pct": 0.556
+     }
+    },
+    {
+     "bucket": "3-6",
+     "spread": {
+      "w": 2,
+      "l": 3,
+      "p": 0,
+      "units": -1.18,
+      "pct": 0.4
+     },
+     "total": {
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "units": 0.82,
+      "pct": 0.667
+     }
+    },
+    {
+     "bucket": "6-9",
+     "spread": {
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "units": -0.09,
+      "pct": 0.5
+     },
+     "total": {
+      "w": 2,
+      "l": 1,
+      "p": 0,
+      "units": 0.82,
+      "pct": 0.667
+     }
+    },
+    {
+     "bucket": "9-12",
+     "spread": {
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "units": -1.0,
+      "pct": 0.0
+     },
+     "total": {
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "units": -0.09,
+      "pct": 0.5
+     }
+    },
+    {
+     "bucket": "12+",
+     "spread": {
+      "w": 1,
+      "l": 1,
+      "p": 0,
+      "units": -0.09,
+      "pct": 0.5
+     },
+     "total": {
+      "w": 0,
+      "l": 1,
+      "p": 0,
+      "units": -1.0,
+      "pct": 0.0
+     }
+    }
+   ],
+   "spread_pct": {
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "units": -1.09,
+    "pct": 0.333
+   },
+   "total_pct": {
+    "w": 2,
+    "l": 3,
+    "p": 0,
+    "units": -1.18,
+    "pct": 0.4
+   },
    "cum": [
     {
      "date": "2026-12-04",
@@ -229,6 +330,19 @@
    }
   ],
   "games": [
+   {
+    "away": "Grambling Tigers",
+    "home": "Tennessee State Tigers",
+    "final": "56-64",
+    "model_margin": 7.5,
+    "model_total": 152.5,
+    "line_spread": -8.5,
+    "line_total": 153.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -0.5,
+    "err_total": 32.5
+   },
    {
     "away": "Brown Bears",
     "home": "Bryant Bulldogs",
@@ -436,19 +550,6 @@
     "tot": "L",
     "err_margin": 7.2,
     "err_total": -12.5
-   },
-   {
-    "away": "Grambling Tigers",
-    "home": "Tennessee State Tigers",
-    "final": "56-64",
-    "model_margin": 7.5,
-    "model_total": 152.5,
-    "line_spread": -8.5,
-    "line_total": 153.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -0.5,
-    "err_total": 32.5
    },
    {
     "away": "Hawai'i Rainbow Warriors",
@@ -690,6 +791,107 @@
     "total": -24.0
    }
   ],
+  "pbuckets": [
+   {
+    "bucket": "<3",
+    "spread": {
+     "w": 163,
+     "l": 169,
+     "p": 0,
+     "units": -20.82,
+     "pct": 0.491
+    },
+    "total": {
+     "w": 163,
+     "l": 182,
+     "p": 0,
+     "units": -33.82,
+     "pct": 0.472
+    }
+   },
+   {
+    "bucket": "3-6",
+    "spread": {
+     "w": 87,
+     "l": 79,
+     "p": 0,
+     "units": 0.09,
+     "pct": 0.524
+    },
+    "total": {
+     "w": 72,
+     "l": 90,
+     "p": 0,
+     "units": -24.55,
+     "pct": 0.444
+    }
+   },
+   {
+    "bucket": "6-9",
+    "spread": {
+     "w": 58,
+     "l": 56,
+     "p": 0,
+     "units": -3.27,
+     "pct": 0.509
+    },
+    "total": {
+     "w": 65,
+     "l": 62,
+     "p": 0,
+     "units": -2.91,
+     "pct": 0.512
+    }
+   },
+   {
+    "bucket": "9-12",
+    "spread": {
+     "w": 50,
+     "l": 52,
+     "p": 0,
+     "units": -6.55,
+     "pct": 0.49
+    },
+    "total": {
+     "w": 55,
+     "l": 54,
+     "p": 0,
+     "units": -4.0,
+     "pct": 0.505
+    }
+   },
+   {
+    "bucket": "12+",
+    "spread": {
+     "w": 78,
+     "l": 98,
+     "p": 0,
+     "units": -27.09,
+     "pct": 0.443
+    },
+    "total": {
+     "w": 67,
+     "l": 80,
+     "p": 0,
+     "units": -19.09,
+     "pct": 0.456
+    }
+   }
+  ],
+  "spread_pct": {
+   "w": 173,
+   "l": 189,
+   "p": 0,
+   "units": -31.73,
+   "pct": 0.478
+  },
+  "total_pct": {
+   "w": 157,
+   "l": 166,
+   "p": 0,
+   "units": -23.27,
+   "pct": 0.486
+  },
   "cum": [
    {
     "date": "2026-11-14",
@@ -1245,8 +1447,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "Marshall Thundering Herd +2.5 L"
+      "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W"
      ]
     },
     "lotto": {
@@ -1255,8 +1457,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
       "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1287,8 +1489,8 @@
       "Portland State Vikings -5.5 W",
       "Cal State Northridge Matadors -3.5 W",
       "Over 141.5 (Northern/Green) W",
-      "Missouri State Bears +10.5 L",
-      "Le Moyne Dolphins -2.5 L"
+      "Le Moyne Dolphins -2.5 L",
+      "Missouri State Bears +10.5 L"
      ]
     }
    },
@@ -1368,22 +1570,22 @@
  ],
  "model_only": {
   "season": {
-   "n": 1482,
-   "mae_margin": 10.53,
-   "mae_total": 13.98,
-   "bias_margin": 0.64,
-   "bias_total": -0.14,
-   "su": 0.748
+   "n": 1500,
+   "mae_margin": 10.49,
+   "mae_total": 13.99,
+   "bias_margin": 0.61,
+   "bias_total": -0.05,
+   "su": 0.747
   },
   "last7": {
-   "n": 311,
-   "mae_margin": 9.72,
-   "mae_total": 13.83,
-   "bias_margin": 0.99,
-   "bias_total": 0.46,
-   "su": 0.723
+   "n": 280,
+   "mae_margin": 9.31,
+   "mae_total": 14.09,
+   "bias_margin": 0.52,
+   "bias_total": 0.48,
+   "su": 0.739
   },
-  "through": "2026-12-03",
+  "through": "2026-12-04",
   "weekly": [
    {
     "week": 0,
@@ -1408,7 +1610,7 @@
     "n": 309,
     "mae_margin": 11.34,
     "mae_total": 13.69,
-    "bias_margin": -0.32,
+    "bias_margin": -0.31,
     "bias_total": -1.81,
     "su": 0.748
    },
@@ -1423,12 +1625,12 @@
    },
    {
     "week": 4,
-    "n": 198,
-    "mae_margin": 9.23,
-    "mae_total": 13.49,
-    "bias_margin": 0.08,
-    "bias_total": 0.03,
-    "su": 0.747
+    "n": 216,
+    "mae_margin": 9.09,
+    "mae_total": 13.54,
+    "bias_margin": -0.06,
+    "bias_total": 0.61,
+    "su": 0.741
    }
   ],
   "weekly_prev": [
