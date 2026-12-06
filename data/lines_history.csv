@@ -2984,3 +2984,8 @@ game_id,date,home_id,away_id,home,away,neutral,spread_home,total,provider,fetche
 401906855,2026-12-07,2633,152,Tennessee Volunteers,NC State Wolfpack,True,-4.5,145.5,Draft Kings,2026-12-06T07:58
 401925868,2026-12-07,2623,202,Missouri State Bears,Tulsa Golden Hurricane,False,11.5,141.5,Draft Kings,2026-12-06T07:58
 401918059,2026-12-07,25,238,California Golden Bears,Vanderbilt Commodores,False,9.5,151.5,Draft Kings,2026-12-06T07:58
+401906855,2026-12-07,2633,152,Tennessee Volunteers,NC State Wolfpack,True,-5.5,146.5,DraftKings,2026-12-06T22:19
+401925868,2026-12-07,2623,202,Missouri State Bears,Tulsa Golden Hurricane,False,11.5,141.5,DraftKings,2026-12-06T22:19
+401918059,2026-12-07,25,238,California Golden Bears,Vanderbilt Commodores,False,9.5,151.5,DraftKings,2026-12-06T22:19
+401921882,2026-12-08,2294,84,Iowa Hawkeyes,Indiana Hoosiers,False,-3.5,139.5,DraftKings,2026-12-06T22:19
+401918458,2026-12-08,145,2729,Ole Miss Rebels,William & Mary Tribe,False,-24.5,158.5,DraftKings,2026-12-06T22:19
