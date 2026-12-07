@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-06 19:13",
+ "generated": "2026-12-07 01:45",
  "yesterday": {
   "date": "2026-12-06",
   "summary": {
-   "games": 33,
-   "with_lines": 32,
+   "games": 35,
+   "with_lines": 34,
    "spread_all": {
-    "w": 16,
-    "l": 16,
+    "w": 17,
+    "l": 17,
     "p": 0,
-    "units": -1.45,
+    "units": -1.55,
     "pct": 0.5
    },
    "spread_edge": {
@@ -20,11 +20,11 @@
     "pct": 0.0
    },
    "total_all": {
-    "w": 19,
-    "l": 13,
+    "w": 20,
+    "l": 14,
     "p": 0,
-    "units": 4.27,
-    "pct": 0.594
+    "units": 4.18,
+    "pct": 0.588
    },
    "total_edge": {
     "w": 6,
@@ -37,17 +37,17 @@
     {
      "bucket": "0-2",
      "spread": {
-      "w": 8,
+      "w": 9,
       "l": 9,
       "p": 0,
-      "units": -1.73,
-      "pct": 0.471
+      "units": -0.82,
+      "pct": 0.5
      },
      "total": {
-      "w": 8,
-      "l": 8,
+      "w": 9,
+      "l": 9,
       "p": 0,
-      "units": -0.73,
+      "units": -0.82,
       "pct": 0.5
      }
     },
@@ -55,10 +55,10 @@
      "bucket": "2-4",
      "spread": {
       "w": 8,
-      "l": 4,
+      "l": 5,
       "p": 0,
-      "units": 3.27,
-      "pct": 0.667
+      "units": 2.27,
+      "pct": 0.615
      },
      "total": {
       "w": 5,
@@ -131,17 +131,17 @@
     {
      "bucket": "<3",
      "spread": {
-      "w": 8,
+      "w": 9,
       "l": 8,
       "p": 0,
-      "units": -0.73,
-      "pct": 0.5
+      "units": 0.18,
+      "pct": 0.529
      },
      "total": {
-      "w": 9,
-      "l": 9,
+      "w": 10,
+      "l": 10,
       "p": 0,
-      "units": -0.82,
+      "units": -0.91,
       "pct": 0.5
      }
     },
@@ -166,10 +166,10 @@
      "bucket": "6-9",
      "spread": {
       "w": 4,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 3.64,
-      "pct": 1.0
+      "units": 2.64,
+      "pct": 0.8
      },
      "total": {
       "w": 3,
@@ -235,17 +235,17 @@
      "sl": 5,
      "tw": 6,
      "tl": 3,
-     "asw": 16,
-     "asl": 16,
-     "atw": 19,
-     "atl": 13
+     "asw": 17,
+     "asl": 17,
+     "atw": 20,
+     "atl": 14
     }
    ],
-   "mae_margin": 11.09,
-   "mae_total": 12.29,
-   "bias_margin": 3.34,
-   "bias_total": 0.39,
-   "su": 0.788
+   "mae_margin": 10.89,
+   "mae_total": 12.04,
+   "bias_margin": 3.59,
+   "bias_total": -0.08,
+   "su": 0.771
   },
   "plays": [
    {
@@ -430,30 +430,30 @@
     "err_total": 5.7
    },
    {
-    "away": "Mississippi Valley State Delta Devils",
-    "home": "North Texas Mean Green",
-    "final": "60-67",
-    "model_margin": 24.3,
-    "model_total": 135.0,
-    "line_spread": -26.5,
-    "line_total": 143.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 17.3,
-    "err_total": 8.0
+    "away": "Longwood Lancers",
+    "home": "James Madison Dukes",
+    "final": "81-79",
+    "model_margin": 13.2,
+    "model_total": 156.0,
+    "line_spread": -9.5,
+    "line_total": 157.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": 15.2,
+    "err_total": -4.0
    },
    {
-    "away": "Arkansas-Pine Bluff Golden Lions",
-    "home": "Texas A&M Aggies",
-    "final": "42-120",
-    "model_margin": 45.4,
-    "model_total": 162.8,
-    "line_spread": -48.5,
-    "line_total": 167.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -32.6,
-    "err_total": 0.8
+    "away": "UT Martin Skyhawks",
+    "home": "South Carolina Gamecocks",
+    "final": "57-64",
+    "model_margin": 13.2,
+    "model_total": 138.6,
+    "line_spread": -14.5,
+    "line_total": 138.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 6.2,
+    "err_total": 17.6
    },
    {
     "away": "Eastern Kentucky Colonels",
@@ -469,6 +469,19 @@
     "err_total": -3.3
    },
    {
+    "away": "Mississippi Valley State Delta Devils",
+    "home": "North Texas Mean Green",
+    "final": "60-67",
+    "model_margin": 24.3,
+    "model_total": 135.0,
+    "line_spread": -26.5,
+    "line_total": 143.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 17.3,
+    "err_total": 8.0
+   },
+   {
     "away": "Murray State Racers",
     "home": "Georgia Tech Yellow Jackets",
     "final": "88-77",
@@ -480,19 +493,6 @@
     "tot": "W",
     "err_margin": 2.4,
     "err_total": 0.9
-   },
-   {
-    "away": "Longwood Lancers",
-    "home": "James Madison Dukes",
-    "final": "81-79",
-    "model_margin": 13.2,
-    "model_total": 156.0,
-    "line_spread": -9.5,
-    "line_total": 157.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 15.2,
-    "err_total": -4.0
    },
    {
     "away": "Pacific Tigers",
@@ -508,19 +508,6 @@
     "err_total": 21.0
    },
    {
-    "away": "Brown Bears",
-    "home": "Central Connecticut Blue Devils",
-    "final": "65-76",
-    "model_margin": -2.5,
-    "model_total": 133.4,
-    "line_spread": 4.5,
-    "line_total": 131.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -13.5,
-    "err_total": -7.6
-   },
-   {
     "away": "American University Eagles",
     "home": "UCF Knights",
     "final": "58-86",
@@ -534,17 +521,17 @@
     "err_total": 12.6
    },
    {
-    "away": "Butler Bulldogs",
-    "home": "North Carolina Tar Heels",
-    "final": "80-84",
-    "model_margin": 8.0,
-    "model_total": 156.7,
-    "line_spread": -6.5,
-    "line_total": 156.5,
-    "ats": "L",
+    "away": "Little Rock Trojans",
+    "home": "Arkansas State Red Wolves",
+    "final": "77-88",
+    "model_margin": 13.0,
+    "model_total": 169.8,
+    "line_spread": -10.5,
+    "line_total": 170.5,
+    "ats": "W",
     "tot": "W",
-    "err_margin": 4.0,
-    "err_total": -7.3
+    "err_margin": 2.0,
+    "err_total": 4.8
    },
    {
     "away": "Maryland Terrapins",
@@ -651,17 +638,17 @@
     "err_total": 15.6
    },
    {
-    "away": "Little Rock Trojans",
-    "home": "Arkansas State Red Wolves",
-    "final": "77-88",
-    "model_margin": 13.0,
-    "model_total": 169.8,
-    "line_spread": -10.5,
-    "line_total": 170.5,
+    "away": "Brown Bears",
+    "home": "Central Connecticut Blue Devils",
+    "final": "65-76",
+    "model_margin": -2.5,
+    "model_total": 133.4,
+    "line_spread": 4.5,
+    "line_total": 131.5,
     "ats": "W",
     "tot": "W",
-    "err_margin": 2.0,
-    "err_total": 4.8
+    "err_margin": -13.5,
+    "err_total": -7.6
    },
    {
     "away": "Fairfield Stags",
@@ -755,19 +742,6 @@
     "err_total": -33.0
    },
    {
-    "away": "UT Martin Skyhawks",
-    "home": "South Carolina Gamecocks",
-    "final": "57-64",
-    "model_margin": 13.2,
-    "model_total": 138.6,
-    "line_spread": -14.5,
-    "line_total": 138.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 6.2,
-    "err_total": 17.6
-   },
-   {
     "away": "North Alabama Lions",
     "home": "Charlotte 49ers",
     "final": "78-89",
@@ -779,6 +753,19 @@
     "tot": "W",
     "err_margin": 4.2,
     "err_total": -20.2
+   },
+   {
+    "away": "Butler Bulldogs",
+    "home": "North Carolina Tar Heels",
+    "final": "80-84",
+    "model_margin": 8.0,
+    "model_total": 156.7,
+    "line_spread": -6.5,
+    "line_total": 156.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 4.0,
+    "err_total": -7.3
    },
    {
     "away": "Southeast Missouri State Redhawks",
@@ -794,6 +781,19 @@
     "err_total": -9.8
    },
    {
+    "away": "Arkansas-Pine Bluff Golden Lions",
+    "home": "Texas A&M Aggies",
+    "final": "42-120",
+    "model_margin": 45.4,
+    "model_total": 162.8,
+    "line_spread": -48.5,
+    "line_total": 167.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -32.6,
+    "err_total": 0.8
+   },
+   {
     "away": "Tulsa Golden Hurricane",
     "home": "Missouri State Bears",
     "final": "75-50",
@@ -805,6 +805,32 @@
     "tot": "L",
     "err_margin": 17.8,
     "err_total": 18.4
+   },
+   {
+    "away": "Vanderbilt Commodores",
+    "home": "California Golden Bears",
+    "final": "87-70",
+    "model_margin": -10.9,
+    "model_total": 151.5,
+    "line_spread": 9.5,
+    "line_total": 151.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 6.1,
+    "err_total": -5.5
+   },
+   {
+    "away": "NC State Wolfpack",
+    "home": "Tennessee Volunteers",
+    "final": "79-78",
+    "model_margin": 8.2,
+    "model_total": 146.7,
+    "line_spread": -5.5,
+    "line_total": 146.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 9.2,
+    "err_total": -10.3
    },
    {
     "away": "North Carolina Wesleyan Battling Bishops",
@@ -822,13 +848,13 @@
   ]
  },
  "season": {
-  "games": 1074,
-  "with_lines": 1035,
+  "games": 1076,
+  "with_lines": 1037,
   "spread_all": {
-   "w": 509,
-   "l": 526,
+   "w": 510,
+   "l": 527,
    "p": 0,
-   "units": -63.27,
+   "units": -63.36,
    "pct": 0.492
   },
   "spread_edge": {
@@ -839,10 +865,10 @@
    "pct": 0.462
   },
   "total_all": {
-   "w": 497,
-   "l": 538,
+   "w": 498,
+   "l": 539,
    "p": 0,
-   "units": -86.18,
+   "units": -86.27,
    "pct": 0.48
   },
   "total_edge": {
@@ -856,17 +882,17 @@
    {
     "bucket": "0-2",
     "spread": {
-     "w": 233,
+     "w": 234,
      "l": 236,
      "p": 0,
-     "units": -24.18,
-     "pct": 0.497
+     "units": -23.27,
+     "pct": 0.498
     },
     "total": {
-     "w": 172,
-     "l": 190,
+     "w": 173,
+     "l": 191,
      "p": 0,
-     "units": -33.64,
+     "units": -33.73,
      "pct": 0.475
     }
    },
@@ -874,10 +900,10 @@
     "bucket": "2-4",
     "spread": {
      "w": 171,
-     "l": 150,
+     "l": 151,
      "p": 0,
-     "units": 5.45,
-     "pct": 0.533
+     "units": 4.45,
+     "pct": 0.531
     },
     "total": {
      "w": 138,
@@ -1060,17 +1086,17 @@
    {
     "bucket": "<3",
     "spread": {
-     "w": 198,
+     "w": 199,
      "l": 200,
      "p": 0,
-     "units": -20.0,
-     "pct": 0.497
+     "units": -19.09,
+     "pct": 0.499
     },
     "total": {
-     "w": 200,
-     "l": 222,
+     "w": 201,
+     "l": 223,
      "p": 0,
-     "units": -40.18,
+     "units": -40.27,
      "pct": 0.474
     }
    },
@@ -1095,10 +1121,10 @@
     "bucket": "6-9",
     "spread": {
      "w": 71,
-     "l": 68,
+     "l": 69,
      "p": 0,
-     "units": -3.45,
-     "pct": 0.511
+     "units": -4.45,
+     "pct": 0.507
     },
     "total": {
      "w": 74,
@@ -1406,17 +1432,17 @@
     "sl": 203,
     "tw": 187,
     "tl": 192,
-    "asw": 509,
-    "asl": 526,
-    "atw": 497,
-    "atl": 538
+    "asw": 510,
+    "asl": 527,
+    "atw": 498,
+    "atl": 539
    }
   ],
-  "mae_margin": 10.28,
-  "mae_total": 13.8,
-  "bias_margin": 0.01,
-  "bias_total": 0.64,
-  "su": 0.718
+  "mae_margin": 10.27,
+  "mae_total": 13.79,
+  "bias_margin": 0.03,
+  "bias_total": 0.62,
+  "su": 0.717
  },
  "parlays": {
   "days": [
@@ -1678,8 +1704,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "Marshall Thundering Herd +2.5 L"
+      "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W"
      ]
     },
     "lotto": {
@@ -1688,8 +1714,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
       "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1717,11 +1743,11 @@
       "Cal State Fullerton Titans -6.5 W",
       "Coppin State Eagles +30.5 L",
       "Over 145.5 (Utah/Long) W",
-      "Portland State Vikings -5.5 W",
       "Cal State Northridge Matadors -3.5 W",
+      "Portland State Vikings -5.5 W",
       "Over 141.5 (Northern/Green) W",
-      "Missouri State Bears +10.5 L",
-      "Le Moyne Dolphins -2.5 L"
+      "Le Moyne Dolphins -2.5 L",
+      "Missouri State Bears +10.5 L"
      ]
     }
    },
@@ -1773,8 +1799,8 @@
       "Northwestern Wildcats +14.5 L",
       "Over 141.5 (Arizona/Oklahoma) L",
       "Michigan Wolverines +5.5 W",
-      "Over 147.5 (Cleveland/Purdue) L",
       "Over 139.5 (Richmond/Old) L",
+      "Over 147.5 (Cleveland/Purdue) L",
       "Hofstra Pride +25.5 W",
       "Over 139.5 (Kansas/Duquesne) W"
      ]
@@ -1847,11 +1873,11 @@
   },
   {
    "week": "2026-11-30",
-   "n": 311,
-   "model_m": 9.19,
-   "market_m": 8.93,
-   "model_t": 12.77,
-   "market_t": 12.56
+   "n": 313,
+   "model_m": 9.18,
+   "market_m": 8.92,
+   "model_t": 12.74,
+   "market_t": 12.53
   }
  ],
  "model_only": {
@@ -2104,17 +2130,17 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 952,
+  "n_games": 954,
   "spread": {
-   "n": 337,
+   "n": 338,
    "avg": 0.73,
-   "beat": 0.475,
+   "beat": 0.476,
    "lost": 0.16,
    "at_open": {
     "w": 176,
-    "l": 161,
-    "pct": 0.522,
-    "units": -1.0
+    "l": 162,
+    "pct": 0.521,
+    "units": -2.0
    }
   },
   "total": {
@@ -2131,12 +2157,12 @@
   },
   "spread_split": {
    "market moved toward us": {
-    "n": 160,
+    "n": 161,
     "rec": {
      "w": 96,
-     "l": 64,
-     "pct": 0.6,
-     "units": 23.27
+     "l": 65,
+     "pct": 0.596,
+     "units": 22.27
     }
    },
    "no move": {
