@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 15:20:25.858846",
+ "generated": "2026-12-06 19:13:09.552168",
  "data_through": "2026-12-05",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -957,8 +957,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -24.5,
-   "line_total": 158.5
+   "line_spread": -21.5,
+   "line_total": 157.5
   },
   {
    "game_id": "401925052",
@@ -1043,7 +1043,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -3.5,
+   "line_spread": -2.5,
    "line_total": 139.5
   },
   {
@@ -1089,8 +1089,8 @@
    "out_away": [
     "Amar Hot (18 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -12.5,
+   "line_total": 152.5
   },
   {
    "game_id": "401920871",
@@ -1135,8 +1135,8 @@
     "Kris Keinys (20 mpg, auto 50%)",
     "Shawn Simmons II (14 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 1.5,
+   "line_total": 138.5
   },
   {
    "game_id": "401920204",
@@ -1175,8 +1175,8 @@
    "out_away": [
     "Hunter Te Ratana (21 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 3.5,
+   "line_total": 133.5
   },
   {
    "game_id": "401911205",
@@ -1196,8 +1196,8 @@
    "out_away": [
     "Raysean Johnson (21 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -14.5,
+   "line_total": 140.5
   },
   {
    "game_id": "401906796",
@@ -1218,8 +1218,8 @@
     "Diovion Famakinde (20 mpg, auto 50%)",
     "Devontes Cobbs (16 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -25.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401918059",
@@ -1241,8 +1241,8 @@
    "out_away": [
     "T.O. Barrett (17 mpg, auto 50%)"
    ],
-   "line_spread": 9.5,
-   "line_total": 151.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401906855",
@@ -1260,8 +1260,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -5.5,
-   "line_total": 146.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401925868",
@@ -1281,8 +1281,8 @@
     "Trey Williams Jr. (35 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 11.5,
-   "line_total": 141.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401909791",
