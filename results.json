@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 23:58",
+ "generated": "2026-12-08 04:08",
  "yesterday": {
   "date": "2026-12-07",
   "summary": {
@@ -300,16 +300,6 @@
    },
    {
     "date": "2026-12-07",
-    "game": "Alabama A&M Bulldogs @ Mississippi State Bulldogs",
-    "final": "57-89",
-    "kind": "Total",
-    "pick": "Over 145.5",
-    "edge": 4.1,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-07",
     "game": "Alabama State Hornets @ Oklahoma Sooners",
     "final": "45-86",
     "kind": "Spread",
@@ -317,6 +307,16 @@
     "edge": 4.1,
     "result": "L",
     "units": -1.0
+   },
+   {
+    "date": "2026-12-07",
+    "game": "Alabama A&M Bulldogs @ Mississippi State Bulldogs",
+    "final": "57-89",
+    "kind": "Total",
+    "pick": "Over 145.5",
+    "edge": 4.1,
+    "result": "W",
+    "units": 0.91
    },
    {
     "date": "2026-12-07",
@@ -351,17 +351,17 @@
   ],
   "games": [
    {
-    "away": "Alabama A&M Bulldogs",
-    "home": "Mississippi State Bulldogs",
-    "final": "57-89",
-    "model_margin": 21.6,
-    "model_total": 149.6,
-    "line_spread": -26.5,
-    "line_total": 145.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -10.4,
-    "err_total": 3.6
+    "away": "Fairleigh Dickinson Knights",
+    "home": "Fordham Rams",
+    "final": "88-89",
+    "model_margin": 14.8,
+    "model_total": 137.2,
+    "line_spread": -15.5,
+    "line_total": 139.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 13.8,
+    "err_total": -39.8
    },
    {
     "away": "Mercyhurst Lakers",
@@ -375,19 +375,6 @@
     "tot": "L",
     "err_margin": 2.7,
     "err_total": -45.5
-   },
-   {
-    "away": "Fairleigh Dickinson Knights",
-    "home": "Fordham Rams",
-    "final": "88-89",
-    "model_margin": 14.8,
-    "model_total": 137.2,
-    "line_spread": -15.5,
-    "line_total": 139.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 13.8,
-    "err_total": -39.8
    },
    {
     "away": "North Carolina Central Eagles",
@@ -507,6 +494,19 @@
     "err_total": -14.0
    },
    {
+    "away": "William & Mary Tribe",
+    "home": "Ole Miss Rebels",
+    "final": "72-93",
+    "model_margin": 22.1,
+    "model_total": 159.1,
+    "line_spread": -21.5,
+    "line_total": 157.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 1.1,
+    "err_total": -5.9
+   },
+   {
     "away": "Alabama State Hornets",
     "home": "Oklahoma Sooners",
     "final": "45-86",
@@ -520,17 +520,17 @@
     "err_total": 12.6
    },
    {
-    "away": "William & Mary Tribe",
-    "home": "Ole Miss Rebels",
-    "final": "72-93",
-    "model_margin": 22.1,
-    "model_total": 159.1,
-    "line_spread": -21.5,
-    "line_total": 157.5,
+    "away": "Alabama A&M Bulldogs",
+    "home": "Mississippi State Bulldogs",
+    "final": "57-89",
+    "model_margin": 21.6,
+    "model_total": 149.6,
+    "line_spread": -26.5,
+    "line_total": 145.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": 1.1,
-    "err_total": -5.9
+    "err_margin": -10.4,
+    "err_total": 3.6
    }
   ]
  },
@@ -1379,8 +1379,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "Marshall Thundering Herd +2.5 L"
+      "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W"
      ]
     },
     "lotto": {
@@ -1389,8 +1389,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
       "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1418,8 +1418,8 @@
       "Cal State Fullerton Titans -6.5 W",
       "Coppin State Eagles +30.5 L",
       "Over 145.5 (Utah/Long) W",
-      "Cal State Northridge Matadors -3.5 W",
       "Portland State Vikings -5.5 W",
+      "Cal State Northridge Matadors -3.5 W",
       "Over 141.5 (Northern/Green) W",
       "Le Moyne Dolphins -2.5 L",
       "Missouri State Bears +10.5 L"
@@ -1474,8 +1474,8 @@
       "Northwestern Wildcats +14.5 L",
       "Over 141.5 (Arizona/Oklahoma) L",
       "Michigan Wolverines +5.5 W",
-      "Over 147.5 (Cleveland/Purdue) L",
       "Over 139.5 (Richmond/Old) L",
+      "Over 147.5 (Cleveland/Purdue) L",
       "Hofstra Pride +25.5 W",
       "Over 139.5 (Kansas/Duquesne) W"
      ]
