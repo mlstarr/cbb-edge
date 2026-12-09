@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 22:16",
+ "generated": "2026-12-09 04:51",
  "yesterday": {
   "date": "2026-12-08",
   "summary": {
@@ -601,17 +601,17 @@
   ],
   "games": [
    {
-    "away": "Milwaukee Panthers",
-    "home": "South Dakota State Jackrabbits",
-    "final": "76-84",
-    "model_margin": 8.4,
-    "model_total": 150.6,
-    "line_spread": -5.5,
-    "line_total": 146.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 0.4,
-    "err_total": -9.4
+    "away": "Green Bay Phoenix",
+    "home": "Bradley Braves",
+    "final": "70-60",
+    "model_margin": 2.7,
+    "model_total": 137.7,
+    "line_spread": -1.5,
+    "line_total": 133.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": 12.7,
+    "err_total": 7.7
    },
    {
     "away": "Jackson State Tigers",
@@ -640,17 +640,30 @@
     "err_total": -15.8
    },
    {
-    "away": "Green Bay Phoenix",
-    "home": "Bradley Braves",
-    "final": "70-60",
-    "model_margin": 2.7,
-    "model_total": 137.7,
-    "line_spread": -1.5,
-    "line_total": 133.5,
+    "away": "Bucknell Bison",
+    "home": "UMBC Retrievers",
+    "final": "51-49",
+    "model_margin": 5.8,
+    "model_total": 145.8,
+    "line_spread": -4.5,
+    "line_total": 143.5,
     "ats": "L",
     "tot": "L",
-    "err_margin": 12.7,
-    "err_total": 7.7
+    "err_margin": 7.8,
+    "err_total": 45.8
+   },
+   {
+    "away": "Milwaukee Panthers",
+    "home": "South Dakota State Jackrabbits",
+    "final": "76-84",
+    "model_margin": 8.4,
+    "model_total": 150.6,
+    "line_spread": -5.5,
+    "line_total": 146.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 0.4,
+    "err_total": -9.4
    },
    {
     "away": "UT Rio Grande Valley Vaqueros",
@@ -666,58 +679,6 @@
     "err_total": 34.7
    },
    {
-    "away": "Alabama State Hornets",
-    "home": "TCU Horned Frogs",
-    "final": "51-88",
-    "model_margin": 27.3,
-    "model_total": 151.5,
-    "line_spread": -31.5,
-    "line_total": 146.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -9.7,
-    "err_total": 12.5
-   },
-   {
-    "away": "UAlbany Great Danes",
-    "home": "Cornell Big Red",
-    "final": "70-89",
-    "model_margin": 17.0,
-    "model_total": 163.6,
-    "line_spread": -10.5,
-    "line_total": 158.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -2.0,
-    "err_total": 4.6
-   },
-   {
-    "away": "Omaha Mavericks",
-    "home": "Texas Tech Red Raiders",
-    "final": "38-79",
-    "model_margin": 29.5,
-    "model_total": 141.5,
-    "line_spread": -32.5,
-    "line_total": 143.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -11.5,
-    "err_total": 24.5
-   },
-   {
-    "away": "Bucknell Bison",
-    "home": "UMBC Retrievers",
-    "final": "51-49",
-    "model_margin": 5.8,
-    "model_total": 145.8,
-    "line_spread": -4.5,
-    "line_total": 143.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 7.8,
-    "err_total": 45.8
-   },
-   {
     "away": "Denver Pioneers",
     "home": "Kansas City Roos",
     "final": "77-74",
@@ -729,6 +690,19 @@
     "tot": "W",
     "err_margin": 3.5,
     "err_total": -2.2
+   },
+   {
+    "away": "UTSA Roadrunners",
+    "home": "SMU Mustangs",
+    "final": "46-103",
+    "model_margin": 22.4,
+    "model_total": 158.3,
+    "line_spread": -18.5,
+    "line_total": 158.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -34.6,
+    "err_total": 9.3
    },
    {
     "away": "Wagner Seahawks",
@@ -822,19 +796,6 @@
     "err_total": 27.8
    },
    {
-    "away": "UTSA Roadrunners",
-    "home": "SMU Mustangs",
-    "final": "46-103",
-    "model_margin": 22.4,
-    "model_total": 158.3,
-    "line_spread": -18.5,
-    "line_total": 158.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -34.6,
-    "err_total": 9.3
-   },
-   {
     "away": "Morgan State Bears",
     "home": "George Mason Patriots",
     "final": "64-93",
@@ -846,6 +807,32 @@
     "tot": "L",
     "err_margin": 0.7,
     "err_total": -20.7
+   },
+   {
+    "away": "Boston University Terriers",
+    "home": "Saint Joseph's Hawks",
+    "final": "63-74",
+    "model_margin": 11.7,
+    "model_total": 149.1,
+    "line_spread": -9.5,
+    "line_total": 145.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 0.7,
+    "err_total": 12.1
+   },
+   {
+    "away": "Alabama State Hornets",
+    "home": "TCU Horned Frogs",
+    "final": "51-88",
+    "model_margin": 27.3,
+    "model_total": 151.5,
+    "line_spread": -31.5,
+    "line_total": 146.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -9.7,
+    "err_total": 12.5
    },
    {
     "away": "Loyola Maryland Greyhounds",
@@ -978,17 +965,30 @@
     "err_total": 27.9
    },
    {
-    "away": "Boston University Terriers",
-    "home": "Saint Joseph's Hawks",
-    "final": "63-74",
-    "model_margin": 11.7,
-    "model_total": 149.1,
-    "line_spread": -9.5,
-    "line_total": 145.5,
+    "away": "Omaha Mavericks",
+    "home": "Texas Tech Red Raiders",
+    "final": "38-79",
+    "model_margin": 29.5,
+    "model_total": 141.5,
+    "line_spread": -32.5,
+    "line_total": 143.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -11.5,
+    "err_total": 24.5
+   },
+   {
+    "away": "UAlbany Great Danes",
+    "home": "Cornell Big Red",
+    "final": "70-89",
+    "model_margin": 17.0,
+    "model_total": 163.6,
+    "line_spread": -10.5,
+    "line_total": 158.5,
     "ats": "W",
-    "tot": "L",
-    "err_margin": 0.7,
-    "err_total": 12.1
+    "tot": "W",
+    "err_margin": -2.0,
+    "err_total": 4.6
    },
    {
     "away": "Northwestern State Demons",
@@ -2170,9 +2170,9 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
-      "Bethune-Cookman Wildcats +33.5 W"
+      "Bethune-Cookman Wildcats +33.5 W",
+      "Cornell Big Red -10.5 W"
      ]
     },
     "lotto": {
@@ -2180,9 +2180,9 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
       "Bethune-Cookman Wildcats +33.5 W",
+      "Cornell Big Red -10.5 W",
       "Mississippi Valley State Delta Devils +43.5 W",
       "Over 144.5 (Long/San) W",
       "Over 139.5 (Purdue/Wisconsin) L",
