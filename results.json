@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 22:38",
+ "generated": "2026-12-10 02:10",
  "yesterday": {
   "date": "2026-12-09",
   "summary": {
@@ -526,43 +526,17 @@
     "err_total": 9.5
    },
    {
-    "away": "UT Martin Skyhawks",
-    "home": "North Alabama Lions",
-    "final": "83-67",
-    "model_margin": -2.7,
-    "model_total": 145.6,
-    "line_spread": 4.5,
-    "line_total": 145.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 13.3,
-    "err_total": -4.4
-   },
-   {
-    "away": "Duquesne Dukes",
-    "home": "Robert Morris Colonials",
-    "final": "43-66",
-    "model_margin": -6.7,
-    "model_total": 138.2,
-    "line_spread": 10.5,
-    "line_total": 132.5,
+    "away": "UT Arlington Mavericks",
+    "home": "Stephen F. Austin Lumberjacks",
+    "final": "79-90",
+    "model_margin": 11.4,
+    "model_total": 147.4,
+    "line_spread": -7.5,
+    "line_total": 149.5,
     "ats": "W",
     "tot": "L",
-    "err_margin": -29.7,
-    "err_total": 29.2
-   },
-   {
-    "away": "Southeast Missouri State Redhawks",
-    "home": "Southern Illinois Salukis",
-    "final": "55-77",
-    "model_margin": 11.3,
-    "model_total": 157.1,
-    "line_spread": -10.5,
-    "line_total": 156.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -10.7,
-    "err_total": 25.1
+    "err_margin": 0.4,
+    "err_total": -21.6
    },
    {
     "away": "Arkansas-Pine Bluff Golden Lions",
@@ -578,6 +552,45 @@
     "err_total": -11.2
    },
    {
+    "away": "Queens University Royals",
+    "home": "Baylor Bears",
+    "final": "60-85",
+    "model_margin": 22.8,
+    "model_total": 167.8,
+    "line_spread": -26.5,
+    "line_total": 164.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -2.2,
+    "err_total": 22.8
+   },
+   {
+    "away": "Southeast Missouri State Redhawks",
+    "home": "Southern Illinois Salukis",
+    "final": "55-77",
+    "model_margin": 11.3,
+    "model_total": 157.1,
+    "line_spread": -10.5,
+    "line_total": 156.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -10.7,
+    "err_total": 25.1
+   },
+   {
+    "away": "Duquesne Dukes",
+    "home": "Robert Morris Colonials",
+    "final": "43-66",
+    "model_margin": -6.7,
+    "model_total": 138.2,
+    "line_spread": 10.5,
+    "line_total": 132.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -29.7,
+    "err_total": 29.2
+   },
+   {
     "away": "Michigan State Spartans",
     "home": "Maryland Terrapins",
     "final": "76-66",
@@ -589,19 +602,6 @@
     "tot": "L",
     "err_margin": 3.4,
     "err_total": 4.8
-   },
-   {
-    "away": "Northeastern Huskies",
-    "home": "Boston College Eagles",
-    "final": "58-80",
-    "model_margin": 13.7,
-    "model_total": 147.3,
-    "line_spread": -15.5,
-    "line_total": 142.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -8.3,
-    "err_total": 9.3
    },
    {
     "away": "NJIT Highlanders",
@@ -617,30 +617,30 @@
     "err_total": 3.5
    },
    {
-    "away": "Cal State Northridge Matadors",
-    "home": "Fresno State Bulldogs",
-    "final": "75-89",
-    "model_margin": 3.6,
-    "model_total": 167.2,
-    "line_spread": -2.5,
-    "line_total": 164.5,
-    "ats": "W",
+    "away": "Northeastern Huskies",
+    "home": "Boston College Eagles",
+    "final": "58-80",
+    "model_margin": 13.7,
+    "model_total": 147.3,
+    "line_spread": -15.5,
+    "line_total": 142.5,
+    "ats": "L",
     "tot": "L",
-    "err_margin": -10.4,
-    "err_total": 3.2
+    "err_margin": -8.3,
+    "err_total": 9.3
    },
    {
-    "away": "Queens University Royals",
-    "home": "Baylor Bears",
-    "final": "60-85",
-    "model_margin": 22.8,
-    "model_total": 167.8,
-    "line_spread": -26.5,
-    "line_total": 164.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": -2.2,
-    "err_total": 22.8
+    "away": "UT Martin Skyhawks",
+    "home": "North Alabama Lions",
+    "final": "83-67",
+    "model_margin": -2.7,
+    "model_total": 145.6,
+    "line_spread": 4.5,
+    "line_total": 145.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 13.3,
+    "err_total": -4.4
    },
    {
     "away": "The Citadel Bulldogs",
@@ -682,17 +682,17 @@
     "err_total": 33.2
    },
    {
-    "away": "California Baptist Lancers",
-    "home": "Utah Utes",
-    "final": "80-77",
-    "model_margin": 11.5,
-    "model_total": 136.7,
-    "line_spread": -13.5,
-    "line_total": 135.5,
+    "away": "Cal State Northridge Matadors",
+    "home": "Fresno State Bulldogs",
+    "final": "75-89",
+    "model_margin": 3.6,
+    "model_total": 167.2,
+    "line_spread": -2.5,
+    "line_total": 164.5,
     "ats": "W",
-    "tot": "W",
-    "err_margin": 14.5,
-    "err_total": -20.3
+    "tot": "L",
+    "err_margin": -10.4,
+    "err_total": 3.2
    },
    {
     "away": "UMass Lowell River Hawks",
@@ -877,43 +877,17 @@
     "err_total": -12.5
    },
    {
-    "away": "Incarnate Word Cardinals",
-    "home": "Gonzaga Bulldogs",
-    "final": "55-88",
-    "model_margin": 33.4,
-    "model_total": 150.1,
-    "line_spread": -35.5,
-    "line_total": 149.5,
+    "away": "California Baptist Lancers",
+    "home": "Utah Utes",
+    "final": "80-77",
+    "model_margin": 11.5,
+    "model_total": 136.7,
+    "line_spread": -13.5,
+    "line_total": 135.5,
     "ats": "W",
-    "tot": "L",
-    "err_margin": 0.4,
-    "err_total": 7.1
-   },
-   {
-    "away": "UT Arlington Mavericks",
-    "home": "Stephen F. Austin Lumberjacks",
-    "final": "79-90",
-    "model_margin": 11.4,
-    "model_total": 147.4,
-    "line_spread": -7.5,
-    "line_total": 149.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 0.4,
-    "err_total": -21.6
-   },
-   {
-    "away": "Loyola Marymount Lions",
-    "home": "Nevada Wolf Pack",
-    "final": "68-78",
-    "model_margin": 14.7,
-    "model_total": 146.9,
-    "line_spread": -12.5,
-    "line_total": 147.5,
-    "ats": "L",
     "tot": "W",
-    "err_margin": 4.7,
-    "err_total": 0.9
+    "err_margin": 14.5,
+    "err_total": -20.3
    },
    {
     "away": "Prairie View A&M Panthers",
@@ -929,17 +903,17 @@
     "err_total": 4.5
    },
    {
-    "away": "Utah State Aggies",
-    "home": "BYU Cougars",
-    "final": "95-82",
-    "model_margin": -1.5,
-    "model_total": 166.5,
-    "line_spread": -5.5,
-    "line_total": 164.5,
+    "away": "Incarnate Word Cardinals",
+    "home": "Gonzaga Bulldogs",
+    "final": "55-88",
+    "model_margin": 33.4,
+    "model_total": 150.1,
+    "line_spread": -35.5,
+    "line_total": 149.5,
     "ats": "W",
-    "tot": "W",
-    "err_margin": 11.5,
-    "err_total": -10.5
+    "tot": "L",
+    "err_margin": 0.4,
+    "err_total": 7.1
    },
    {
     "away": "New Mexico State Aggies",
@@ -953,6 +927,32 @@
     "tot": "W",
     "err_margin": 18.0,
     "err_total": -2.0
+   },
+   {
+    "away": "Utah State Aggies",
+    "home": "BYU Cougars",
+    "final": "95-82",
+    "model_margin": -1.5,
+    "model_total": 166.5,
+    "line_spread": -5.5,
+    "line_total": 164.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 11.5,
+    "err_total": -10.5
+   },
+   {
+    "away": "Loyola Marymount Lions",
+    "home": "Nevada Wolf Pack",
+    "final": "68-78",
+    "model_margin": 14.7,
+    "model_total": 146.9,
+    "line_spread": -12.5,
+    "line_total": 147.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 4.7,
+    "err_total": 0.9
    },
    {
     "away": "Cheyney (PA) Wolves",
@@ -1842,8 +1842,8 @@
       "Cal State Fullerton Titans -6.5 W",
       "Coppin State Eagles +30.5 L",
       "Over 145.5 (Utah/Long) W",
-      "Cal State Northridge Matadors -3.5 W",
       "Portland State Vikings -5.5 W",
+      "Cal State Northridge Matadors -3.5 W",
       "Over 141.5 (Northern/Green) W",
       "Le Moyne Dolphins -2.5 L",
       "Missouri State Bears +10.5 L"
