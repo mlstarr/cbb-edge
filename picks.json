@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 00:33:41.105686",
+ "generated": "2026-12-11 03:46:02.085068",
  "data_through": "2026-12-09",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -2619,8 +2619,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -12.5,
-   "line_total": 166.5
+   "line_spread": -13.5,
+   "line_total": 165.5
   },
   {
    "game_id": "401917566",
@@ -2662,7 +2662,7 @@
     "Matt Gilhool (16 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 7.5,
+   "line_spread": 6.5,
    "line_total": 155.5
   },
   {
@@ -2765,7 +2765,7 @@
    "out_away": [
     "Jayden Pretty (15 mpg, auto 50%)"
    ],
-   "line_spread": -9.5,
+   "line_spread": -8.5,
    "line_total": 147.5
   },
   {
