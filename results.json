@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 03:46",
+ "generated": "2026-12-11 08:34",
  "yesterday": {
   "date": "2026-12-10",
   "summary": {
@@ -1385,8 +1385,8 @@
       "Cal State Fullerton Titans -6.5 W",
       "Coppin State Eagles +30.5 L",
       "Over 145.5 (Utah/Long) W",
-      "Cal State Northridge Matadors -3.5 W",
       "Portland State Vikings -5.5 W",
+      "Cal State Northridge Matadors -3.5 W",
       "Over 141.5 (Northern/Green) W",
       "Le Moyne Dolphins -2.5 L",
       "Missouri State Bears +10.5 L"
@@ -1641,22 +1641,22 @@
  ],
  "model_only": {
   "season": {
-   "n": 1744,
-   "mae_margin": 10.32,
-   "mae_total": 13.91,
+   "n": 1759,
+   "mae_margin": 10.31,
+   "mae_total": 13.88,
    "bias_margin": 0.51,
-   "bias_total": 0.4,
+   "bias_total": 0.44,
    "su": 0.748
   },
   "last7": {
-   "n": 287,
-   "mae_margin": 9.19,
-   "mae_total": 13.22,
-   "bias_margin": -0.25,
-   "bias_total": 2.79,
-   "su": 0.725
+   "n": 277,
+   "mae_margin": 9.17,
+   "mae_total": 13.3,
+   "bias_margin": -0.17,
+   "bias_total": 3.52,
+   "su": 0.751
   },
-  "through": "2026-12-09",
+  "through": "2026-12-10",
   "weekly": [
    {
     "week": 0,
@@ -1705,12 +1705,12 @@
    },
    {
     "week": 5,
-    "n": 131,
-    "mae_margin": 9.3,
-    "mae_total": 14.0,
-    "bias_margin": 0.65,
-    "bias_total": 2.48,
-    "su": 0.809
+    "n": 146,
+    "mae_margin": 9.33,
+    "mae_total": 13.62,
+    "bias_margin": 0.74,
+    "bias_total": 2.68,
+    "su": 0.808
    }
   ],
   "weekly_prev": [
