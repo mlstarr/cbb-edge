@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 00:34:32.176756",
+ "generated": "2026-12-12 03:52:58.004076",
  "data_through": "2026-12-10",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -969,7 +969,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -11.5,
+   "line_spread": -10.5,
    "line_total": 147.5
   },
   {
@@ -1097,7 +1097,7 @@
     "Jacob Lanier (14 mpg, auto 50%)"
    ],
    "line_spread": -5.5,
-   "line_total": 150.5
+   "line_total": 149.5
   },
   {
    "game_id": "401926118",
@@ -1137,8 +1137,8 @@
     "Abdoulaye Fall (23 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 10.5,
-   "line_total": 166.5
+   "line_spread": 9.5,
+   "line_total": 168.5
   },
   {
    "game_id": "401920778",
@@ -1161,7 +1161,7 @@
     "Andrew Alekseyenko (31 mpg, auto 50%)"
    ],
    "line_spread": 1.5,
-   "line_total": 130.5
+   "line_total": 129.5
   },
   {
    "game_id": "401919025",
@@ -1623,7 +1623,7 @@
     "Harris Reynolds (14 mpg, auto 50%)"
    ],
    "line_spread": -9.5,
-   "line_total": 144.5
+   "line_total": 143.5
   },
   {
    "game_id": "401918952",
@@ -1687,7 +1687,7 @@
     "J.C. Riley Jr. (17 mpg, auto 50%)",
     "Keon Mitchell (21 mpg, auto 50%)"
    ],
-   "line_spread": -4.5,
+   "line_spread": -3.5,
    "line_total": 133.5
   },
   {
@@ -1729,7 +1729,7 @@
    "out_away": [
     "Kejuan Payne II (16 mpg, auto 50%)"
    ],
-   "line_spread": -22.5,
+   "line_spread": -21.5,
    "line_total": 138.5
   },
   {
@@ -1835,8 +1835,8 @@
     "Cameron Patterson (16 mpg, auto 50%)",
     "Xander Wedlow (16 mpg, auto 50%)"
    ],
-   "line_spread": -13.5,
-   "line_total": 151.5
+   "line_spread": -14.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401929401",
@@ -1860,7 +1860,7 @@
     "Isaiah Wilks (27 mpg, auto 50%)"
    ],
    "line_spread": -5.5,
-   "line_total": 134.5
+   "line_total": 133.5
   },
   {
    "game_id": "401926871",
@@ -1947,7 +1947,7 @@
     "Royal Blue Smith (18 mpg, auto 50%)"
    ],
    "line_spread": -2.5,
-   "line_total": 167.5
+   "line_total": 168.5
   },
   {
    "game_id": "401919740",
@@ -2059,7 +2059,7 @@
     "Khi Wallace (15 mpg, auto 50%)",
     "Bryson Wheatfall (16 mpg, auto 50%)"
    ],
-   "line_spread": -16.5,
+   "line_spread": -17.5,
    "line_total": 156.5
   },
   {
@@ -2289,7 +2289,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -8.5,
+   "line_spread": -6.5,
    "line_total": 157.5
   },
   {
@@ -2355,7 +2355,7 @@
    ],
    "out_away": [],
    "line_spread": -7.5,
-   "line_total": 152.5
+   "line_total": 151.5
   },
   {
    "game_id": "401919853",
@@ -2375,7 +2375,7 @@
    "out_away": [
     "Pearse McGuinn (18 mpg, auto 50%)"
    ],
-   "line_spread": -9.5,
+   "line_spread": -10.5,
    "line_total": 137.5
   },
   {
@@ -2637,7 +2637,7 @@
    ],
    "out_away": [],
    "line_spread": 7.5,
-   "line_total": 149.5
+   "line_total": 146.5
   },
   {
    "game_id": "401911052",

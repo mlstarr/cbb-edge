@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 00:34",
+ "generated": "2026-12-12 03:52",
  "yesterday": {
   "date": "2026-12-11",
   "summary": {
@@ -1430,8 +1430,8 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Tulane Green Wave -4.5 L",
-      "Over 139.5 (Vermont/Florida) L"
+      "Over 139.5 (Vermont/Florida) L",
+      "Tulane Green Wave -4.5 L"
      ]
     },
     "lotto": {
@@ -1439,8 +1439,8 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Tulane Green Wave -4.5 L",
       "Over 139.5 (Vermont/Florida) L",
+      "Tulane Green Wave -4.5 L",
       "Under 143.5 (Mississippi/North) W",
       "Over 134.5 (Sacred/Saint) W",
       "Missouri State Bears +11.5 L",
@@ -1484,9 +1484,9 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
-      "Bethune-Cookman Wildcats +33.5 W"
+      "Bethune-Cookman Wildcats +33.5 W",
+      "Cornell Big Red -10.5 W"
      ]
     },
     "lotto": {
@@ -1494,9 +1494,9 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
       "Bethune-Cookman Wildcats +33.5 W",
+      "Cornell Big Red -10.5 W",
       "Mississippi Valley State Delta Devils +43.5 W",
       "Over 144.5 (Long/San) W",
       "Over 139.5 (Purdue/Wisconsin) L",
