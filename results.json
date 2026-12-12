@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 03:52",
+ "generated": "2026-12-12 08:00",
  "yesterday": {
   "date": "2026-12-11",
   "summary": {
@@ -1416,8 +1416,8 @@
       "Northwestern Wildcats +14.5 L",
       "Over 141.5 (Arizona/Oklahoma) L",
       "Michigan Wolverines +5.5 W",
-      "Over 147.5 (Cleveland/Purdue) L",
       "Over 139.5 (Richmond/Old) L",
+      "Over 147.5 (Cleveland/Purdue) L",
       "Hofstra Pride +25.5 W",
       "Over 139.5 (Kansas/Duquesne) W"
      ]
@@ -1643,22 +1643,22 @@
  ],
  "model_only": {
   "season": {
-   "n": 1759,
-   "mae_margin": 10.31,
-   "mae_total": 13.88,
-   "bias_margin": 0.51,
-   "bias_total": 0.44,
+   "n": 1773,
+   "mae_margin": 10.29,
+   "mae_total": 13.9,
+   "bias_margin": 0.48,
+   "bias_total": 0.37,
    "su": 0.748
   },
   "last7": {
-   "n": 277,
-   "mae_margin": 9.17,
-   "mae_total": 13.3,
-   "bias_margin": -0.17,
-   "bias_total": 3.52,
-   "su": 0.751
+   "n": 273,
+   "mae_margin": 9.22,
+   "mae_total": 13.45,
+   "bias_margin": -0.25,
+   "bias_total": 2.71,
+   "su": 0.758
   },
-  "through": "2026-12-10",
+  "through": "2026-12-11",
   "weekly": [
    {
     "week": 0,
@@ -1701,18 +1701,18 @@
     "n": 329,
     "mae_margin": 9.13,
     "mae_total": 13.28,
-    "bias_margin": -0.42,
+    "bias_margin": -0.43,
     "bias_total": 1.78,
     "su": 0.723
    },
    {
     "week": 5,
-    "n": 146,
-    "mae_margin": 9.33,
-    "mae_total": 13.62,
-    "bias_margin": 0.74,
-    "bias_total": 2.68,
-    "su": 0.808
+    "n": 160,
+    "mae_margin": 9.22,
+    "mae_total": 13.93,
+    "bias_margin": 0.36,
+    "bias_total": 1.79,
+    "su": 0.806
    }
   ],
   "weekly_prev": [
