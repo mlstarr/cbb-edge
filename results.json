@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 02:18",
+ "generated": "2026-12-14 07:42",
  "yesterday": {
   "date": "2026-12-13",
   "summary": {
@@ -241,7 +241,7 @@
      "atl": 13
     }
    ],
-   "mae_margin": 11.88,
+   "mae_margin": 11.87,
    "mae_total": 14.26,
    "bias_margin": 0.92,
    "bias_total": -1.82,
@@ -310,20 +310,20 @@
    },
    {
     "date": "2026-12-13",
-    "game": "Alabama A&M Bulldogs @ Georgia Bulldogs",
-    "final": "56-92",
-    "kind": "Total",
-    "pick": "Over 151.5",
+    "game": "Alabama State Hornets @ Auburn Tigers",
+    "final": "44-88",
+    "kind": "Spread",
+    "pick": "Alabama State Hornets +36.5",
     "edge": 4.4,
     "result": "L",
     "units": -1.0
    },
    {
     "date": "2026-12-13",
-    "game": "Alabama State Hornets @ Auburn Tigers",
-    "final": "44-88",
-    "kind": "Spread",
-    "pick": "Alabama State Hornets +36.5",
+    "game": "Alabama A&M Bulldogs @ Georgia Bulldogs",
+    "final": "56-92",
+    "kind": "Total",
+    "pick": "Over 151.5",
     "edge": 4.4,
     "result": "L",
     "units": -1.0
@@ -380,20 +380,20 @@
    },
    {
     "date": "2026-12-13",
-    "game": "Drexel Dragons @ NJIT Highlanders",
-    "final": "62-50",
+    "game": "East Carolina Pirates @ App State Mountaineers",
+    "final": "62-89",
     "kind": "Spread",
-    "pick": "Drexel Dragons -3.5",
+    "pick": "App State Mountaineers -5.5",
     "edge": 3.1,
     "result": "W",
     "units": 0.91
    },
    {
     "date": "2026-12-13",
-    "game": "East Carolina Pirates @ App State Mountaineers",
-    "final": "62-89",
+    "game": "Drexel Dragons @ NJIT Highlanders",
+    "final": "62-50",
     "kind": "Spread",
-    "pick": "App State Mountaineers -5.5",
+    "pick": "Drexel Dragons -3.5",
     "edge": 3.1,
     "result": "W",
     "units": 0.91
@@ -420,6 +420,19 @@
    }
   ],
   "games": [
+   {
+    "away": "Pepperdine Waves",
+    "home": "Sacramento State Hornets",
+    "final": "76-63",
+    "model_margin": -2.5,
+    "model_total": 152.7,
+    "line_spread": 4.5,
+    "line_total": 153.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 10.5,
+    "err_total": 13.7
+   },
    {
     "away": "Central Connecticut Blue Devils",
     "home": "Loyola Maryland Greyhounds",
@@ -499,6 +512,19 @@
     "err_total": 17.1
    },
    {
+    "away": "Le Moyne Dolphins",
+    "home": "Fairfield Stags",
+    "final": "63-75",
+    "model_margin": 6.4,
+    "model_total": 139.4,
+    "line_spread": -6.5,
+    "line_total": 140.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -5.6,
+    "err_total": 1.4
+   },
+   {
     "away": "UCLA Bruins",
     "home": "Washington Huskies",
     "final": "91-78",
@@ -512,17 +538,43 @@
     "err_total": -19.7
    },
    {
-    "away": "Pepperdine Waves",
-    "home": "Sacramento State Hornets",
-    "final": "76-63",
-    "model_margin": -2.5,
-    "model_total": 152.7,
-    "line_spread": 4.5,
-    "line_total": 153.5,
+    "away": "Texas State Bobcats",
+    "home": "North Texas Mean Green",
+    "final": "83-73",
+    "model_margin": -3.6,
+    "model_total": 133.6,
+    "line_spread": 3.5,
+    "line_total": 133.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 6.4,
+    "err_total": -22.4
+   },
+   {
+    "away": "Abilene Christian Wildcats",
+    "home": "Utah Utes",
+    "final": "96-100",
+    "model_margin": 11.9,
+    "model_total": 141.5,
+    "line_spread": -11.5,
+    "line_total": 140.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": 10.5,
-    "err_total": 13.7
+    "err_margin": 7.9,
+    "err_total": -54.5
+   },
+   {
+    "away": "Alabama State Hornets",
+    "home": "Auburn Tigers",
+    "final": "44-88",
+    "model_margin": 32.1,
+    "model_total": 146.7,
+    "line_spread": -36.5,
+    "line_total": 143.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -11.9,
+    "err_total": 14.7
    },
    {
     "away": "Alcorn State Braves",
@@ -538,19 +590,6 @@
     "err_total": -7.5
    },
    {
-    "away": "Le Moyne Dolphins",
-    "home": "Fairfield Stags",
-    "final": "63-75",
-    "model_margin": 6.4,
-    "model_total": 139.4,
-    "line_spread": -6.5,
-    "line_total": 140.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -5.6,
-    "err_total": 1.4
-   },
-   {
     "away": "Western Carolina Catamounts",
     "home": "Virginia Cavaliers",
     "final": "54-92",
@@ -562,19 +601,6 @@
     "tot": "W",
     "err_margin": -13.8,
     "err_total": 0.3
-   },
-   {
-    "away": "Drexel Dragons",
-    "home": "NJIT Highlanders",
-    "final": "62-50",
-    "model_margin": -6.6,
-    "model_total": 135.0,
-    "line_spread": 3.5,
-    "line_total": 132.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 5.4,
-    "err_total": 23.0
    },
    {
     "away": "East Carolina Pirates",
@@ -629,6 +655,19 @@
     "err_total": 7.9
    },
    {
+    "away": "Drexel Dragons",
+    "home": "NJIT Highlanders",
+    "final": "62-50",
+    "model_margin": -6.6,
+    "model_total": 135.0,
+    "line_spread": 3.5,
+    "line_total": 132.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 5.4,
+    "err_total": 23.0
+   },
+   {
     "away": "American University Eagles",
     "home": "Maryland Eastern Shore Hawks",
     "final": "75-42",
@@ -640,32 +679,6 @@
     "tot": "W",
     "err_margin": 23.6,
     "err_total": 13.0
-   },
-   {
-    "away": "Monmouth Hawks",
-    "home": "Robert Morris Colonials",
-    "final": "57-76",
-    "model_margin": -1.3,
-    "model_total": 136.3,
-    "line_spread": 1.5,
-    "line_total": 136.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -20.3,
-    "err_total": 3.3
-   },
-   {
-    "away": "Texas State Bobcats",
-    "home": "North Texas Mean Green",
-    "final": "83-73",
-    "model_margin": -3.6,
-    "model_total": 133.6,
-    "line_spread": 3.5,
-    "line_total": 133.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 6.4,
-    "err_total": -22.4
    },
    {
     "away": "USC Trojans",
@@ -759,30 +772,17 @@
     "err_total": -54.7
    },
    {
-    "away": "Alabama State Hornets",
-    "home": "Auburn Tigers",
-    "final": "44-88",
-    "model_margin": 32.1,
-    "model_total": 146.7,
-    "line_spread": -36.5,
-    "line_total": 143.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -11.9,
-    "err_total": 14.7
-   },
-   {
-    "away": "Abilene Christian Wildcats",
-    "home": "Utah Utes",
-    "final": "96-100",
-    "model_margin": 11.9,
-    "model_total": 141.5,
-    "line_spread": -11.5,
-    "line_total": 140.5,
-    "ats": "L",
+    "away": "Monmouth Hawks",
+    "home": "Robert Morris Colonials",
+    "final": "57-76",
+    "model_margin": -1.3,
+    "model_total": 136.3,
+    "line_spread": 1.5,
+    "line_total": 136.5,
+    "ats": "W",
     "tot": "W",
-    "err_margin": 7.9,
-    "err_total": -54.5
+    "err_margin": -20.3,
+    "err_total": 3.3
    }
   ]
  },
@@ -1818,8 +1818,8 @@
       "Over 138.5 (Army/Columbia) W",
       "Under 166.5 (Lamar/Oregon) L",
       "San Diego State Aztecs -13.5 W",
-      "Wichita State Shockers -5.5 L",
       "Tennessee State Tigers -11.5 W",
+      "Wichita State Shockers -5.5 L",
       "Denver Pioneers +1.5 W",
       "Under 161.5 (Grand/Memphis) L"
      ]
@@ -1847,8 +1847,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "Merrimack Warriors +27.5 L",
-      "North Carolina Tar Heels +2.5 W"
+      "North Carolina Tar Heels +2.5 W",
+      "Merrimack Warriors +27.5 L"
      ]
     }
    },
@@ -1937,22 +1937,22 @@
  ],
  "model_only": {
   "season": {
-   "n": 1865,
-   "mae_margin": 10.25,
+   "n": 1893,
+   "mae_margin": 10.27,
    "mae_total": 13.93,
-   "bias_margin": 0.28,
-   "bias_total": 0.43,
+   "bias_margin": 0.29,
+   "bias_total": 0.41,
    "su": 0.747
   },
   "last7": {
-   "n": 252,
-   "mae_margin": 9.28,
-   "mae_total": 14.1,
-   "bias_margin": -1.05,
-   "bias_total": 1.73,
-   "su": 0.778
+   "n": 246,
+   "mae_margin": 9.38,
+   "mae_total": 14.46,
+   "bias_margin": -1.57,
+   "bias_total": 1.49,
+   "su": 0.776
   },
-  "through": "2026-12-12",
+  "through": "2026-12-13",
   "weekly": [
    {
     "week": 0,
