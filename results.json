@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 22:32",
+ "generated": "2026-12-14 02:18",
  "yesterday": {
   "date": "2026-12-13",
   "summary": {
@@ -310,20 +310,20 @@
    },
    {
     "date": "2026-12-13",
-    "game": "Alabama State Hornets @ Auburn Tigers",
-    "final": "44-88",
-    "kind": "Spread",
-    "pick": "Alabama State Hornets +36.5",
+    "game": "Alabama A&M Bulldogs @ Georgia Bulldogs",
+    "final": "56-92",
+    "kind": "Total",
+    "pick": "Over 151.5",
     "edge": 4.4,
     "result": "L",
     "units": -1.0
    },
    {
     "date": "2026-12-13",
-    "game": "Alabama A&M Bulldogs @ Georgia Bulldogs",
-    "final": "56-92",
-    "kind": "Total",
-    "pick": "Over 151.5",
+    "game": "Alabama State Hornets @ Auburn Tigers",
+    "final": "44-88",
+    "kind": "Spread",
+    "pick": "Alabama State Hornets +36.5",
     "edge": 4.4,
     "result": "L",
     "units": -1.0
@@ -380,6 +380,16 @@
    },
    {
     "date": "2026-12-13",
+    "game": "Drexel Dragons @ NJIT Highlanders",
+    "final": "62-50",
+    "kind": "Spread",
+    "pick": "Drexel Dragons -3.5",
+    "edge": 3.1,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-12-13",
     "game": "East Carolina Pirates @ App State Mountaineers",
     "final": "62-89",
     "kind": "Spread",
@@ -400,16 +410,6 @@
    },
    {
     "date": "2026-12-13",
-    "game": "Drexel Dragons @ NJIT Highlanders",
-    "final": "62-50",
-    "kind": "Spread",
-    "pick": "Drexel Dragons -3.5",
-    "edge": 3.1,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-13",
     "game": "Eastern Washington Eagles @ Portland Pilots",
     "final": "89-72",
     "kind": "Spread",
@@ -420,19 +420,6 @@
    }
   ],
   "games": [
-   {
-    "away": "Pepperdine Waves",
-    "home": "Sacramento State Hornets",
-    "final": "76-63",
-    "model_margin": -2.5,
-    "model_total": 152.7,
-    "line_spread": 4.5,
-    "line_total": 153.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 10.5,
-    "err_total": 13.7
-   },
    {
     "away": "Central Connecticut Blue Devils",
     "home": "Loyola Maryland Greyhounds",
@@ -525,6 +512,32 @@
     "err_total": -19.7
    },
    {
+    "away": "Pepperdine Waves",
+    "home": "Sacramento State Hornets",
+    "final": "76-63",
+    "model_margin": -2.5,
+    "model_total": 152.7,
+    "line_spread": 4.5,
+    "line_total": 153.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 10.5,
+    "err_total": 13.7
+   },
+   {
+    "away": "Alcorn State Braves",
+    "home": "Florida Gulf Coast Eagles",
+    "final": "76-87",
+    "model_margin": 21.3,
+    "model_total": 155.5,
+    "line_spread": -20.5,
+    "line_total": 153.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 10.3,
+    "err_total": -7.5
+   },
+   {
     "away": "Le Moyne Dolphins",
     "home": "Fairfield Stags",
     "final": "63-75",
@@ -536,19 +549,6 @@
     "tot": "W",
     "err_margin": -5.6,
     "err_total": 1.4
-   },
-   {
-    "away": "Texas State Bobcats",
-    "home": "North Texas Mean Green",
-    "final": "83-73",
-    "model_margin": -3.6,
-    "model_total": 133.6,
-    "line_spread": 3.5,
-    "line_total": 133.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 6.4,
-    "err_total": -22.4
    },
    {
     "away": "Western Carolina Catamounts",
@@ -564,17 +564,17 @@
     "err_total": 0.3
    },
    {
-    "away": "Alabama State Hornets",
-    "home": "Auburn Tigers",
-    "final": "44-88",
-    "model_margin": 32.1,
-    "model_total": 146.7,
-    "line_spread": -36.5,
-    "line_total": 143.5,
-    "ats": "L",
+    "away": "Drexel Dragons",
+    "home": "NJIT Highlanders",
+    "final": "62-50",
+    "model_margin": -6.6,
+    "model_total": 135.0,
+    "line_spread": 3.5,
+    "line_total": 132.5,
+    "ats": "W",
     "tot": "L",
-    "err_margin": -11.9,
-    "err_total": 14.7
+    "err_margin": 5.4,
+    "err_total": 23.0
    },
    {
     "away": "East Carolina Pirates",
@@ -629,19 +629,6 @@
     "err_total": 7.9
    },
    {
-    "away": "Alcorn State Braves",
-    "home": "Florida Gulf Coast Eagles",
-    "final": "76-87",
-    "model_margin": 21.3,
-    "model_total": 155.5,
-    "line_spread": -20.5,
-    "line_total": 153.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 10.3,
-    "err_total": -7.5
-   },
-   {
     "away": "American University Eagles",
     "home": "Maryland Eastern Shore Hawks",
     "final": "75-42",
@@ -653,19 +640,6 @@
     "tot": "W",
     "err_margin": 23.6,
     "err_total": 13.0
-   },
-   {
-    "away": "Drexel Dragons",
-    "home": "NJIT Highlanders",
-    "final": "62-50",
-    "model_margin": -6.6,
-    "model_total": 135.0,
-    "line_spread": 3.5,
-    "line_total": 132.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 5.4,
-    "err_total": 23.0
    },
    {
     "away": "Monmouth Hawks",
@@ -681,17 +655,30 @@
     "err_total": 3.3
    },
    {
-    "away": "Abilene Christian Wildcats",
-    "home": "Utah Utes",
-    "final": "96-100",
-    "model_margin": 11.9,
-    "model_total": 141.5,
-    "line_spread": -11.5,
-    "line_total": 140.5,
+    "away": "Texas State Bobcats",
+    "home": "North Texas Mean Green",
+    "final": "83-73",
+    "model_margin": -3.6,
+    "model_total": 133.6,
+    "line_spread": 3.5,
+    "line_total": 133.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 6.4,
+    "err_total": -22.4
+   },
+   {
+    "away": "USC Trojans",
+    "home": "Texas Tech Red Raiders",
+    "final": "69-63",
+    "model_margin": 7.8,
+    "model_total": 141.0,
+    "line_spread": -5.5,
+    "line_total": 144.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": 7.9,
-    "err_total": -54.5
+    "err_margin": 13.8,
+    "err_total": 9.0
    },
    {
     "away": "Coppin State Eagles",
@@ -772,17 +759,30 @@
     "err_total": -54.7
    },
    {
-    "away": "USC Trojans",
-    "home": "Texas Tech Red Raiders",
-    "final": "69-63",
-    "model_margin": 7.8,
-    "model_total": 141.0,
-    "line_spread": -5.5,
-    "line_total": 144.5,
+    "away": "Alabama State Hornets",
+    "home": "Auburn Tigers",
+    "final": "44-88",
+    "model_margin": 32.1,
+    "model_total": 146.7,
+    "line_spread": -36.5,
+    "line_total": 143.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -11.9,
+    "err_total": 14.7
+   },
+   {
+    "away": "Abilene Christian Wildcats",
+    "home": "Utah Utes",
+    "final": "96-100",
+    "model_margin": 11.9,
+    "model_total": 141.5,
+    "line_spread": -11.5,
+    "line_total": 140.5,
     "ats": "L",
     "tot": "W",
-    "err_margin": 13.8,
-    "err_total": 9.0
+    "err_margin": 7.9,
+    "err_total": -54.5
    }
   ]
  },
@@ -1560,8 +1560,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "Marshall Thundering Herd +2.5 L"
+      "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W"
      ]
     },
     "lotto": {
@@ -1570,8 +1570,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
       "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1723,9 +1723,9 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
+      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
-      "Bethune-Cookman Wildcats +33.5 W",
-      "Cornell Big Red -10.5 W"
+      "Bethune-Cookman Wildcats +33.5 W"
      ]
     },
     "lotto": {
@@ -1733,9 +1733,9 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
+      "Cornell Big Red -10.5 W",
       "Monmouth Hawks +1.5 L",
       "Bethune-Cookman Wildcats +33.5 W",
-      "Cornell Big Red -10.5 W",
       "Mississippi Valley State Delta Devils +43.5 W",
       "Over 144.5 (Long/San) W",
       "Over 139.5 (Purdue/Wisconsin) L",
@@ -1818,8 +1818,8 @@
       "Over 138.5 (Army/Columbia) W",
       "Under 166.5 (Lamar/Oregon) L",
       "San Diego State Aztecs -13.5 W",
-      "Tennessee State Tigers -11.5 W",
       "Wichita State Shockers -5.5 L",
+      "Tennessee State Tigers -11.5 W",
       "Denver Pioneers +1.5 W",
       "Under 161.5 (Grand/Memphis) L"
      ]
