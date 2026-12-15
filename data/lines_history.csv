@@ -3747,3 +3747,38 @@ game_id,date,home_id,away_id,home,away,neutral,spread_home,total,provider,fetche
 401911527,2026-12-15,302,2856,UC Davis Aggies,California Baptist Lancers,False,-2.5,142.5,Draft Kings,2026-12-14T14:42
 401921737,2026-12-15,204,9,Oregon State Beavers,Arizona State Sun Devils,False,-1.5,155.5,Draft Kings,2026-12-14T14:42
 401921730,2026-12-15,24,2458,Stanford Cardinal,Northern Colorado Bears,False,-21.5,140.5,Draft Kings,2026-12-14T14:42
+401924885,2026-12-15,2405,2561,Monmouth Hawks,Siena Saints,False,6.5,167.5,DraftKings,2026-12-15T11:56
+401920968,2026-12-15,2413,2453,Morehead State Eagles,North Alabama Lions,False,1.5,151.5,DraftKings,2026-12-15T11:56
+401916322,2026-12-15,194,2619,Ohio State Buckeyes,Stony Brook Seawolves,False,-19.5,143.5,DraftKings,2026-12-15T11:56
+401909570,2026-12-16,150,2097,Duke Blue Devils,Campbell Fighting Camels,False,-32.5,150.5,DraftKings,2026-12-15T11:56
+401920689,2026-12-16,41,2169,UConn Huskies,Delaware State Hornets,False,-42.5,139.5,DraftKings,2026-12-15T11:56
+401920754,2026-12-16,145,2754,Ole Miss Rebels,Youngstown State Penguins,False,-26.5,146.5,DraftKings,2026-12-15T11:56
+401926110,2026-12-16,2193,94,East Tennessee State Buccaneers,Northern Kentucky Norse,False,-6.5,144.5,DraftKings,2026-12-15T11:56
+401922512,2026-12-16,82,282,UIC Flames,Indiana State Sycamores,False,-11.5,139.5,DraftKings,2026-12-15T11:56
+401921195,2026-12-16,2429,314,Charlotte 49ers,Iona Gaels,False,-13.5,134.5,DraftKings,2026-12-15T11:56
+401920909,2026-12-16,2184,48,Duquesne Dukes,Delaware Blue Hens,False,-8.5,135.5,DraftKings,2026-12-15T11:56
+401920892,2026-12-16,2550,2430,Seton Hall Pirates,UNC Greensboro Spartans,False,-22.5,135.5,DraftKings,2026-12-15T11:56
+401920418,2026-12-16,2272,2428,High Point Panthers,North Carolina Central Eagles,False,-31.5,146.5,DraftKings,2026-12-15T11:56
+401920206,2026-12-16,2670,2115,VCU Rams,Central Connecticut Blue Devils,False,-28.5,138.5,DraftKings,2026-12-15T11:56
+401912713,2026-12-16,152,153,NC State Wolfpack,North Carolina Tar Heels,True,-1.5,151.5,DraftKings,2026-12-15T11:56
+401911192,2026-12-16,2168,292,Dayton Flyers,UT Rio Grande Valley Vaqueros,False,-12.5,140.5,DraftKings,2026-12-15T11:56
+401909713,2026-12-16,221,2182,Pittsburgh Panthers,Drexel Dragons,False,-20.5,136.5,DraftKings,2026-12-15T11:56
+401921137,2026-12-16,2641,2916,Texas Tech Red Raiders,Incarnate Word Cardinals,False,-34.5,138.5,DraftKings,2026-12-15T11:56
+401917943,2026-12-16,2110,2837,Central Arkansas Bears,East Texas A&M Lions,False,-12.5,143.5,DraftKings,2026-12-15T11:56
+401906798,2026-12-16,344,2400,Mississippi State Bulldogs,Mississippi Valley State Delta Devils,False,-32.5,146.5,DraftKings,2026-12-15T11:56
+401926872,2026-12-16,2031,270,Little Rock Trojans,Milwaukee Panthers,False,-3.5,150.5,DraftKings,2026-12-15T11:56
+401922511,2026-12-16,339,2181,Evansville Purple Aces,Drake Bulldogs,False,3.5,143.5,DraftKings,2026-12-15T11:56
+401921039,2026-12-16,202,2296,Tulsa Golden Hurricane,Jackson State Tigers,False,-24.5,146.5,DraftKings,2026-12-15T11:56
+401920802,2026-12-16,2,2393,Auburn Tigers,Middle Tennessee Blue Raiders,True,-22.5,144.5,DraftKings,2026-12-15T11:56
+401920375,2026-12-16,2900,28,St. Thomas Tommies,UC San Diego Tritons,False,-5.5,156.5,DraftKings,2026-12-15T11:56
+401916300,2026-12-16,120,2415,Maryland Terrapins,Morgan State Bears,False,-31.5,150.5,DraftKings,2026-12-15T11:56
+401911258,2026-12-16,139,50,Saint Louis Billikens,Florida A&M Rattlers,False,-40.5,159.5,DraftKings,2026-12-15T11:56
+401909499,2026-12-16,156,116,Creighton Bluejays,Mount St. Mary's Mountaineers,False,-32.5,151.5,DraftKings,2026-12-15T11:56
+401917575,2026-12-16,166,279,New Mexico State Aggies,Pacific Tigers,False,-1.5,135.5,DraftKings,2026-12-15T11:56
+401928798,2026-12-16,2437,2534,Omaha Mavericks,Sam Houston Bearkats,False,5.5,151.5,DraftKings,2026-12-15T11:56
+401921744,2026-12-16,252,2692,BYU Cougars,Weber State Wildcats,False,-33.5,170.5,DraftKings,2026-12-15T11:56
+401924900,2026-12-16,167,2382,New Mexico Lobos,Mercer Bears,False,-21.5,162.5,DraftKings,2026-12-15T11:56
+401918080,2026-12-16,2579,228,South Carolina Gamecocks,Clemson Tigers,False,-3.5,134.5,DraftKings,2026-12-15T11:56
+401909767,2026-12-16,38,13,Colorado Buffaloes,Cal Poly Mustangs,False,-16.5,156.5,DraftKings,2026-12-15T11:56
+401909734,2026-12-16,154,2241,Wake Forest Demon Deacons,Gardner-Webb Runnin' Bulldogs,False,-28.5,149.5,DraftKings,2026-12-15T11:56
+401917574,2026-12-16,2547,2046,Seattle U Redhawks,Austin Peay Governors,False,-14.5,145.5,DraftKings,2026-12-15T11:56
