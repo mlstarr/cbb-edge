@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 04:57",
+ "generated": "2026-12-15 08:12",
  "yesterday": {
   "date": "2026-12-14",
   "summary": {
@@ -1297,8 +1297,8 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Tulane Green Wave -4.5 L",
-      "Over 139.5 (Vermont/Florida) L"
+      "Over 139.5 (Vermont/Florida) L",
+      "Tulane Green Wave -4.5 L"
      ]
     },
     "lotto": {
@@ -1306,8 +1306,8 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Tulane Green Wave -4.5 L",
       "Over 139.5 (Vermont/Florida) L",
+      "Tulane Green Wave -4.5 L",
       "Under 143.5 (Mississippi/North) W",
       "Over 134.5 (Sacred/Saint) W",
       "Missouri State Bears +11.5 L",
@@ -1475,8 +1475,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "North Carolina Tar Heels +2.5 W",
-      "Merrimack Warriors +27.5 L"
+      "Merrimack Warriors +27.5 L",
+      "North Carolina Tar Heels +2.5 W"
      ]
     }
    },
