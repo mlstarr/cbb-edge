@@ -1,71 +1,71 @@
 {
- "generated": "2026-12-15 08:12",
+ "generated": "2026-12-15 12:45",
  "yesterday": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "summary": {
-   "games": 11,
-   "with_lines": 11,
+   "games": 1,
+   "with_lines": 0,
    "spread_all": {
-    "w": 7,
-    "l": 4,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": 2.36,
-    "pct": 0.636
+    "units": 0.0,
+    "pct": null
    },
    "spread_edge": {
-    "w": 1,
+    "w": 0,
     "l": 0,
     "p": 0,
-    "units": 0.91,
-    "pct": 1.0
+    "units": 0.0,
+    "pct": null
    },
    "total_all": {
-    "w": 11,
+    "w": 0,
     "l": 0,
     "p": 0,
-    "units": 10.0,
-    "pct": 1.0
+    "units": 0.0,
+    "pct": null
    },
    "total_edge": {
-    "w": 2,
+    "w": 0,
     "l": 0,
     "p": 0,
-    "units": 1.82,
-    "pct": 1.0
+    "units": 0.0,
+    "pct": null
    },
    "buckets": [
     {
      "bucket": "0-2",
      "spread": {
-      "w": 3,
-      "l": 4,
-      "p": 0,
-      "units": -1.27,
-      "pct": 0.429
-     },
-     "total": {
-      "w": 6,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 5.45,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
+     },
+     "total": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "2-4",
      "spread": {
-      "w": 3,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 2.73,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 3,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 2.73,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
@@ -78,21 +78,21 @@
       "pct": null
      },
      "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "6-10",
      "spread": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      },
      "total": {
       "w": 0,
@@ -112,71 +112,71 @@
       "pct": null
      },
      "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     }
    ],
    "curve": [
     {
-     "date": "2026-12-14",
-     "spread": 0.91,
-     "total": 1.82
+     "date": "2026-12-15",
+     "spread": 0.0,
+     "total": 0.0
     }
    ],
    "pbuckets": [
     {
      "bucket": "<3",
      "spread": {
-      "w": 2,
-      "l": 4,
-      "p": 0,
-      "units": -2.18,
-      "pct": 0.333
-     },
-     "total": {
-      "w": 7,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 6.36,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
+     },
+     "total": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "3-6",
      "spread": {
-      "w": 3,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 2.73,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 2,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 1.82,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "6-9",
      "spread": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
@@ -199,234 +199,73 @@
     {
      "bucket": "12+",
      "spread": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
      }
     }
    ],
    "spread_pct": {
-    "w": 1,
+    "w": 0,
     "l": 0,
     "p": 0,
-    "units": 0.91,
-    "pct": 1.0
+    "units": 0.0,
+    "pct": null
    },
    "total_pct": {
-    "w": 1,
+    "w": 0,
     "l": 0,
     "p": 0,
-    "units": 0.91,
-    "pct": 1.0
+    "units": 0.0,
+    "pct": null
    },
    "cum": [
     {
-     "date": "2026-12-14",
-     "sw": 1,
+     "date": "2026-12-15",
+     "sw": 0,
      "sl": 0,
-     "tw": 2,
+     "tw": 0,
      "tl": 0,
-     "asw": 7,
-     "asl": 4,
-     "atw": 11,
+     "asw": 0,
+     "asl": 0,
+     "atw": 0,
      "atl": 0
     }
    ],
-   "mae_margin": 9.2,
-   "mae_total": 9.97,
-   "bias_margin": 3.18,
-   "bias_total": -5.01,
-   "su": 0.818
+   "mae_margin": 34.6,
+   "mae_total": 7.4,
+   "bias_margin": -34.6,
+   "bias_total": -7.4,
+   "su": 1.0
   },
-  "plays": [
-   {
-    "date": "2026-12-14",
-    "game": "Queens University Royals @ Sacred Heart Pioneers",
-    "final": "89-85",
-    "kind": "Total",
-    "pick": "Over 165.5",
-    "edge": 10.0,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-14",
-    "game": "Charleston Cougars @ Belmont Bruins",
-    "final": "74-81",
-    "kind": "Spread",
-    "pick": "Belmont Bruins +1.5",
-    "edge": 6.6,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-14",
-    "game": "Santa Clara Broncos @ McNeese Cowboys",
-    "final": "84-86",
-    "kind": "Total",
-    "pick": "Over 153.5",
-    "edge": 4.0,
-    "result": "W",
-    "units": 0.91
-   }
-  ],
+  "plays": [],
   "games": [
    {
-    "away": "Queens University Royals",
-    "home": "Sacred Heart Pioneers",
-    "final": "89-85",
-    "model_margin": -7.4,
-    "model_total": 175.5,
-    "line_spread": 6.5,
-    "line_total": 165.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -3.4,
-    "err_total": 1.5
-   },
-   {
-    "away": "Stetson Hatters",
-    "home": "Cincinnati Bearcats",
-    "final": "64-89",
-    "model_margin": 31.7,
-    "model_total": 147.9,
-    "line_spread": -31.5,
-    "line_total": 147.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 6.7,
-    "err_total": -5.1
-   },
-   {
-    "away": "Northwestern State Demons",
-    "home": "UT Martin Skyhawks",
-    "final": "72-65",
-    "model_margin": 8.7,
-    "model_total": 131.1,
-    "line_spread": -9.5,
-    "line_total": 130.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 15.7,
-    "err_total": -5.9
-   },
-   {
-    "away": "Towson Tigers",
-    "home": "Howard Bison",
-    "final": "78-49",
-    "model_margin": -1.4,
-    "model_total": 134.8,
-    "line_spread": 1.5,
-    "line_total": 136.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": 27.6,
-    "err_total": 7.8
-   },
-   {
-    "away": "Charleston Cougars",
-    "home": "Belmont Bruins",
-    "final": "74-81",
-    "model_margin": 5.1,
-    "model_total": 154.3,
-    "line_spread": 1.5,
-    "line_total": 153.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -1.9,
-    "err_total": -0.7
-   },
-   {
-    "away": "Winthrop Eagles",
-    "home": "Wyoming Cowboys",
-    "final": "79-88",
-    "model_margin": 19.7,
-    "model_total": 163.5,
-    "line_spread": -22.5,
-    "line_total": 161.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 10.7,
-    "err_total": -3.5
-   },
-   {
-    "away": "California Baptist Lancers",
-    "home": "UC Davis Aggies",
-    "final": "53-71",
-    "model_margin": 3.0,
-    "model_total": 142.0,
-    "line_spread": -2.5,
-    "line_total": 142.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -15.0,
-    "err_total": 18.0
-   },
-   {
-    "away": "Santa Clara Broncos",
-    "home": "McNeese Cowboys",
-    "final": "84-86",
-    "model_margin": -2.4,
-    "model_total": 157.5,
-    "line_spread": 4.5,
-    "line_total": 153.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -4.4,
-    "err_total": -12.5
-   },
-   {
-    "away": "Denver Pioneers",
-    "home": "Utah Tech Trailblazers",
-    "final": "78-89",
-    "model_margin": 3.4,
-    "model_total": 148.8,
-    "line_spread": -1.5,
-    "line_total": 145.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -7.6,
-    "err_total": -18.2
-   },
-   {
-    "away": "Northern Colorado Bears",
-    "home": "Stanford Cardinal",
-    "final": "80-92",
-    "model_margin": 19.4,
-    "model_total": 141.5,
-    "line_spread": -21.5,
-    "line_total": 140.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 7.4,
-    "err_total": -30.5
-   },
-   {
-    "away": "Arizona State Sun Devils",
-    "home": "Oregon State Beavers",
-    "final": "81-83",
-    "model_margin": 1.2,
-    "model_total": 158.0,
-    "line_spread": -1.5,
-    "line_total": 155.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -0.8,
-    "err_total": -6.0
+    "away": "LeTourneau Yellow Jackets",
+    "home": "UT Arlington Mavericks",
+    "final": "60-102",
+    "model_margin": 7.4,
+    "model_total": 154.6,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -34.6,
+    "err_total": -7.4
    }
   ]
  },
  "season": {
-  "games": 1334,
+  "games": 1335,
   "with_lines": 1291,
   "spread_all": {
    "w": 638,
@@ -696,6 +535,11 @@
    },
    {
     "date": "2026-12-14",
+    "spread": -41.64,
+    "total": -38.82
+   },
+   {
+    "date": "2026-12-15",
     "spread": -41.64,
     "total": -38.82
    }
@@ -1142,12 +986,23 @@
     "asl": 653,
     "atw": 624,
     "atl": 667
+   },
+   {
+    "date": "2026-12-15",
+    "sw": 216,
+    "sl": 238,
+    "tw": 218,
+    "tl": 237,
+    "asw": 638,
+    "asl": 653,
+    "atw": 624,
+    "atl": 667
    }
   ],
-  "mae_margin": 10.11,
-  "mae_total": 13.9,
-  "bias_margin": -0.21,
-  "bias_total": 0.69,
+  "mae_margin": 10.13,
+  "mae_total": 13.89,
+  "bias_margin": -0.23,
+  "bias_total": 0.68,
   "su": 0.728
  },
  "parlays": {
@@ -1283,8 +1138,8 @@
       "Northwestern Wildcats +14.5 L",
       "Over 141.5 (Arizona/Oklahoma) L",
       "Michigan Wolverines +5.5 W",
-      "Over 147.5 (Cleveland/Purdue) L",
       "Over 139.5 (Richmond/Old) L",
+      "Over 147.5 (Cleveland/Purdue) L",
       "Hofstra Pride +25.5 W",
       "Over 139.5 (Kansas/Duquesne) W"
      ]
