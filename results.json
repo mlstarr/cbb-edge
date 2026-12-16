@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 02:25",
+ "generated": "2026-12-16 04:52",
  "yesterday": {
   "date": "2026-12-15",
   "summary": {
@@ -401,6 +401,19 @@
   ],
   "games": [
    {
+    "away": "Mercer Bears",
+    "home": "New Mexico Lobos",
+    "final": "77-92",
+    "model_margin": 21.1,
+    "model_total": 160.9,
+    "line_spread": -21.5,
+    "line_total": 164.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": 6.1,
+    "err_total": -8.1
+   },
+   {
     "away": "Clemson Tigers",
     "home": "South Carolina Gamecocks",
     "final": "66-57",
@@ -440,30 +453,30 @@
     "err_total": -6.8
    },
    {
-    "away": "Sam Houston Bearkats",
-    "home": "Omaha Mavericks",
-    "final": "71-67",
-    "model_margin": -8.3,
-    "model_total": 153.5,
-    "line_spread": 6.5,
-    "line_total": 149.5,
+    "away": "Jackson State Tigers",
+    "home": "Tulsa Golden Hurricane",
+    "final": "66-86",
+    "model_margin": 23.5,
+    "model_total": 146.1,
+    "line_spread": -22.5,
+    "line_total": 146.5,
     "ats": "L",
     "tot": "L",
-    "err_margin": -4.3,
-    "err_total": 15.5
+    "err_margin": 3.5,
+    "err_total": -5.9
    },
    {
-    "away": "Middle Tennessee Blue Raiders",
-    "home": "Auburn Tigers",
-    "final": "87-64",
-    "model_margin": 20.8,
-    "model_total": 149.2,
-    "line_spread": -22.5,
-    "line_total": 145.5,
-    "ats": "W",
+    "away": "Pacific Tigers",
+    "home": "New Mexico State Aggies",
+    "final": "52-55",
+    "model_margin": 0.4,
+    "model_total": 133.4,
+    "line_spread": -1.5,
+    "line_total": 138.5,
+    "ats": "L",
     "tot": "W",
-    "err_margin": 43.8,
-    "err_total": -1.8
+    "err_margin": -2.6,
+    "err_total": 26.4
    },
    {
     "away": "Milwaukee Panthers",
@@ -492,45 +505,6 @@
     "err_total": -7.8
    },
    {
-    "away": "Jackson State Tigers",
-    "home": "Tulsa Golden Hurricane",
-    "final": "66-86",
-    "model_margin": 23.5,
-    "model_total": 146.1,
-    "line_spread": -22.5,
-    "line_total": 146.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 3.5,
-    "err_total": -5.9
-   },
-   {
-    "away": "Mercer Bears",
-    "home": "New Mexico Lobos",
-    "final": "77-92",
-    "model_margin": 21.1,
-    "model_total": 160.9,
-    "line_spread": -21.5,
-    "line_total": 164.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 6.1,
-    "err_total": -8.1
-   },
-   {
-    "away": "Pacific Tigers",
-    "home": "New Mexico State Aggies",
-    "final": "52-55",
-    "model_margin": 0.4,
-    "model_total": 133.4,
-    "line_spread": -1.5,
-    "line_total": 138.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -2.6,
-    "err_total": 26.4
-   },
-   {
     "away": "Weber State Wildcats",
     "home": "BYU Cougars",
     "final": "57-106",
@@ -542,6 +516,19 @@
     "tot": "W",
     "err_margin": -21.5,
     "err_total": 3.3
+   },
+   {
+    "away": "Sam Houston Bearkats",
+    "home": "Omaha Mavericks",
+    "final": "71-67",
+    "model_margin": -8.3,
+    "model_total": 153.5,
+    "line_spread": 6.5,
+    "line_total": 149.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -4.3,
+    "err_total": 15.5
    },
    {
     "away": "Austin Peay Governors",
@@ -557,30 +544,17 @@
     "err_total": 2.5
    },
    {
-    "away": "UC San Diego Tritons",
-    "home": "St. Thomas Tommies",
-    "final": "63-81",
-    "model_margin": 6.3,
-    "model_total": 157.2,
-    "line_spread": -6.5,
-    "line_total": 156.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": -11.7,
-    "err_total": 13.2
-   },
-   {
-    "away": "Florida A&M Rattlers",
-    "home": "Saint Louis Billikens",
-    "final": "51-93",
-    "model_margin": 37.7,
-    "model_total": 154.6,
-    "line_spread": -40.5,
-    "line_total": 158.5,
-    "ats": "L",
+    "away": "Middle Tennessee Blue Raiders",
+    "home": "Auburn Tigers",
+    "final": "87-64",
+    "model_margin": 20.8,
+    "model_total": 149.2,
+    "line_spread": -22.5,
+    "line_total": 145.5,
+    "ats": "W",
     "tot": "W",
-    "err_margin": -4.3,
-    "err_total": 10.6
+    "err_margin": 43.8,
+    "err_total": -1.8
    },
    {
     "away": "North Alabama Lions",
@@ -594,6 +568,19 @@
     "tot": "L",
     "err_margin": -9.1,
     "err_total": 3.1
+   },
+   {
+    "away": "Morgan State Bears",
+    "home": "Maryland Terrapins",
+    "final": "51-95",
+    "model_margin": 29.1,
+    "model_total": 149.8,
+    "line_spread": -31.5,
+    "line_total": 150.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": -14.9,
+    "err_total": 3.8
    },
    {
     "away": "Siena Saints",
@@ -700,19 +687,6 @@
     "err_total": 1.5
    },
    {
-    "away": "Morgan State Bears",
-    "home": "Maryland Terrapins",
-    "final": "51-95",
-    "model_margin": 29.1,
-    "model_total": 149.8,
-    "line_spread": -31.5,
-    "line_total": 150.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -14.9,
-    "err_total": 3.8
-   },
-   {
     "away": "Iona Gaels",
     "home": "Charlotte 49ers",
     "final": "71-84",
@@ -726,17 +700,30 @@
     "err_total": -17.4
    },
    {
-    "away": "Northern Kentucky Norse",
-    "home": "East Tennessee State Buccaneers",
-    "final": "66-84",
-    "model_margin": 9.6,
-    "model_total": 146.4,
-    "line_spread": -8.5,
-    "line_total": 144.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -8.4,
-    "err_total": -3.6
+    "away": "UC San Diego Tritons",
+    "home": "St. Thomas Tommies",
+    "final": "63-81",
+    "model_margin": 6.3,
+    "model_total": 157.2,
+    "line_spread": -6.5,
+    "line_total": 156.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -11.7,
+    "err_total": 13.2
+   },
+   {
+    "away": "Indiana State Sycamores",
+    "home": "UIC Flames",
+    "final": "64-79",
+    "model_margin": 11.0,
+    "model_total": 140.0,
+    "line_spread": -11.5,
+    "line_total": 140.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -4.0,
+    "err_total": -3.0
    },
    {
     "away": "Drexel Dragons",
@@ -843,17 +830,30 @@
     "err_total": 7.7
    },
    {
-    "away": "Indiana State Sycamores",
-    "home": "UIC Flames",
-    "final": "64-79",
-    "model_margin": 11.0,
-    "model_total": 140.0,
-    "line_spread": -11.5,
-    "line_total": 140.5,
+    "away": "Florida A&M Rattlers",
+    "home": "Saint Louis Billikens",
+    "final": "51-93",
+    "model_margin": 37.7,
+    "model_total": 154.6,
+    "line_spread": -40.5,
+    "line_total": 158.5,
     "ats": "L",
-    "tot": "L",
-    "err_margin": -4.0,
-    "err_total": -3.0
+    "tot": "W",
+    "err_margin": -4.3,
+    "err_total": 10.6
+   },
+   {
+    "away": "Northern Kentucky Norse",
+    "home": "East Tennessee State Buccaneers",
+    "final": "66-84",
+    "model_margin": 9.6,
+    "model_total": 146.4,
+    "line_spread": -8.5,
+    "line_total": 144.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -8.4,
+    "err_total": -3.6
    },
    {
     "away": "LeTourneau Yellow Jackets",
@@ -1634,8 +1634,8 @@
      "pnl": -1.0,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "Marshall Thundering Herd +2.5 L"
+      "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W"
      ]
     },
     "lotto": {
@@ -1644,8 +1644,8 @@
      "pnl": -0.25,
      "legs": [
       "Navy Midshipmen +2.5 L",
-      "Texas Southern Tigers +36.5 W",
       "Marshall Thundering Herd +2.5 L",
+      "Texas Southern Tigers +36.5 W",
       "American University Eagles +18.5 W",
       "Over 148.5 (Northern/Oakland) W",
       "California Golden Bears +1.5 W",
@@ -1673,8 +1673,8 @@
       "Cal State Fullerton Titans -6.5 W",
       "Coppin State Eagles +30.5 L",
       "Over 145.5 (Utah/Long) W",
-      "Cal State Northridge Matadors -3.5 W",
       "Portland State Vikings -5.5 W",
+      "Cal State Northridge Matadors -3.5 W",
       "Over 141.5 (Northern/Green) W",
       "Le Moyne Dolphins -2.5 L",
       "Missouri State Bears +10.5 L"
@@ -1921,8 +1921,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "North Carolina Tar Heels +2.5 W",
-      "Merrimack Warriors +27.5 L"
+      "Merrimack Warriors +27.5 L",
+      "North Carolina Tar Heels +2.5 W"
      ]
     }
    },
@@ -2011,8 +2011,8 @@
   ],
   "small": {
    "n": 32,
-   "hit": 6,
-   "units": -3.51
+   "hit": 5,
+   "units": -10.46
   },
   "lotto": {
    "n": 32,

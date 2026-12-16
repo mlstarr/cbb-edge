@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 02:25:39.473588",
+ "generated": "2026-12-16 04:52:11.241601",
  "data_through": "2026-12-14",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -1140,7 +1140,7 @@
    "out_away": [
     "Vasean Allette (28 mpg, auto 50%)"
    ],
-   "line_spread": -33.5,
+   "line_spread": -34.5,
    "line_total": 151.5
   },
   {
@@ -1229,7 +1229,7 @@
     "Deven Bates (19 mpg, auto 50%)"
    ],
    "line_spread": 2.5,
-   "line_total": 135.5
+   "line_total": 134.5
   },
   {
    "game_id": "401906857",
@@ -1328,7 +1328,7 @@
    ],
    "out_away": [],
    "line_spread": -24.5,
-   "line_total": 154.5
+   "line_total": 155.5
   },
   {
    "game_id": "401911949",
@@ -1640,7 +1640,7 @@
    "out_away": [
     "Kany Musungay (20 mpg, auto 50%)"
    ],
-   "line_spread": -1.5,
+   "line_spread": -2.5,
    "line_total": 156.5
   },
   {
@@ -2041,7 +2041,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -30.5,
+   "line_spread": -29.5,
    "line_total": 161.5
   },
   {
