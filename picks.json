@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 00:21:27.675810",
+ "generated": "2026-12-16 02:25:39.473588",
  "data_through": "2026-12-14",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -1075,7 +1075,7 @@
     "Taylor Bol Bowen (18 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -28.5,
+   "line_spread": -29.5,
    "line_total": 155.5
   },
   {
@@ -1140,7 +1140,7 @@
    "out_away": [
     "Vasean Allette (28 mpg, auto 50%)"
    ],
-   "line_spread": -32.5,
+   "line_spread": -33.5,
    "line_total": 151.5
   },
   {
@@ -1208,7 +1208,7 @@
     "Sayed Sayed (16 mpg, auto 50%)"
    ],
    "line_spread": -30.5,
-   "line_total": 148.5
+   "line_total": 147.5
   },
   {
    "game_id": "401911950",
@@ -1269,7 +1269,7 @@
    ],
    "out_away": [],
    "line_spread": -14.5,
-   "line_total": 158.5
+   "line_total": 157.5
   },
   {
    "game_id": "401921111",
@@ -1401,7 +1401,7 @@
     "Jayden Pretty (15 mpg, auto 50%)"
    ],
    "line_spread": -13.5,
-   "line_total": 147.5
+   "line_total": 146.5
   },
   {
    "game_id": "401920713",
@@ -1578,7 +1578,7 @@
     "Collin Kuhl (29 mpg, auto 50%)"
    ],
    "line_spread": -17.5,
-   "line_total": 147.5
+   "line_total": 148.5
   },
   {
    "game_id": "401922236",
@@ -1640,8 +1640,8 @@
    "out_away": [
     "Kany Musungay (20 mpg, auto 50%)"
    ],
-   "line_spread": -4.5,
-   "line_total": 155.5
+   "line_spread": -1.5,
+   "line_total": 156.5
   },
   {
    "game_id": "401920199",
@@ -1997,7 +1997,7 @@
    "out_away": [
     "Jo Van Buggenhout (19 mpg, auto 50%)"
    ],
-   "line_spread": -21.5,
+   "line_spread": -22.5,
    "line_total": 162.5
   },
   {
