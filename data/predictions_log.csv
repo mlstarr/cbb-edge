@@ -12326,3 +12326,138 @@ game_id,date,home,away,neutral,pts_h,pts_a,poss,model_spread,model_total,win_pro
 401906788,2026-12-16,Georgia Bulldogs,West Georgia Wolves,False,96.1,65.0,74.7,-31.1,161.1,0.996,0.0,0.0,,,2026-12-16 23:21:06.138006
 401928400,2026-12-16,Arkansas-Pine Bluff Golden Lions,Ecclesia Royals,False,112.3,63.7,81.6,-48.6,176.0,1.0,-2.58,-1.32,,,2026-12-16 23:21:06.138006
 401921101,2026-12-16,Rice Owls,College of Biblical Studies Ambassadors,False,111.4,66.8,84.4,-44.6,178.2,1.0,2.81,-0.12,,,2026-12-16 23:21:06.138006
+401921677,2026-12-19,San Diego State Aztecs,BYU Cougars,True,77.9,77.6,72.3,-0.3,155.5,0.51,0.0,4.95,,,2026-12-17 12:39:04.446572
+401920302,2026-12-19,Cal State Northridge Matadors,La Sierra Golden Eagles,False,87.6,62.9,75.0,-24.6,150.5,0.982,-0.08,0.0,,,2026-12-17 12:39:04.446572
+401909756,2026-12-19,Washington Huskies,Baylor Bears,False,72.9,77.4,68.1,4.5,150.3,0.351,0.11,0.0,,,2026-12-17 12:39:04.446572
+401918081,2026-12-19,Cincinnati Bearcats,Clemson Tigers,True,72.7,63.9,65.5,-8.8,136.6,0.771,0.0,0.16,,,2026-12-17 12:39:04.446572
+401917581,2026-12-19,Loyola Marymount Lions,Cal State Bakersfield Roadrunners,False,79.5,71.7,72.5,-7.8,151.2,0.746,0.0,0.35,,,2026-12-17 12:39:04.446572
+401920466,2026-12-19,St. John's Red Storm,DePaul Blue Demons,False,79.8,64.3,69.9,-15.5,144.1,0.905,0.0,0.77,,,2026-12-17 12:39:04.446572
+401925870,2026-12-19,Tulsa Golden Hurricane,Utah State Aggies,True,70.6,86.7,69.6,16.0,157.3,0.087,0.0,1.84,,,2026-12-17 12:39:04.446572
+401920572,2026-12-19,Creighton Bluejays,Villanova Wildcats,False,75.1,71.2,69.3,-3.9,146.3,0.629,1.04,0.0,,,2026-12-17 12:39:04.446572
+401917945,2026-12-19,Oral Roberts Golden Eagles,Central Arkansas Bears,False,72.9,74.1,69.8,1.2,147.0,0.46,0.0,0.52,,,2026-12-17 12:39:04.446572
+401917580,2026-12-19,Portland Pilots,Wyoming Cowboys,False,72.5,80.5,70.5,8.1,153.0,0.247,0.0,0.0,,,2026-12-17 12:39:04.446572
+401917579,2026-12-19,Seattle U Redhawks,Washington State Cougars,True,73.9,67.1,68.1,-6.8,141.0,0.717,-0.27,0.0,,,2026-12-17 12:39:04.446572
+401918964,2026-12-19,Ole Miss Rebels,NC State Wolfpack,True,78.8,73.2,68.5,-5.7,152.0,0.684,0.0,0.9,,,2026-12-17 12:39:04.446572
+401921761,2026-12-19,Utah Utes,Sam Houston Bearkats,False,76.4,75.3,70.4,-1.1,151.7,0.537,0.06,0.0,,,2026-12-17 12:39:04.446572
+401909747,2026-12-19,Arizona Wildcats,Arkansas Razorbacks,True,89.0,79.8,73.1,-9.2,168.8,0.782,0.0,0.0,,,2026-12-17 12:39:04.446572
+401920573,2026-12-19,Marquette Golden Eagles,Xavier Musketeers,False,79.2,71.6,71.9,-7.6,150.8,0.739,0.0,0.0,,,2026-12-17 12:39:04.446572
+401922228,2026-12-19,UT Arlington Mavericks,North Florida Ospreys,False,86.4,77.6,75.9,-8.8,164.0,0.773,0.0,0.0,,,2026-12-17 12:39:04.446572
+401920822,2026-12-19,East Texas A&M Lions,SE Louisiana Lions,False,72.6,71.4,68.3,-1.2,144.0,0.542,0.7,0.17,,,2026-12-17 12:39:04.446572
+401911956,2026-12-19,South Alabama Jaguars,Old Dominion Monarchs,False,67.8,69.2,62.3,1.4,136.9,0.452,0.69,-0.37,,,2026-12-17 12:39:04.446572
+401911215,2026-12-19,George Washington Revolutionaries,San Francisco Dons,True,74.5,65.9,67.6,-8.6,140.4,0.767,0.0,2.9,,,2026-12-17 12:39:04.446572
+401911193,2026-12-19,Liberty Flames,Dayton Flyers,False,73.4,72.7,65.4,-0.7,146.1,0.523,0.0,0.0,,,2026-12-17 12:39:04.446572
+401925092,2026-12-19,UT Rio Grande Valley Vaqueros,Stephen F. Austin Lumberjacks,False,69.9,71.5,66.4,1.6,141.4,0.447,0.4,0.0,,,2026-12-17 12:39:04.446572
+401909768,2026-12-19,Purdue Boilermakers,Colorado Buffaloes,True,76.2,70.2,64.9,-5.9,146.4,0.693,0.0,0.0,,,2026-12-17 12:39:04.446572
+401921675,2026-12-19,Michigan State Spartans,Gonzaga Bulldogs,True,75.4,75.9,71.1,0.5,151.3,0.484,0.0,0.37,,,2026-12-17 12:39:04.446572
+401924995,2026-12-19,Incarnate Word Cardinals,Nicholls Colonels,False,70.8,69.6,68.2,-1.3,140.4,0.543,-0.52,-0.13,,,2026-12-17 12:39:04.446572
+401920714,2026-12-19,Lipscomb Bisons,Southeast Missouri State Redhawks,False,81.9,76.6,72.6,-5.3,158.6,0.673,3.19,2.15,,,2026-12-17 12:39:04.446572
+401919053,2026-12-19,TCU Horned Frogs,Holy Cross Crusaders,False,93.1,56.2,72.2,-37.0,149.3,0.999,0.0,-0.28,,,2026-12-17 12:39:04.446572
+401911829,2026-12-19,Samford Bulldogs,Wofford Terriers,False,82.8,77.8,69.5,-5.0,160.6,0.663,0.0,2.33,,,2026-12-17 12:39:04.446572
+401924862,2026-12-19,UCLA Bruins,Quinnipiac Bobcats,False,93.5,59.4,69.7,-34.1,152.9,0.998,0.0,0.0,,,2026-12-17 12:39:04.446572
+401920883,2026-12-19,USC Trojans,Jacksonville Dolphins,False,86.2,61.9,69.6,-24.3,148.2,0.98,0.0,-0.2,,,2026-12-17 12:39:04.446572
+401925035,2026-12-19,Northwestern State Demons,McNeese Cowboys,False,66.2,72.9,64.8,6.7,139.2,0.285,0.47,0.0,,,2026-12-17 12:39:04.446572
+401925017,2026-12-19,Texas A&M-Corpus Christi Islanders,Lamar Cardinals,False,78.4,74.9,71.4,-3.5,153.3,0.618,0.0,0.0,,,2026-12-17 12:39:04.446572
+401924958,2026-12-19,Houston Christian Huskies,LSU New Orleans Privateers,False,79.9,75.7,70.2,-4.2,155.7,0.639,0.82,-0.28,,,2026-12-17 12:39:04.446572
+401920969,2026-12-19,UNC Asheville Bulldogs,Morehead State Eagles,False,74.5,68.6,64.7,-5.9,143.2,0.691,0.01,0.21,,,2026-12-17 12:39:04.446572
+401920407,2026-12-19,UCF Knights,Virginia Tech Hokies,True,81.1,81.1,71.0,-0.0,162.3,0.501,0.39,0.0,,,2026-12-17 12:39:04.446572
+401920353,2026-12-19,Fresno State Bulldogs,Sacramento State Hornets,False,83.3,70.4,72.9,-12.9,153.7,0.863,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911952,2026-12-19,Troy Trojans,Coastal Carolina Chanticleers,False,72.8,66.0,67.2,-6.8,138.8,0.718,3.39,0.0,,,2026-12-17 12:39:04.446572
+401923320,2026-12-19,Drexel Dragons,UAlbany Great Danes,False,76.4,63.6,68.2,-12.8,139.9,0.862,2.25,-0.2,,,2026-12-17 12:39:04.446572
+401922237,2026-12-19,North Alabama Lions,Queens University Royals,False,81.4,86.6,72.9,5.2,168.0,0.328,-0.67,0.0,,,2026-12-17 12:39:04.446572
+401920803,2026-12-19,Auburn Tigers,Wisconsin Badgers,True,79.9,70.6,68.7,-9.3,150.5,0.784,0.0,0.3,,,2026-12-17 12:39:04.446572
+401911955,2026-12-19,Louisiana Ragin' Cajuns,Marshall Thundering Herd,False,65.9,70.8,68.2,4.9,136.7,0.339,-0.3,0.0,,,2026-12-17 12:39:04.446572
+401911951,2026-12-19,Louisiana Tech Bulldogs,App State Mountaineers,False,65.1,64.2,63.4,-0.9,129.3,0.529,-0.12,0.51,,,2026-12-17 12:39:04.446572
+401911827,2026-12-19,Furman Paladins,Western Carolina Catamounts,False,79.6,71.9,68.8,-7.7,151.5,0.744,0.83,0.0,,,2026-12-17 12:39:04.446572
+401911826,2026-12-19,East Tennessee State Buccaneers,UNC Greensboro Spartans,False,77.4,66.9,66.2,-10.5,144.3,0.813,0.0,0.74,,,2026-12-17 12:39:04.446572
+401909735,2026-12-19,Wake Forest Demon Deacons,West Virginia Mountaineers,True,68.8,75.1,66.2,6.3,143.9,0.295,0.0,1.48,,,2026-12-17 12:39:04.446572
+401920768,2026-12-19,Tennessee State Tigers,Alabama A&M Bulldogs,False,83.0,67.1,71.9,-16.0,150.1,0.912,0.0,0.47,,,2026-12-17 12:39:04.446572
+401920081,2026-12-19,George Mason Patriots,Towson Tigers,True,65.8,59.9,63.9,-5.8,125.7,0.69,1.55,0.0,,,2026-12-17 12:39:04.446572
+401918975,2026-12-19,UNLV Rebels,SMU Mustangs,True,77.9,84.7,74.6,6.7,162.6,0.284,0.0,2.49,,,2026-12-17 12:39:04.446572
+401926738,2026-12-19,UT Martin Skyhawks,Champion Christian Tigers,False,96.2,56.4,75.0,-39.8,152.5,1.0,0.14,0.0,,,2026-12-17 12:39:04.446572
+401922052,2026-12-19,Longwood Lancers,Morgan State Bears,False,87.4,71.7,75.3,-15.7,159.1,0.908,0.71,-0.45,,,2026-12-17 12:39:04.446572
+401921102,2026-12-19,Denver Pioneers,Rice Owls,False,75.2,73.0,67.6,-2.2,148.2,0.575,0.0,4.61,,,2026-12-17 12:39:04.446572
+401921015,2026-12-19,Kansas City Roos,Lindenwood Lions,False,76.3,71.9,71.8,-4.4,148.2,0.644,0.0,0.04,,,2026-12-17 12:39:04.446572
+401920919,2026-12-19,Northern Illinois Huskies,Eastern Illinois Panthers,False,77.2,64.7,64.2,-12.4,141.9,0.854,-0.08,-0.14,,,2026-12-17 12:39:04.446572
+401920207,2026-12-19,Mississippi State Bulldogs,VCU Rams,True,74.9,73.8,68.1,-1.1,148.7,0.537,0.0,0.0,,,2026-12-17 12:39:04.446572
+401917957,2026-12-19,Austin Peay Governors,Bellarmine Knights,False,75.6,71.0,66.9,-4.5,146.6,0.649,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911954,2026-12-19,Southern Miss Golden Eagles,James Madison Dukes,False,77.7,79.9,72.2,2.2,157.6,0.427,0.26,0.93,,,2026-12-17 12:39:04.446572
+401911953,2026-12-19,Arkansas State Red Wolves,Georgia Southern Eagles,False,93.8,80.9,80.8,-12.9,174.8,0.863,0.0,1.91,,,2026-12-17 12:39:04.446572
+401902286,2026-12-19,Georgia Tech Yellow Jackets,Butler Bulldogs,True,76.6,86.1,75.5,9.5,162.7,0.211,2.01,2.61,,,2026-12-17 12:39:04.446572
+401929203,2026-12-19,Texas State Bobcats,Texas Southern Tigers,False,85.8,63.7,69.5,-22.2,149.5,0.97,0.58,0.7,,,2026-12-17 12:39:04.446572
+401917174,2026-12-19,Penn State Nittany Lions,Lafayette Leopards,False,83.9,69.4,69.5,-14.4,153.3,0.89,0.0,0.0,,,2026-12-17 12:39:04.446572
+401912714,2026-12-19,Kentucky Wildcats,North Carolina Tar Heels,True,77.3,74.6,70.3,-2.6,151.9,0.589,0.0,0.42,,,2026-12-17 12:39:04.446572
+401925861,2026-12-19,Temple Owls,Wright State Raiders,False,77.2,77.3,67.4,0.1,154.4,0.496,1.35,0.0,,,2026-12-17 12:39:04.446572
+401925843,2026-12-19,Hampton Pirates,Maryland Eastern Shore Hawks,False,68.6,55.2,63.3,-13.4,123.8,0.871,-0.12,1.35,,,2026-12-17 12:39:04.446572
+401922215,2026-12-19,Florida Gulf Coast Eagles,Tarleton State Texans,False,75.5,72.8,70.9,-2.7,148.3,0.59,0.0,-0.07,,,2026-12-17 12:39:04.446572
+401922058,2026-12-19,UNC Wilmington Seahawks,Radford Highlanders,False,81.4,71.3,70.7,-10.1,152.7,0.805,-0.08,1.08,,,2026-12-17 12:39:04.446572
+401921247,2026-12-19,Navy Midshipmen,Presbyterian Blue Hose,False,67.6,68.8,64.0,1.2,136.4,0.46,0.0,0.0,,,2026-12-17 12:39:04.446572
+401920200,2026-12-19,Saint Joseph's Hawks,Coppin State Eagles,False,81.5,57.1,71.1,-24.4,138.5,0.981,0.0,0.33,,,2026-12-17 12:39:04.446572
+401919741,2026-12-19,South Dakota Coyotes,Chicago State Cougars,False,76.6,68.4,67.6,-8.2,145.0,0.758,0.0,-0.26,,,2026-12-17 12:39:04.446572
+401918999,2026-12-19,South Florida Bulls,Kennesaw State Owls,False,87.4,74.4,75.6,-12.9,161.8,0.864,0.0,0.0,,,2026-12-17 12:39:04.446572
+401917973,2026-12-19,Stetson Hatters,Abilene Christian Wildcats,False,75.8,77.8,69.0,2.0,153.5,0.433,2.2,0.0,,,2026-12-17 12:39:04.446572
+401917909,2026-12-19,West Georgia Wolves,West Florida Argonauts,False,77.1,75.0,70.2,-2.2,152.1,0.574,0.0,0.21,,,2026-12-17 12:39:04.446572
+401911828,2026-12-19,Chattanooga Mocs,Mercer Bears,False,80.2,78.5,71.0,-1.7,158.8,0.558,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911057,2026-12-19,Ohio Bobcats,Buffalo Bulls,False,80.2,76.3,70.5,-3.9,156.5,0.63,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911056,2026-12-19,Akron Zips,Bowling Green Falcons,False,81.2,70.4,68.1,-10.8,151.7,0.819,0.0,0.0,,,2026-12-17 12:39:04.446572
+401918954,2026-12-19,Louisville Cardinals,Eastern Michigan Eagles,False,80.9,61.2,68.0,-19.8,142.1,0.953,2.31,0.0,,,2026-12-17 12:39:04.446572
+401922516,2026-12-19,Indiana State Sycamores,Murray State Racers,False,70.5,83.7,74.6,13.2,154.2,0.132,1.51,0.0,,,2026-12-17 12:39:04.446572
+401921189,2026-12-19,Pennsylvania Quakers,Monmouth Hawks,False,79.7,72.5,72.4,-7.2,152.2,0.728,1.28,-0.02,,,2026-12-17 12:39:04.446572
+401920068,2026-12-19,Northeastern Huskies,Rhode Island Rams,False,74.2,77.2,69.3,3.0,151.5,0.399,0.0,0.0,,,2026-12-17 12:39:04.446572
+401916301,2026-12-19,Maryland Terrapins,South Carolina Gamecocks,True,72.1,70.8,67.2,-1.3,143.0,0.545,-0.83,-0.54,,,2026-12-17 12:39:04.446572
+401911825,2026-12-19,The Citadel Bulldogs,Tennessee Tech Golden Eagles,False,76.7,87.9,72.9,11.2,164.6,0.171,0.43,1.02,,,2026-12-17 12:39:04.446572
+401911059,2026-12-19,Massachusetts Minutemen,Stonehill Skyhawks,False,77.5,63.7,71.8,-13.8,141.2,0.88,0.0,-0.22,,,2026-12-17 12:39:04.446572
+401911058,2026-12-19,Miami (OH) RedHawks,Ball State Cardinals,False,81.7,67.2,69.8,-14.5,148.9,0.89,0.0,0.0,,,2026-12-17 12:39:04.446572
+401909793,2026-12-19,Ohio State Buckeyes,Kansas Jayhawks,True,75.0,83.1,71.6,8.1,158.1,0.245,1.65,0.87,,,2026-12-17 12:39:04.446572
+401920571,2026-12-19,Georgetown Hoyas,Seton Hall Pirates,False,70.9,72.0,67.9,1.0,142.9,0.465,0.0,1.04,,,2026-12-17 12:39:04.446572
+401911268,2026-12-19,St. Bonaventure Bonnies,Mercyhurst Lakers,False,78.1,61.3,66.9,-16.8,139.4,0.923,3.69,0.39,,,2026-12-17 12:39:04.446572
+401909540,2026-12-19,Providence Friars,Syracuse Orange,True,75.8,74.2,70.8,-1.6,150.0,0.553,0.4,0.87,,,2026-12-17 12:39:04.446572
+401917578,2026-12-18,Pacific Tigers,Southern Jaguars,False,77.7,65.9,67.9,-11.9,143.6,0.843,1.31,0.0,,,2026-12-17 12:39:04.446572
+401929626,2026-12-18,UC Irvine Anteaters,New Mexico Lobos,False,73.9,78.0,73.0,4.2,151.9,0.362,0.0,2.5,,,2026-12-17 12:39:04.446572
+401917577,2026-12-18,Saint Mary's Gaels,Iona Gaels,False,86.8,59.9,68.2,-26.9,146.7,0.989,0.0,0.67,,,2026-12-17 12:39:04.446572
+401911477,2026-12-18,Stanford Cardinal,San José State Spartans,False,78.7,67.2,65.5,-11.5,145.9,0.836,1.13,0.0,,,2026-12-17 12:39:04.446572
+401909780,2026-12-18,Missouri State Bears,Iowa State Cyclones,True,53.1,79.6,65.3,26.6,132.7,0.012,2.33,0.0,,,2026-12-17 12:39:04.446572
+401925952,2026-12-18,UC Santa Barbara Gauchos,Weber State Wildcats,False,82.8,65.7,69.0,-17.1,148.5,0.927,0.0,0.0,,,2026-12-17 12:39:04.446572
+401922035,2026-12-18,Montana Grizzlies,Pepperdine Waves,False,68.6,70.0,65.7,1.3,138.6,0.455,0.0,1.64,,,2026-12-17 12:39:04.446572
+401911342,2026-12-18,Air Force Falcons,Alabama State Hornets,False,76.9,73.1,71.9,-3.8,150.0,0.628,0.0,-0.66,,,2026-12-17 12:39:04.446572
+401920419,2026-12-18,LSU Tigers,High Point Panthers,False,84.4,73.8,73.3,-10.6,158.2,0.816,0.0,0.0,-9.5,154.5,2026-12-17 12:39:04.446572
+401925946,2026-12-18,UC Riverside Highlanders,Utah Tech Trailblazers,False,76.8,74.4,72.0,-2.4,151.2,0.581,1.92,0.0,,,2026-12-17 12:39:04.446572
+401922515,2026-12-18,Southern Illinois Salukis,Northern Iowa Panthers,False,79.5,73.5,68.6,-6.0,152.9,0.696,0.0,0.0,,,2026-12-17 12:39:04.446572
+401922514,2026-12-18,Bradley Braves,Belmont Bruins,False,65.4,68.9,66.5,3.5,134.4,0.384,-0.01,0.0,,,2026-12-17 12:39:04.446572
+401909804,2026-12-18,Kansas State Wildcats,Little Rock Trojans,False,86.0,71.3,72.0,-14.7,157.3,0.893,0.92,-0.05,,,2026-12-17 12:39:04.446572
+401919037,2026-12-18,Wichita State Shockers,South Carolina State Bulldogs,False,88.0,58.2,71.7,-29.8,146.2,0.994,0.0,-0.03,,,2026-12-17 12:39:04.446572
+401919012,2026-12-18,Tulane Green Wave,Mississippi Valley State Delta Devils,False,80.9,65.6,68.9,-15.3,146.5,0.902,-0.3,-1.25,,,2026-12-17 12:39:04.446572
+401929388,2026-12-18,Eastern Kentucky Colonels,South Dakota State Jackrabbits,False,74.9,79.4,68.8,4.5,154.4,0.351,-0.17,1.36,,,2026-12-17 12:39:04.446572
+401926150,2026-12-18,Valparaiso Beacons,SIU Edwardsville Cougars,False,74.5,64.4,68.9,-10.1,139.0,0.804,0.0,0.0,,,2026-12-17 12:39:04.446572
+401925902,2026-12-18,Norfolk State Spartans,Virginia Lynchburg Dragons,False,116.0,64.8,80.2,-51.2,180.8,1.0,0.22,1.21,,,2026-12-17 12:39:04.446572
+401925777,2026-12-18,Davidson Wildcats,Drake Bulldogs,True,72.7,64.3,63.9,-8.4,137.1,0.762,0.0,0.0,,,2026-12-17 12:39:04.446572
+401920562,2026-12-18,Charleston Cougars,Northern Colorado Bears,False,85.0,76.7,73.8,-8.3,161.8,0.76,-0.02,0.0,,,2026-12-17 12:39:04.446572
+401919790,2026-12-18,Saint Peter's Peacocks,Le Moyne Dolphins,False,67.8,62.8,66.2,-4.9,130.6,0.662,-0.17,0.51,,,2026-12-17 12:39:04.446572
+401919765,2026-12-18,Loyola Maryland Greyhounds,Fairleigh Dickinson Knights,False,70.4,73.0,66.3,2.6,143.3,0.413,-0.07,-0.32,,,2026-12-17 12:39:04.446572
+401918984,2026-12-18,East Carolina Pirates,Campbell Fighting Camels,False,76.6,77.4,69.6,0.8,154.0,0.474,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911246,2026-12-18,Richmond Spiders,William & Mary Tribe,False,88.1,78.8,74.0,-9.3,166.9,0.784,0.0,0.0,,,2026-12-17 12:39:04.446572
+401909714,2026-12-18,Pittsburgh Panthers,Georgia State Panthers,False,84.4,63.5,68.3,-20.9,147.9,0.962,0.0,2.57,,,2026-12-17 12:39:04.446572
+401926837,2026-12-18,Stony Brook Seawolves,New Haven Chargers,False,68.7,56.3,62.3,-12.4,125.0,0.853,-0.28,0.0,,,2026-12-17 12:39:04.446572
+401911284,2026-12-18,Niagara Purple Eagles,Binghamton Bearcats,False,74.4,69.7,66.8,-4.7,144.0,0.655,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911353,2026-12-18,Florida Gators,Grand Canyon Lopes,True,82.7,70.2,70.8,-12.5,152.9,0.856,0.2,0.84,,,2026-12-17 12:39:04.446572
+401911399,2026-12-18,Gardner-Webb Runnin' Bulldogs,Toccoa Falls Eagles,False,76.2,72.8,71.1,-3.4,149.1,0.613,-0.35,0.0,,,2026-12-17 12:39:04.446572
+401916294,2026-12-18,Indiana Hoosiers,Missouri Tigers,False,82.1,72.8,68.3,-9.2,154.9,0.783,0.0,0.0,,,2026-12-17 12:39:04.446572
+401921828,2026-12-18,Vanderbilt Commodores,Southern Indiana Screaming Eagles,False,93.9,53.4,70.2,-40.5,147.3,1.0,0.0,0.19,,,2026-12-17 12:39:04.446572
+401911463,2026-12-18,Nevada Wolf Pack,Colorado State Rams,True,78.0,71.6,69.0,-6.3,149.6,0.705,0.0,0.0,,,2026-12-17 12:39:04.446572
+401911235,2026-12-18,Loyola Chicago Ramblers,Florida Atlantic Owls,True,74.7,72.6,69.3,-2.2,147.3,0.573,0.0,0.0,,,2026-12-17 12:39:04.446572
+401928401,2026-12-18,Arkansas-Pine Bluff Golden Lions,Champion Christian Tigers,False,91.3,71.1,78.2,-20.1,162.4,0.956,-3.44,0.0,,,2026-12-17 12:39:04.446572
+401925825,2026-12-18,UIC Flames,Charlotte 49ers,False,70.9,69.1,64.5,-1.9,140.0,0.563,0.0,0.15,,,2026-12-17 12:39:04.446572
+401921172,2026-12-17,Oregon State Beavers,Cleveland State Vikings,False,92.8,69.2,70.9,-23.5,162.0,0.977,0.0,0.0,-22.5,158.5,2026-12-17 12:39:04.446572
+401920730,2026-12-17,Iowa Hawkeyes,Bethune-Cookman Wildcats,False,83.1,60.6,64.7,-22.5,143.7,0.972,0.0,1.73,-24.5,140.5,2026-12-17 12:39:04.446572
+401911528,2026-12-17,UC Davis Aggies,Idaho State Bengals,False,76.7,70.9,68.8,-5.8,147.6,0.687,0.0,-0.44,-5.5,146.5,2026-12-17 12:39:04.446572
+401906812,2026-12-17,Oklahoma Sooners,Jackson State Tigers,False,86.2,58.2,69.7,-28.1,144.4,0.991,0.52,-0.58,-24.5,143.5,2026-12-17 12:39:04.446572
+401924957,2026-12-17,Houston Christian Huskies,Nicholls Colonels,False,75.5,70.0,67.2,-5.4,145.5,0.677,0.82,-0.13,-9.5,143.5,2026-12-17 12:39:04.446572
+401917944,2026-12-17,Central Arkansas Bears,Champion Christian Tigers,False,102.0,59.0,76.6,-43.0,161.0,1.0,0.52,0.0,,,2026-12-17 12:39:04.446572
+401909691,2026-12-17,Duke Blue Devils,Grambling Tigers,False,88.5,53.5,70.7,-35.0,142.1,0.999,0.0,1.61,-35.5,147.5,2026-12-17 12:39:04.446572
+401928809,2026-12-17,North Dakota Fighting Hawks,Green Bay Phoenix,False,76.4,75.8,69.5,-0.6,152.1,0.521,0.0,-0.15,-1.5,149.5,2026-12-17 12:39:04.446572
+401921163,2026-12-17,Howard Bison,North Carolina A&T Aggies,False,75.9,68.7,69.9,-7.2,144.5,0.729,-0.47,1.28,-6.5,143.5,2026-12-17 12:39:04.446572
+401919026,2026-12-17,UAB Blazers,Middle Tennessee Blue Raiders,False,78.3,74.0,68.2,-4.3,152.3,0.643,0.0,0.0,-5.5,149.5,2026-12-17 12:39:04.446572
+401920927,2026-12-17,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,False,87.9,51.8,68.5,-36.1,139.7,0.999,1.02,0.0,-35.5,143.5,2026-12-17 12:39:04.446572
+401920813,2026-12-17,Texas A&M Aggies,Holy Cross Crusaders,False,101.2,57.4,77.7,-43.8,158.5,1.0,0.0,-0.28,-43.5,164.5,2026-12-17 12:39:04.446572
+401925634,2026-12-17,Liberty Flames,Coppin State Eagles,False,81.5,60.2,66.2,-21.2,141.7,0.964,0.0,0.33,-20.5,134.5,2026-12-17 12:39:04.446572
+401924782,2026-12-17,Wagner Seahawks,Manhattan Jaspers,False,71.7,64.9,67.1,-6.8,136.6,0.718,0.0,1.65,-2.5,136.5,2026-12-17 12:39:04.446572
+401922513,2026-12-17,Murray State Racers,Illinois State Redbirds,False,80.6,72.7,71.8,-7.9,153.3,0.748,0.0,1.38,-8.5,153.5,2026-12-17 12:39:04.446572
