@@ -1,71 +1,71 @@
 {
- "generated": "2026-12-16 15:34",
+ "generated": "2026-12-16 18:41",
  "yesterday": {
   "date": "2026-12-16",
   "summary": {
-   "games": 2,
-   "with_lines": 0,
+   "games": 8,
+   "with_lines": 6,
    "spread_all": {
-    "w": 0,
-    "l": 0,
+    "w": 3,
+    "l": 3,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -0.27,
+    "pct": 0.5
    },
    "spread_edge": {
-    "w": 0,
-    "l": 0,
+    "w": 1,
+    "l": 1,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -0.09,
+    "pct": 0.5
    },
    "total_all": {
-    "w": 0,
-    "l": 0,
+    "w": 4,
+    "l": 2,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": 1.64,
+    "pct": 0.667
    },
    "total_edge": {
-    "w": 0,
-    "l": 0,
+    "w": 1,
+    "l": 1,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -0.09,
+    "pct": 0.5
    },
    "buckets": [
     {
      "bucket": "0-2",
      "spread": {
-      "w": 0,
-      "l": 0,
+      "w": 1,
+      "l": 2,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.09,
+      "pct": 0.333
      },
      "total": {
-      "w": 0,
-      "l": 0,
+      "w": 1,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -0.09,
+      "pct": 0.5
      }
     },
     {
      "bucket": "2-4",
      "spread": {
-      "w": 0,
-      "l": 0,
+      "w": 2,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.82,
+      "pct": 0.667
      },
      "total": {
-      "w": 0,
+      "w": 2,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 1.82,
+      "pct": 1.0
      }
     },
     {
@@ -78,11 +78,11 @@
       "pct": null
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
@@ -96,10 +96,10 @@
      },
      "total": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      }
     },
     {
@@ -123,53 +123,53 @@
    "curve": [
     {
      "date": "2026-12-16",
-     "spread": 0.0,
-     "total": 0.0
+     "spread": -0.09,
+     "total": -0.09
     }
    ],
    "pbuckets": [
     {
      "bucket": "<3",
      "spread": {
-      "w": 0,
-      "l": 0,
+      "w": 1,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -0.09,
+      "pct": 0.5
      },
      "total": {
-      "w": 0,
-      "l": 0,
+      "w": 2,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.82,
+      "pct": 0.667
      }
     },
     {
      "bucket": "3-6",
      "spread": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
      "bucket": "6-9",
      "spread": {
-      "w": 0,
-      "l": 0,
+      "w": 2,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.82,
+      "pct": 0.667
      },
      "total": {
       "w": 0,
@@ -189,11 +189,11 @@
       "pct": null
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
@@ -207,48 +207,167 @@
      },
      "total": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      }
     }
    ],
    "spread_pct": {
-    "w": 0,
-    "l": 0,
+    "w": 1,
+    "l": 1,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -0.09,
+    "pct": 0.5
    },
    "total_pct": {
-    "w": 0,
-    "l": 0,
+    "w": 1,
+    "l": 1,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -0.09,
+    "pct": 0.5
    },
    "cum": [
     {
      "date": "2026-12-16",
-     "sw": 0,
-     "sl": 0,
-     "tw": 0,
-     "tl": 0,
-     "asw": 0,
-     "asl": 0,
-     "atw": 0,
-     "atl": 0
+     "sw": 1,
+     "sl": 1,
+     "tw": 1,
+     "tl": 1,
+     "asw": 3,
+     "asl": 3,
+     "atw": 4,
+     "atl": 2
     }
    ],
-   "mae_margin": 22.0,
-   "mae_total": 31.1,
-   "bias_margin": 12.6,
-   "bias_total": 9.1,
+   "mae_margin": 10.16,
+   "mae_total": 14.8,
+   "bias_margin": 5.01,
+   "bias_total": -1.95,
    "su": 1.0
   },
-  "plays": [],
+  "plays": [
+   {
+    "date": "2026-12-16",
+    "game": "Dartmouth Big Green @ Temple Owls",
+    "final": "66-81",
+    "kind": "Total",
+    "pick": "Over 148.5",
+    "edge": 9.6,
+    "result": "L",
+    "units": -1.0
+   },
+   {
+    "date": "2026-12-16",
+    "game": "Sacred Heart Pioneers @ Georgetown Hoyas",
+    "final": "79-97",
+    "kind": "Total",
+    "pick": "Over 160.5",
+    "edge": 5.9,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2026-12-16",
+    "game": "West Georgia Wolves @ Georgia Bulldogs",
+    "final": "71-90",
+    "kind": "Spread",
+    "pick": "Georgia Bulldogs -27.5",
+    "edge": 3.6,
+    "result": "L",
+    "units": -1.0
+   },
+   {
+    "date": "2026-12-16",
+    "game": "Dartmouth Big Green @ Temple Owls",
+    "final": "66-81",
+    "kind": "Spread",
+    "pick": "Temple Owls -10.5",
+    "edge": 3.4,
+    "result": "W",
+    "units": 0.91
+   }
+  ],
   "games": [
+   {
+    "away": "West Georgia Wolves",
+    "home": "Georgia Bulldogs",
+    "final": "71-90",
+    "model_margin": 31.1,
+    "model_total": 161.1,
+    "line_spread": -27.5,
+    "line_total": 163.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 12.1,
+    "err_total": 0.1
+   },
+   {
+    "away": "Norfolk State Spartans",
+    "home": "Columbia Lions",
+    "final": "77-89",
+    "model_margin": 14.2,
+    "model_total": 148.0,
+    "line_spread": -11.5,
+    "line_total": 144.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 2.2,
+    "err_total": -18.0
+   },
+   {
+    "away": "Sacred Heart Pioneers",
+    "home": "Georgetown Hoyas",
+    "final": "79-97",
+    "model_margin": 22.9,
+    "model_total": 166.4,
+    "line_spread": -21.5,
+    "line_total": 160.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 4.9,
+    "err_total": -9.6
+   },
+   {
+    "away": "Akron Zips",
+    "home": "Buffalo Bulls",
+    "final": "85-73",
+    "model_margin": -5.1,
+    "model_total": 145.3,
+    "line_spread": 4.5,
+    "line_total": 143.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": 6.9,
+    "err_total": -12.7
+   },
+   {
+    "away": "UT Martin Skyhawks",
+    "home": "Penn State Nittany Lions",
+    "final": "67-85",
+    "model_margin": 7.9,
+    "model_total": 147.3,
+    "line_spread": -9.5,
+    "line_total": 148.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -10.1,
+    "err_total": -4.7
+   },
+   {
+    "away": "Dartmouth Big Green",
+    "home": "Temple Owls",
+    "final": "66-81",
+    "model_margin": 13.9,
+    "model_total": 158.1,
+    "line_spread": -10.5,
+    "line_total": 148.5,
+    "ats": "W",
+    "tot": "L",
+    "err_margin": -1.1,
+    "err_total": 11.1
+   },
    {
     "away": "Ecclesia Royals",
     "home": "Arkansas-Pine Bluff Golden Lions",
@@ -278,69 +397,69 @@
   ]
  },
  "season": {
-  "games": 1373,
-  "with_lines": 1326,
+  "games": 1379,
+  "with_lines": 1332,
   "spread_all": {
-   "w": 653,
-   "l": 673,
+   "w": 656,
+   "l": 676,
    "p": 0,
-   "units": -79.36,
+   "units": -79.64,
    "pct": 0.492
   },
   "spread_edge": {
-   "w": 219,
-   "l": 242,
+   "w": 220,
+   "l": 243,
    "p": 0,
-   "units": -42.91,
+   "units": -43.0,
    "pct": 0.475
   },
   "total_all": {
-   "w": 648,
-   "l": 678,
+   "w": 652,
+   "l": 680,
    "p": 0,
-   "units": -88.91,
+   "units": -87.27,
    "pct": 0.489
   },
   "total_edge": {
-   "w": 225,
-   "l": 238,
+   "w": 226,
+   "l": 239,
    "p": 0,
-   "units": -33.45,
+   "units": -33.55,
    "pct": 0.486
   },
   "buckets": [
    {
     "bucket": "0-2",
     "spread": {
-     "w": 302,
-     "l": 312,
+     "w": 303,
+     "l": 314,
      "p": 0,
-     "units": -37.45,
-     "pct": 0.492
+     "units": -38.55,
+     "pct": 0.491
     },
     "total": {
-     "w": 236,
-     "l": 238,
+     "w": 237,
+     "l": 239,
      "p": 0,
-     "units": -23.45,
+     "units": -23.55,
      "pct": 0.498
     }
    },
    {
     "bucket": "2-4",
     "spread": {
-     "w": 232,
-     "l": 199,
+     "w": 234,
+     "l": 200,
      "p": 0,
-     "units": 11.91,
-     "pct": 0.538
+     "units": 12.73,
+     "pct": 0.539
     },
     "total": {
-     "w": 187,
+     "w": 189,
      "l": 202,
      "p": 0,
-     "units": -32.0,
-     "pct": 0.481
+     "units": -30.18,
+     "pct": 0.483
     }
    },
    {
@@ -353,11 +472,11 @@
      "pct": 0.392
     },
     "total": {
-     "w": 119,
+     "w": 120,
      "l": 113,
      "p": 0,
-     "units": -4.82,
-     "pct": 0.513
+     "units": -3.91,
+     "pct": 0.515
     }
    },
    {
@@ -371,10 +490,10 @@
     },
     "total": {
      "w": 91,
-     "l": 111,
+     "l": 112,
      "p": 0,
-     "units": -28.27,
-     "pct": 0.45
+     "units": -29.27,
+     "pct": 0.448
     }
    },
    {
@@ -558,53 +677,53 @@
    },
    {
     "date": "2026-12-16",
-    "spread": -42.91,
-    "total": -33.45
+    "spread": -43.0,
+    "total": -33.55
    }
   ],
   "pbuckets": [
    {
     "bucket": "<3",
     "spread": {
-     "w": 259,
-     "l": 257,
+     "w": 260,
+     "l": 258,
      "p": 0,
-     "units": -21.55,
+     "units": -21.64,
      "pct": 0.502
     },
     "total": {
-     "w": 276,
-     "l": 280,
+     "w": 278,
+     "l": 281,
      "p": 0,
-     "units": -29.09,
-     "pct": 0.496
+     "units": -28.27,
+     "pct": 0.497
     }
    },
    {
     "bucket": "3-6",
     "spread": {
      "w": 137,
-     "l": 135,
+     "l": 136,
      "p": 0,
-     "units": -10.45,
-     "pct": 0.504
+     "units": -11.45,
+     "pct": 0.502
     },
     "total": {
-     "w": 118,
+     "w": 119,
      "l": 134,
      "p": 0,
-     "units": -26.73,
-     "pct": 0.468
+     "units": -25.82,
+     "pct": 0.47
     }
    },
    {
     "bucket": "6-9",
     "spread": {
-     "w": 90,
-     "l": 90,
+     "w": 92,
+     "l": 91,
      "p": 0,
-     "units": -8.18,
-     "pct": 0.5
+     "units": -7.36,
+     "pct": 0.503
     },
     "total": {
      "w": 93,
@@ -624,11 +743,11 @@
      "pct": 0.51
     },
     "total": {
-     "w": 76,
+     "w": 77,
      "l": 74,
      "p": 0,
-     "units": -4.91,
-     "pct": 0.507
+     "units": -4.0,
+     "pct": 0.51
     }
    },
    {
@@ -642,25 +761,25 @@
     },
     "total": {
      "w": 85,
-     "l": 102,
+     "l": 103,
      "p": 0,
-     "units": -24.73,
-     "pct": 0.455
+     "units": -25.73,
+     "pct": 0.452
     }
    }
   ],
   "spread_pct": {
-   "w": 233,
-   "l": 247,
+   "w": 234,
+   "l": 248,
    "p": 0,
-   "units": -35.18,
+   "units": -35.27,
    "pct": 0.485
   },
   "total_pct": {
-   "w": 214,
-   "l": 226,
+   "w": 215,
+   "l": 227,
    "p": 0,
-   "units": -31.45,
+   "units": -31.55,
    "pct": 0.486
   },
   "cum": [
@@ -1018,52 +1137,24 @@
    },
    {
     "date": "2026-12-16",
-    "sw": 219,
-    "sl": 242,
-    "tw": 225,
-    "tl": 238,
-    "asw": 653,
-    "asl": 673,
-    "atw": 648,
-    "atl": 678
+    "sw": 220,
+    "sl": 243,
+    "tw": 226,
+    "tl": 239,
+    "asw": 656,
+    "asl": 676,
+    "atw": 652,
+    "atl": 680
    }
   ],
-  "mae_margin": 10.09,
-  "mae_total": 13.86,
-  "bias_margin": -0.25,
-  "bias_total": 0.69,
-  "su": 0.733
+  "mae_margin": 10.08,
+  "mae_total": 13.84,
+  "bias_margin": -0.24,
+  "bias_total": 0.66,
+  "su": 0.734
  },
  "parlays": {
   "days": [
-   {
-    "date": "2026-12-02",
-    "small": {
-     "k": 3,
-     "result": "L",
-     "pnl": -1.0,
-     "legs": [
-      "Navy Midshipmen +2.5 L",
-      "Marshall Thundering Herd +2.5 L",
-      "Texas Southern Tigers +36.5 W"
-     ]
-    },
-    "lotto": {
-     "k": 8,
-     "result": "L",
-     "pnl": -0.25,
-     "legs": [
-      "Navy Midshipmen +2.5 L",
-      "Marshall Thundering Herd +2.5 L",
-      "Texas Southern Tigers +36.5 W",
-      "American University Eagles +18.5 W",
-      "Over 148.5 (Northern/Oakland) W",
-      "California Golden Bears +1.5 W",
-      "Under 163.5 (UL/Lamar) L",
-      "Over 148.5 (Tulane/Southern) W"
-     ]
-    }
-   },
    {
     "date": "2026-12-03",
     "small": {
@@ -1331,8 +1422,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "Merrimack Warriors +27.5 L",
-      "North Carolina Tar Heels +2.5 W"
+      "North Carolina Tar Heels +2.5 W",
+      "Merrimack Warriors +27.5 L"
      ]
     }
    },
@@ -1417,17 +1508,42 @@
       "UT Rio Grande Valley Vaqueros +13.5 W"
      ]
     }
+   },
+   {
+    "date": "2026-12-16",
+    "small": {
+     "k": 2,
+     "result": "L",
+     "pnl": -1.0,
+     "legs": [
+      "Over 148.5 (Dartmouth/Temple) L",
+      "Over 160.5 (Sacred/Georgetown) W"
+     ]
+    },
+    "lotto": {
+     "k": 6,
+     "result": "L",
+     "pnl": -0.25,
+     "legs": [
+      "Over 148.5 (Dartmouth/Temple) L",
+      "Over 160.5 (Sacred/Georgetown) W",
+      "Georgia Bulldogs -27.5 L",
+      "Columbia Lions -11.5 W",
+      "UT Martin Skyhawks +9.5 L",
+      "Over 143.5 (Akron/Buffalo) W"
+     ]
+    }
    }
   ],
   "small": {
-   "n": 32,
+   "n": 33,
    "hit": 5,
-   "units": -10.46
+   "units": -11.46
   },
   "lotto": {
-   "n": 32,
+   "n": 33,
    "hit": 1,
-   "units": 36.11
+   "units": 35.86
   },
   "note": "Flat stakes: small parlay 1u, lotto 0.25u, -110 legs, one leg per game, last logged line before the game."
  },
@@ -1474,11 +1590,11 @@
   },
   {
    "week": "2026-12-14",
-   "n": 46,
-   "model_m": 8.08,
-   "market_m": 7.91,
-   "model_t": 11.21,
-   "market_t": 12.57
+   "n": 52,
+   "model_m": 7.87,
+   "market_m": 7.63,
+   "model_t": 11.0,
+   "market_t": 12.25
   }
  ],
  "model_only": {
@@ -1749,48 +1865,48 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 1236,
+  "n_games": 1242,
   "spread": {
-   "n": 414,
+   "n": 416,
    "avg": 0.64,
-   "beat": 0.444,
-   "lost": 0.162,
+   "beat": 0.445,
+   "lost": 0.161,
    "at_open": {
-    "w": 218,
+    "w": 220,
     "l": 196,
-    "pct": 0.527,
-    "units": 2.18
+    "pct": 0.529,
+    "units": 4.0
    }
   },
   "total": {
-   "n": 391,
-   "avg": 0.27,
+   "n": 394,
+   "avg": 0.26,
    "beat": 0.391,
-   "lost": 0.307,
+   "lost": 0.31,
    "at_open": {
-    "w": 201,
-    "l": 190,
-    "pct": 0.514,
-    "units": -7.27
+    "w": 203,
+    "l": 191,
+    "pct": 0.515,
+    "units": -6.45
    }
   },
   "spread_split": {
    "market moved toward us": {
-    "n": 184,
+    "n": 185,
     "rec": {
-     "w": 109,
+     "w": 110,
      "l": 75,
-     "pct": 0.592,
-     "units": 24.09
+     "pct": 0.595,
+     "units": 25.0
     }
    },
    "no move": {
-    "n": 163,
+    "n": 164,
     "rec": {
-     "w": 86,
+     "w": 87,
      "l": 77,
-     "pct": 0.528,
-     "units": 1.18
+     "pct": 0.53,
+     "units": 2.09
     }
    },
    "market moved against us": {
@@ -1805,12 +1921,12 @@
   },
   "total_split": {
    "market moved toward us": {
-    "n": 153,
+    "n": 154,
     "rec": {
-     "w": 92,
+     "w": 93,
      "l": 61,
-     "pct": 0.601,
-     "units": 22.64
+     "pct": 0.604,
+     "units": 23.55
     }
    },
    "no move": {
@@ -1823,44 +1939,44 @@
     }
    },
    "market moved against us": {
-    "n": 120,
+    "n": 122,
     "rec": {
-     "w": 54,
-     "l": 66,
-     "pct": 0.45,
-     "units": -16.91
+     "w": 55,
+     "l": 67,
+     "pct": 0.451,
+     "units": -17.0
     }
    }
   },
   "moves_spread": {
-   "n": 188,
+   "n": 189,
    "follow": {
-    "w": 92,
+    "w": 93,
     "l": 96,
-    "pct": 0.489,
-    "units": -12.36
+    "pct": 0.492,
+    "units": -11.45
    },
    "fade": {
     "w": 96,
-    "l": 92,
-    "pct": 0.511,
-    "units": -4.73
+    "l": 93,
+    "pct": 0.508,
+    "units": -5.73
    },
-   "z": -0.29
+   "z": -0.22
   },
   "moves_total": {
-   "n": 350,
+   "n": 354,
    "follow": {
-    "w": 170,
-    "l": 180,
+    "w": 172,
+    "l": 182,
     "pct": 0.486,
-    "units": -25.45
+    "units": -25.64
    },
    "fade": {
-    "w": 180,
-    "l": 170,
+    "w": 182,
+    "l": 172,
     "pct": 0.514,
-    "units": -6.36
+    "units": -6.55
    },
    "z": -0.53
   },
