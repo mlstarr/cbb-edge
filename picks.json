@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 18:41:32.778836",
+ "generated": "2026-12-16 23:21:06.134293",
  "data_through": "2026-12-15",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -752,7 +752,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -22.5,
+   "line_spread": -21.5,
    "line_total": 156.5
   },
   {
@@ -820,7 +820,7 @@
     "DJ Davis (19 mpg, auto 50%)"
    ],
    "line_spread": -27.5,
-   "line_total": 145.5
+   "line_total": 144.5
   },
   {
    "game_id": "401924957",
@@ -929,8 +929,8 @@
    "out_away": [
     "Ponce James (30 mpg, auto 50%)"
    ],
-   "line_spread": -5.5,
-   "line_total": 146.5
+   "line_spread": -6.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401919026",
@@ -971,7 +971,7 @@
    ],
    "out_away": [],
    "line_spread": -34.5,
-   "line_total": 145.5
+   "line_total": 144.5
   },
   {
    "game_id": "401920813",
@@ -1014,7 +1014,7 @@
     "Malik Shackleford (15 mpg, auto 50%)"
    ],
    "line_spread": -21.5,
-   "line_total": 136.5
+   "line_total": 134.5
   },
   {
    "game_id": "401924782",
@@ -1037,8 +1037,8 @@
     "Liam McChesney (21 mpg, auto 50%)",
     "Ben Pearce (32 mpg, auto 50%)"
    ],
-   "line_spread": -2.5,
-   "line_total": 136.5
+   "line_spread": -1.5,
+   "line_total": 137.5
   },
   {
    "game_id": "401922513",
@@ -1081,8 +1081,8 @@
     "Taylor Bol Bowen (18 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -26.5,
-   "line_total": 153.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401906873",
@@ -1102,8 +1102,8 @@
    "out_away": [
     "Nemanja Popovic (17 mpg, auto 50%)"
    ],
-   "line_spread": -15.5,
-   "line_total": 160.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401920437",
@@ -1123,8 +1123,8 @@
    "out_away": [
     "Isaac Hawkins (26 mpg, auto 50%)"
    ],
-   "line_spread": -16.5,
-   "line_total": 162.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401918953",
@@ -1146,8 +1146,8 @@
    "out_away": [
     "Vasean Allette (28 mpg, auto 50%)"
    ],
-   "line_spread": -34.5,
-   "line_total": 148.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917576",
@@ -1165,8 +1165,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -11.5,
-   "line_total": 151.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401921069",
@@ -1234,8 +1234,8 @@
    "out_away": [
     "Deven Bates (19 mpg, auto 50%)"
    ],
-   "line_spread": 3.5,
-   "line_total": 134.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401906857",
