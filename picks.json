@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 19:32:00.367698",
+ "generated": "2026-12-21 23:56:34.659424",
  "data_through": "2026-12-20",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -211,8 +211,8 @@
    "out_away": [
     "Paul McMillan IV (31 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -22.5,
+   "line_total": 135.5
   },
   {
    "game_id": "401926775",
@@ -255,7 +255,7 @@
    "out_away": [
     "Sebastian Akins (20 mpg, auto 50%)"
    ],
-   "line_spread": 5.5,
+   "line_spread": 4.5,
    "line_total": 151.5
   },
   {
@@ -278,8 +278,8 @@
    "out_away": [
     "Kaden Tate (20 mpg, auto 50%)"
    ],
-   "line_spread": -6.5,
-   "line_total": 165.5
+   "line_spread": -5.5,
+   "line_total": 166.5
   },
   {
    "game_id": "401920127",
@@ -304,7 +304,7 @@
    "out_away": [
     "Guzman Vasilic (25 mpg, auto 50%)"
    ],
-   "line_spread": -10.5,
+   "line_spread": -11.5,
    "line_total": 163.5
   },
   {
@@ -326,8 +326,8 @@
     "Jaden Winston (26 mpg, auto 50%)",
     "Po'Boigh King (20 mpg, auto 50%)"
    ],
-   "line_spread": 2.5,
-   "line_total": 144.5
+   "line_spread": 1.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401911529",
@@ -389,8 +389,8 @@
    "out_away": [
     "Max Langenfeld (30 mpg, auto 50%)"
    ],
-   "line_spread": -9.5,
-   "line_total": 148.5
+   "line_spread": -10.5,
+   "line_total": 149.5
   },
   {
    "game_id": "401921762",
@@ -412,7 +412,7 @@
    "out_away": [
     "JaJuan Nicholls (24 mpg, auto 50%)"
    ],
-   "line_spread": -16.5,
+   "line_spread": -15.5,
    "line_total": 148.5
   },
   {
@@ -450,8 +450,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -31.5,
+   "line_total": 146.5
   },
   {
    "game_id": "401920574",
@@ -517,8 +517,8 @@
     "Jack Janicki (18 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -24.5,
-   "line_total": 141.5
+   "line_spread": -25.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401920854",
@@ -563,8 +563,8 @@
    "out_away": [
     "Najee Graham (15 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -29.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401919054",
@@ -582,8 +582,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -25.5,
+   "line_total": 148.5
   },
   {
    "game_id": "401918990",
@@ -605,8 +605,8 @@
    "out_away": [
     "Terrion Burgess (16 mpg, auto 50%)"
    ],
-   "line_spread": -15.5,
-   "line_total": 161.5
+   "line_spread": -16.5,
+   "line_total": 160.5
   },
   {
    "game_id": "401911354",
@@ -626,8 +626,8 @@
     "Makaih Williams (23 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -27.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401909511",
@@ -646,7 +646,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": -36.5,
-   "line_total": 139.5
+   "line_total": 140.5
   },
   {
    "game_id": "401911831",
@@ -665,7 +665,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": -12.5,
-   "line_total": 179.5
+   "line_total": 178.5
   },
   {
    "game_id": "401911478",
@@ -690,7 +690,7 @@
     "Tom Beattie (22 mpg, auto 50%)"
    ],
    "line_spread": -7.5,
-   "line_total": 150.5
+   "line_total": 151.5
   },
   {
    "game_id": "401916295",
@@ -710,8 +710,8 @@
    "out_away": [
     "Raysean Johnson (21 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -35.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401928355",
@@ -729,7 +729,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 7.5,
+   "line_spread": 6.5,
    "line_total": 144.5
   },
   {
@@ -753,7 +753,7 @@
     "Deuce Drake (14 mpg, auto 50%)",
     "Baboucarr Njie (17 mpg, auto 50%)"
    ],
-   "line_spread": -1.5,
+   "line_spread": 1.5,
    "line_total": 145.5
   },
   {
@@ -791,7 +791,7 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -30.5,
+   "line_spread": -29.5,
    "line_total": 132.5
   },
   {
@@ -815,8 +815,8 @@
    "out_away": [
     "Caleb Zhu (15 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 1.5,
+   "line_total": 143.5
   },
   {
    "game_id": "401920314",
@@ -836,8 +836,8 @@
     "Colby Garland (26 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -10.5,
+   "line_total": 166.5
   },
   {
    "game_id": "401920208",
@@ -857,8 +857,8 @@
    "out_away": [
     "John Awoke (22 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -35.5,
+   "line_total": 153.5
   },
   {
    "game_id": "401920082",
@@ -878,8 +878,8 @@
     "Emmanuel Kanga (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -17.5,
+   "line_total": 132.5
   },
   {
    "game_id": "401919000",
@@ -900,7 +900,7 @@
    ],
    "out_away": [],
    "line_spread": 1.5,
-   "line_total": 173.5
+   "line_total": 172.5
   },
   {
    "game_id": "401917179",
@@ -962,7 +962,7 @@
     "Collin O'Neal (16 mpg, auto 50%)"
    ],
    "line_spread": -1.5,
-   "line_total": 146.5
+   "line_total": 147.5
   },
   {
    "game_id": "401911064",
@@ -980,8 +980,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -4.5,
-   "line_total": 157.5
+   "line_spread": -3.5,
+   "line_total": 158.5
   },
   {
    "game_id": "401911063",
@@ -1024,8 +1024,8 @@
     "Pearse McGuinn (18 mpg, auto 50%)",
     "Ewan Steele (15 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -23.5,
+   "line_total": 134.5
   },
   {
    "game_id": "401920575",
@@ -1045,8 +1045,8 @@
    "out_away": [
     "Clyde Walters (15 mpg, auto 50%)"
    ],
-   "line_spread": -2.5,
-   "line_total": 146.5
+   "line_spread": -1.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401925759",
@@ -1066,7 +1066,7 @@
    "out_away": [
     "Camden Thompson (22 mpg, auto 50%)"
    ],
-   "line_spread": -27.5,
+   "line_spread": -26.5,
    "line_total": 148.5
   },
   {
@@ -1111,7 +1111,7 @@
    "out_away": [
     "Karmani Gregory (35 mpg, auto 50%)"
    ],
-   "line_spread": -30.5,
+   "line_spread": -32.5,
    "line_total": 154.5
   },
   {
@@ -1136,8 +1136,8 @@
     "Dramane Camara (21 mpg, auto 50%)",
     "Keon Mitchell (21 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -7.5,
+   "line_total": 137.5
   },
   {
    "game_id": "401921164",
@@ -1179,8 +1179,8 @@
     "Daquan Davis (33 mpg, auto 50%)",
     "Josh Pickett (20 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -28.5,
+   "line_total": 144.5
   },
   {
    "game_id": "401918063",
@@ -1240,8 +1240,8 @@
    "out_away": [
     "Greg Jones (23 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -3.5,
+   "line_total": 148.5
   },
   {
    "game_id": "401911833",
@@ -1263,8 +1263,8 @@
     "Brian Sumpter (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 1.5,
-   "line_total": 150.5
+   "line_spread": -1.5,
+   "line_total": 149.5
   },
   {
    "game_id": "401911062",
@@ -1309,8 +1309,8 @@
     "Quentin Heady (18 mpg, auto 50%)",
     "Connor Teasley (15 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -22.5,
+   "line_total": 157.5
   },
   {
    "game_id": "401917587",
@@ -1331,7 +1331,7 @@
    ],
    "out_away": [],
    "line_spread": -1.5,
-   "line_total": 146.5
+   "line_total": 147.5
   },
   {
    "game_id": "401926139",
@@ -1355,7 +1355,7 @@
     "James Evans Jr. (14 mpg, auto 50%)"
    ],
    "line_spread": -29.5,
-   "line_total": 155.5
+   "line_total": 154.5
   },
   {
    "game_id": "401929376",
@@ -1376,8 +1376,8 @@
     "Isaac Taveras (27 mpg, auto 50%)",
     "Brewer Carruth (16 mpg, auto 50%)"
    ],
-   "line_spread": -28.5,
-   "line_total": 149.5
+   "line_spread": -27.5,
+   "line_total": 148.5
   },
   {
    "game_id": "401925844",
@@ -1397,8 +1397,8 @@
    "out_away": [
     "Bobby Gardner (32 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -25.5,
+   "line_total": 131.5
   },
   {
    "game_id": "401921823",
@@ -1418,8 +1418,8 @@
     "Shane Blakeney (16 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -27.5,
+   "line_total": 135.5
   },
   {
    "game_id": "401917584",
@@ -1458,8 +1458,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -36.5,
+   "line_total": 151.5
   },
   {
    "game_id": "401911317",
@@ -1482,7 +1482,7 @@
     "Collin O'Connor (27 mpg, auto 50%)"
    ],
    "line_spread": 4.5,
-   "line_total": 138.5
+   "line_total": 137.5
   },
   {
    "game_id": "401909736",
@@ -1500,8 +1500,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -18.5,
+   "line_total": 148.5
   },
   {
    "game_id": "401909724",
@@ -1524,8 +1524,8 @@
    "out_away": [
     "Evan Ashe (22 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -29.5,
+   "line_total": 140.5
   },
   {
    "game_id": "401926072",
@@ -1585,8 +1585,8 @@
    "out_away": [
     "Malik Shackleford (15 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -18.5,
+   "line_total": 138.5
   },
   {
    "game_id": "401921040",
@@ -1609,8 +1609,8 @@
    "out_away": [
     "DJ Davis (19 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -13.5,
+   "line_total": 135.5
   },
   {
    "game_id": "401909769",
@@ -1628,8 +1628,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -20.5,
-   "line_total": 149.5
+   "line_spread": -19.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401925778",
@@ -1649,8 +1649,8 @@
    "out_away": [
     "Vladimir Khryapa (16 mpg, auto 50%)"
    ],
-   "line_spread": -8.5,
-   "line_total": 137.5
+   "line_spread": -9.5,
+   "line_total": 136.5
   },
   {
    "game_id": "401921103",
@@ -1673,8 +1673,8 @@
     "Cameron Patterson (16 mpg, auto 50%)",
     "Sayed Sayed (16 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -15.5,
+   "line_total": 154.5
   },
   {
    "game_id": "401918082",
@@ -1697,7 +1697,7 @@
     "Andrew Alekseyenko (31 mpg, auto 50%)"
    ],
    "line_spread": -13.5,
-   "line_total": 137.5
+   "line_total": 136.5
   },
   {
    "game_id": "401923314",
@@ -1715,8 +1715,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 3.5,
+   "line_total": 136.5
   },
   {
    "game_id": "401921807",
@@ -1737,7 +1737,7 @@
     "Jo Van Buggenhout (19 mpg, auto 50%)"
    ],
    "line_spread": -29.5,
-   "line_total": 155.5
+   "line_total": 157.5
   },
   {
    "game_id": "401921759",
@@ -1780,8 +1780,8 @@
     "Bilal Abdur-Rahman (23 mpg, auto 50%)",
     "Diovion Famakinde (20 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -28.5,
+   "line_total": 146.5
   },
   {
    "game_id": "401919013",
@@ -1840,8 +1840,8 @@
     "Lase Olalere (23 mpg, auto 50%)",
     "Nicholas Errica (22 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -4.5,
+   "line_total": 162.5
   },
   {
    "game_id": "401909748",
@@ -1884,8 +1884,8 @@
    "out_away": [
     "Quinn Woidke (16 mpg, auto 50%)"
    ],
-   "line_spread": -3.5,
-   "line_total": 140.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401922517",
