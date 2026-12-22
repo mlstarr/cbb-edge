@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 23:56:34.659424",
- "data_through": "2026-12-20",
+ "generated": "2026-12-22 13:46:23.729369",
+ "data_through": "2026-12-21",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
  "games": [
@@ -10,12 +10,12 @@
    "home": "Seton Hall Pirates",
    "away": "St. John's Red Storm",
    "neutral": false,
-   "pts_h": 66.7,
+   "pts_h": 66.9,
    "pts_a": 72.5,
-   "poss": 69.7,
-   "model_spread": 5.8,
-   "model_total": 139.2,
-   "win_prob_home": 0.312,
+   "poss": 69.8,
+   "model_spread": 5.6,
+   "model_total": 139.4,
+   "win_prob_home": 0.316,
    "miss_home": 0.27,
    "miss_away": 0.0,
    "out_home": [
@@ -23,8 +23,8 @@
     "Simeon Wilcher (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 7.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401921738",
@@ -33,11 +33,11 @@
    "away": "Idaho Vandals",
    "neutral": false,
    "pts_h": 83.3,
-   "pts_a": 67.1,
-   "poss": 67.8,
-   "model_spread": -16.2,
-   "model_total": 150.4,
-   "win_prob_home": 0.915,
+   "pts_a": 67.2,
+   "poss": 67.7,
+   "model_spread": -16.1,
+   "model_total": 150.5,
+   "win_prob_home": 0.914,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
@@ -51,12 +51,12 @@
    "home": "Dayton Flyers",
    "away": "SE Louisiana Lions",
    "neutral": false,
-   "pts_h": 77.8,
-   "pts_a": 63.3,
-   "poss": 66.0,
-   "model_spread": -14.5,
-   "model_total": 141.1,
-   "win_prob_home": 0.891,
+   "pts_h": 78.8,
+   "pts_a": 62.8,
+   "poss": 66.2,
+   "model_spread": -16.1,
+   "model_total": 141.6,
+   "win_prob_home": 0.914,
    "miss_home": 0.0,
    "miss_away": 0.17,
    "out_home": [],
@@ -74,19 +74,19 @@
    "away": "Marquette Golden Eagles",
    "neutral": false,
    "pts_h": 69.8,
-   "pts_a": 77.2,
+   "pts_a": 77.1,
    "poss": 69.3,
-   "model_spread": 7.4,
-   "model_total": 147.0,
-   "win_prob_home": 0.265,
+   "model_spread": 7.3,
+   "model_total": 146.9,
+   "win_prob_home": 0.267,
    "miss_home": 2.61,
    "miss_away": 0.0,
    "out_home": [
     "Jalen Jackson (29 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": 7.5,
+   "line_total": 146.5
   },
   {
    "game_id": "401917589",
@@ -94,20 +94,20 @@
    "home": "Oregon State Beavers",
    "away": "Santa Clara Broncos",
    "neutral": true,
-   "pts_h": 86.4,
-   "pts_a": 84.4,
-   "poss": 74.6,
-   "model_spread": -2.0,
-   "model_total": 170.8,
-   "win_prob_home": 0.569,
+   "pts_h": 85.3,
+   "pts_a": 84.8,
+   "poss": 74.3,
+   "model_spread": -0.5,
+   "model_total": 170.1,
+   "win_prob_home": 0.517,
    "miss_home": 0.0,
    "miss_away": 1.42,
    "out_home": [],
    "out_away": [
     "Sash Gavalyugov (27 mpg, auto 50%)"
    ],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -2.5,
+   "line_total": 167.5
   },
   {
    "game_id": "401929173",
@@ -115,20 +115,18 @@
    "home": "Boise State Broncos",
    "away": "New Mexico Lobos",
    "neutral": true,
-   "pts_h": 82.5,
-   "pts_a": 81.1,
-   "poss": 74.3,
-   "model_spread": -1.5,
-   "model_total": 163.6,
-   "win_prob_home": 0.55,
+   "pts_h": 81.4,
+   "pts_a": 82.0,
+   "poss": 74.0,
+   "model_spread": 0.6,
+   "model_total": 163.5,
+   "win_prob_home": 0.48,
    "miss_home": 0.0,
-   "miss_away": 2.5,
+   "miss_away": 0.0,
    "out_home": [],
-   "out_away": [
-    "Hudson Mayes (27 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
+   "out_away": [],
+   "line_spread": 2.5,
+   "line_total": 164.5
   },
   {
    "game_id": "401920578",
@@ -136,10 +134,10 @@
    "home": "UConn Huskies",
    "away": "Georgetown Hoyas",
    "neutral": false,
-   "pts_h": 83.4,
+   "pts_h": 83.3,
    "pts_a": 66.9,
    "poss": 67.0,
-   "model_spread": -16.5,
+   "model_spread": -16.4,
    "model_total": 150.2,
    "win_prob_home": 0.919,
    "miss_home": 0.83,
@@ -149,8 +147,8 @@
     "Solo Ball (17 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": null,
-   "line_total": null
+   "line_spread": -15.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401928827",
@@ -158,12 +156,12 @@
    "home": "Robert Morris Colonials",
    "away": "Ohio Bobcats",
    "neutral": false,
-   "pts_h": 71.8,
+   "pts_h": 71.9,
    "pts_a": 75.2,
    "poss": 70.4,
-   "model_spread": 3.4,
+   "model_spread": 3.3,
    "model_total": 147.0,
-   "win_prob_home": 0.387,
+   "win_prob_home": 0.389,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
@@ -178,10 +176,10 @@
    "away": "NJIT Highlanders",
    "neutral": false,
    "pts_h": 69.4,
-   "pts_a": 61.6,
+   "pts_a": 61.5,
    "poss": 67.7,
-   "model_spread": -7.8,
-   "model_total": 131.0,
+   "model_spread": -7.9,
+   "model_total": 130.9,
    "win_prob_home": 0.747,
    "miss_home": 0.0,
    "miss_away": 0.0,
@@ -196,11 +194,11 @@
    "home": "Hawai'i Rainbow Warriors",
    "away": "Alabama State Hornets",
    "neutral": false,
-   "pts_h": 79.9,
+   "pts_h": 79.8,
    "pts_a": 59.4,
-   "poss": 69.7,
-   "model_spread": -20.6,
-   "model_total": 139.3,
+   "poss": 69.6,
+   "model_spread": -20.5,
+   "model_total": 139.2,
    "win_prob_home": 0.959,
    "miss_home": -0.13,
    "miss_away": 1.13,
@@ -212,7 +210,7 @@
     "Paul McMillan IV (31 mpg, auto 50%)"
    ],
    "line_spread": -22.5,
-   "line_total": 135.5
+   "line_total": 136.5
   },
   {
    "game_id": "401926775",
@@ -220,19 +218,19 @@
    "home": "USC Trojans",
    "away": "Western Michigan Broncos",
    "neutral": false,
-   "pts_h": 85.4,
-   "pts_a": 62.1,
+   "pts_h": 85.3,
+   "pts_a": 62.3,
    "poss": 71.4,
-   "model_spread": -23.2,
-   "model_total": 147.5,
-   "win_prob_home": 0.976,
+   "model_spread": -22.9,
+   "model_total": 147.6,
+   "win_prob_home": 0.974,
    "miss_home": 2.95,
    "miss_away": 0.0,
    "out_home": [
     "Rodney Rice (34 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -22.5,
+   "line_spread": -21.5,
    "line_total": 148.5
   },
   {
@@ -242,11 +240,11 @@
    "away": "Washington State Cougars",
    "neutral": true,
    "pts_h": 73.1,
-   "pts_a": 77.4,
+   "pts_a": 77.5,
    "poss": 69.7,
-   "model_spread": 4.3,
-   "model_total": 150.4,
-   "win_prob_home": 0.358,
+   "model_spread": 4.5,
+   "model_total": 150.6,
+   "win_prob_home": 0.353,
    "miss_home": -0.06,
    "miss_away": 0.52,
    "out_home": [
@@ -255,8 +253,8 @@
    "out_away": [
     "Sebastian Akins (20 mpg, auto 50%)"
    ],
-   "line_spread": 4.5,
-   "line_total": 151.5
+   "line_spread": 5.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401920303",
@@ -264,12 +262,12 @@
    "home": "Cal State Northridge Matadors",
    "away": "North Dakota State Bison",
    "neutral": false,
-   "pts_h": 88.3,
-   "pts_a": 80.9,
-   "poss": 75.7,
-   "model_spread": -7.4,
+   "pts_h": 88.4,
+   "pts_a": 80.8,
+   "poss": 75.8,
+   "model_spread": -7.6,
    "model_total": 169.2,
-   "win_prob_home": 0.736,
+   "win_prob_home": 0.74,
    "miss_home": -0.08,
    "miss_away": 0.11,
    "out_home": [
@@ -279,7 +277,7 @@
     "Kaden Tate (20 mpg, auto 50%)"
    ],
    "line_spread": -5.5,
-   "line_total": 166.5
+   "line_total": 165.5
   },
   {
    "game_id": "401920127",
@@ -287,12 +285,12 @@
    "home": "UNLV Rebels",
    "away": "Cal Poly Mustangs",
    "neutral": false,
-   "pts_h": 88.5,
-   "pts_a": 75.6,
-   "poss": 75.1,
-   "model_spread": -13.0,
-   "model_total": 164.1,
-   "win_prob_home": 0.865,
+   "pts_h": 88.6,
+   "pts_a": 75.7,
+   "poss": 75.0,
+   "model_spread": -12.9,
+   "model_total": 164.4,
+   "win_prob_home": 0.864,
    "miss_home": 3.67,
    "miss_away": -0.78,
    "out_home": [
@@ -305,7 +303,7 @@
     "Guzman Vasilic (25 mpg, auto 50%)"
    ],
    "line_spread": -11.5,
-   "line_total": 163.5
+   "line_total": 164.5
   },
   {
    "game_id": "401917586",
@@ -314,11 +312,11 @@
    "away": "Pacific Tigers",
    "neutral": false,
    "pts_h": 68.3,
-   "pts_a": 71.8,
-   "poss": 68.5,
-   "model_spread": 3.5,
+   "pts_a": 71.9,
+   "poss": 68.4,
+   "model_spread": 3.6,
    "model_total": 140.1,
-   "win_prob_home": 0.383,
+   "win_prob_home": 0.382,
    "miss_home": 0.0,
    "miss_away": 1.89,
    "out_home": [],
@@ -326,7 +324,7 @@
     "Jaden Winston (26 mpg, auto 50%)",
     "Po'Boigh King (20 mpg, auto 50%)"
    ],
-   "line_spread": 1.5,
+   "line_spread": 2.5,
    "line_total": 145.5
   },
   {
@@ -335,12 +333,12 @@
    "home": "Seattle U Redhawks",
    "away": "UC Davis Aggies",
    "neutral": false,
-   "pts_h": 76.7,
-   "pts_a": 62.6,
+   "pts_h": 76.6,
+   "pts_a": 62.4,
    "poss": 70.8,
-   "model_spread": -14.1,
-   "model_total": 139.3,
-   "win_prob_home": 0.884,
+   "model_spread": -14.2,
+   "model_total": 138.9,
+   "win_prob_home": 0.886,
    "miss_home": -0.27,
    "miss_away": 0.0,
    "out_home": [
@@ -348,28 +346,7 @@
    ],
    "out_away": [],
    "line_spread": -15.5,
-   "line_total": 142.5
-  },
-  {
-   "game_id": "401921745",
-   "date": "2026-12-22",
-   "home": "BYU Cougars",
-   "away": "La Salle Explorers",
-   "neutral": false,
-   "pts_h": 93.1,
-   "pts_a": 65.6,
-   "poss": 72.0,
-   "model_spread": -27.5,
-   "model_total": 158.7,
-   "win_prob_home": 0.99,
-   "miss_home": 4.07,
-   "miss_away": 0.0,
-   "out_home": [
-    "Collin Chandler (28 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": -27.5,
-   "line_total": 160.5
+   "line_total": 141.5
   },
   {
    "game_id": "401922520",
@@ -377,12 +354,12 @@
    "home": "Valparaiso Beacons",
    "away": "Evansville Purple Aces",
    "neutral": false,
-   "pts_h": 79.8,
-   "pts_a": 71.9,
+   "pts_h": 79.9,
+   "pts_a": 71.8,
    "poss": 71.0,
-   "model_spread": -7.9,
+   "model_spread": -8.1,
    "model_total": 151.7,
-   "win_prob_home": 0.749,
+   "win_prob_home": 0.753,
    "miss_home": 0.0,
    "miss_away": 0.04,
    "out_home": [],
@@ -398,12 +375,12 @@
    "home": "Utah Utes",
    "away": "Southern Utah Thunderbirds",
    "neutral": false,
-   "pts_h": 80.9,
-   "pts_a": 68.0,
+   "pts_h": 80.7,
+   "pts_a": 67.9,
    "poss": 68.4,
-   "model_spread": -12.8,
-   "model_total": 148.9,
-   "win_prob_home": 0.862,
+   "model_spread": -12.7,
+   "model_total": 148.6,
+   "win_prob_home": 0.86,
    "miss_home": 0.06,
    "miss_away": 0.56,
    "out_home": [
@@ -413,7 +390,28 @@
     "JaJuan Nicholls (24 mpg, auto 50%)"
    ],
    "line_spread": -15.5,
-   "line_total": 148.5
+   "line_total": 147.5
+  },
+  {
+   "game_id": "401921745",
+   "date": "2026-12-22",
+   "home": "BYU Cougars",
+   "away": "La Salle Explorers",
+   "neutral": false,
+   "pts_h": 92.9,
+   "pts_a": 65.8,
+   "poss": 72.0,
+   "model_spread": -27.1,
+   "model_total": 158.8,
+   "win_prob_home": 0.989,
+   "miss_home": 4.07,
+   "miss_away": 0.0,
+   "out_home": [
+    "Collin Chandler (28 mpg, auto 50%)"
+   ],
+   "out_away": [],
+   "line_spread": -27.5,
+   "line_total": 160.5
   },
   {
    "game_id": "401917585",
@@ -422,17 +420,17 @@
    "away": "Harvard Crimson",
    "neutral": false,
    "pts_h": 82.0,
-   "pts_a": 60.1,
-   "poss": 65.1,
-   "model_spread": -21.9,
-   "model_total": 142.0,
+   "pts_a": 60.2,
+   "poss": 65.2,
+   "model_spread": -21.8,
+   "model_total": 142.2,
    "win_prob_home": 0.968,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -18.5,
-   "line_total": 141.5
+   "line_spread": -17.5,
+   "line_total": 140.5
   },
   {
    "game_id": "401920804",
@@ -440,18 +438,18 @@
    "home": "Auburn Tigers",
    "away": "Lehigh Mountain Hawks",
    "neutral": false,
-   "pts_h": 90.8,
-   "pts_a": 60.5,
+   "pts_h": 90.6,
+   "pts_a": 60.7,
    "poss": 70.0,
-   "model_spread": -30.3,
-   "model_total": 151.2,
-   "win_prob_home": 0.995,
+   "model_spread": -29.9,
+   "model_total": 151.3,
+   "win_prob_home": 0.994,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
    "line_spread": -31.5,
-   "line_total": 146.5
+   "line_total": 149.5
   },
   {
    "game_id": "401920574",
@@ -462,7 +460,7 @@
    "pts_h": 81.3,
    "pts_a": 78.0,
    "poss": 75.0,
-   "model_spread": -3.2,
+   "model_spread": -3.3,
    "model_total": 159.3,
    "win_prob_home": 0.609,
    "miss_home": 0.0,
@@ -472,8 +470,8 @@
     "BJ Davis (29 mpg, auto 50%)",
     "Fredrick King (15 mpg, auto 50%)"
    ],
-   "line_spread": -3.5,
-   "line_total": 159.5
+   "line_spread": -4.5,
+   "line_total": 160.5
   },
   {
    "game_id": "401906813",
@@ -481,12 +479,12 @@
    "home": "SMU Mustangs",
    "away": "Oklahoma Sooners",
    "neutral": false,
-   "pts_h": 79.4,
-   "pts_a": 73.6,
+   "pts_h": 79.2,
+   "pts_a": 73.7,
    "poss": 70.0,
-   "model_spread": -5.8,
-   "model_total": 153.0,
-   "win_prob_home": 0.687,
+   "model_spread": -5.5,
+   "model_total": 152.9,
+   "win_prob_home": 0.68,
    "miss_home": 0.49,
    "miss_away": 2.76,
    "out_home": [
@@ -496,8 +494,8 @@
     "Xzayvier Brown (32 mpg, auto 50%)",
     "Duke Brennan (19 mpg, auto 50%)"
    ],
-   "line_spread": -2.5,
-   "line_total": 147.5
+   "line_spread": -3.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401920898",
@@ -505,11 +503,11 @@
    "home": "Wisconsin Badgers",
    "away": "Purdue Fort Wayne Mastodons",
    "neutral": false,
-   "pts_h": 86.1,
-   "pts_a": 60.3,
-   "poss": 67.9,
-   "model_spread": -25.9,
-   "model_total": 146.4,
+   "pts_h": 86.0,
+   "pts_a": 60.2,
+   "poss": 67.8,
+   "model_spread": -25.8,
+   "model_total": 146.2,
    "win_prob_home": 0.986,
    "miss_home": 0.3,
    "miss_away": 0.0,
@@ -527,11 +525,11 @@
    "away": "St. Thomas Tommies",
    "neutral": false,
    "pts_h": 77.0,
-   "pts_a": 67.4,
+   "pts_a": 67.7,
    "poss": 65.9,
-   "model_spread": -9.6,
-   "model_total": 144.5,
-   "win_prob_home": 0.793,
+   "model_spread": -9.3,
+   "model_total": 144.7,
+   "win_prob_home": 0.786,
    "miss_home": 1.13,
    "miss_away": -0.03,
    "out_home": [
@@ -540,7 +538,7 @@
    "out_away": [
     "Jonovan Wilkinson (17 mpg, auto 50%)"
    ],
-   "line_spread": -10.5,
+   "line_spread": -9.5,
    "line_total": 143.5
   },
   {
@@ -550,11 +548,11 @@
    "away": "Chicago State Cougars",
    "neutral": false,
    "pts_h": 84.4,
-   "pts_a": 58.7,
-   "poss": 66.9,
-   "model_spread": -25.8,
-   "model_total": 143.1,
-   "win_prob_home": 0.986,
+   "pts_a": 58.8,
+   "poss": 66.8,
+   "model_spread": -25.6,
+   "model_total": 143.2,
+   "win_prob_home": 0.985,
    "miss_home": 1.98,
    "miss_away": -0.26,
    "out_home": [
@@ -563,7 +561,7 @@
    "out_away": [
     "Najee Graham (15 mpg, auto 50%)"
    ],
-   "line_spread": -29.5,
+   "line_spread": -28.5,
    "line_total": 142.5
   },
   {
@@ -572,17 +570,17 @@
    "home": "TCU Horned Frogs",
    "away": "Houston Christian Huskies",
    "neutral": false,
-   "pts_h": 87.2,
-   "pts_a": 66.6,
-   "poss": 68.7,
+   "pts_h": 87.3,
+   "pts_a": 66.7,
+   "poss": 68.8,
    "model_spread": -20.6,
-   "model_total": 153.8,
-   "win_prob_home": 0.959,
+   "model_total": 154.0,
+   "win_prob_home": 0.96,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -25.5,
+   "line_spread": -23.5,
    "line_total": 148.5
   },
   {
@@ -591,12 +589,12 @@
    "home": "Memphis Tigers",
    "away": "Little Rock Trojans",
    "neutral": false,
-   "pts_h": 90.0,
-   "pts_a": 71.5,
-   "poss": 72.8,
-   "model_spread": -18.6,
+   "pts_h": 89.9,
+   "pts_a": 71.6,
+   "poss": 72.7,
+   "model_spread": -18.4,
    "model_total": 161.5,
-   "win_prob_home": 0.942,
+   "win_prob_home": 0.941,
    "miss_home": 0.65,
    "miss_away": -0.05,
    "out_home": [
@@ -606,7 +604,7 @@
     "Terrion Burgess (16 mpg, auto 50%)"
    ],
    "line_spread": -16.5,
-   "line_total": 160.5
+   "line_total": 163.5
   },
   {
    "game_id": "401911354",
@@ -615,9 +613,9 @@
    "away": "UMBC Retrievers",
    "neutral": false,
    "pts_h": 85.8,
-   "pts_a": 61.2,
+   "pts_a": 61.3,
    "poss": 72.5,
-   "model_spread": -24.6,
+   "model_spread": -24.5,
    "model_total": 147.1,
    "win_prob_home": 0.981,
    "miss_home": 0.84,
@@ -626,8 +624,8 @@
     "Makaih Williams (23 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -27.5,
-   "line_total": 150.5
+   "line_spread": -28.5,
+   "line_total": 151.5
   },
   {
    "game_id": "401909511",
@@ -635,17 +633,17 @@
    "home": "DePaul Blue Demons",
    "away": "Canisius Golden Griffins",
    "neutral": false,
-   "pts_h": 84.4,
-   "pts_a": 52.0,
+   "pts_h": 84.3,
+   "pts_a": 51.9,
    "poss": 66.4,
    "model_spread": -32.4,
-   "model_total": 136.4,
+   "model_total": 136.3,
    "win_prob_home": 0.997,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -36.5,
+   "line_spread": -35.5,
    "line_total": 140.5
   },
   {
@@ -654,18 +652,18 @@
    "home": "Tennessee Tech Golden Eagles",
    "away": "Mercer Bears",
    "neutral": false,
-   "pts_h": 95.3,
+   "pts_h": 95.2,
    "pts_a": 83.3,
    "poss": 79.0,
-   "model_spread": -12.0,
-   "model_total": 178.6,
-   "win_prob_home": 0.845,
+   "model_spread": -11.9,
+   "model_total": 178.5,
+   "win_prob_home": 0.844,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -12.5,
-   "line_total": 178.5
+   "line_spread": -13.5,
+   "line_total": 179.5
   },
   {
    "game_id": "401911478",
@@ -673,12 +671,12 @@
    "home": "San Jos\u00e9 State Spartans",
    "away": "UC San Diego Tritons",
    "neutral": false,
-   "pts_h": 80.7,
-   "pts_a": 72.9,
+   "pts_h": 80.8,
+   "pts_a": 72.8,
    "poss": 67.5,
-   "model_spread": -7.8,
+   "model_spread": -8.0,
    "model_total": 153.6,
-   "win_prob_home": 0.745,
+   "win_prob_home": 0.751,
    "miss_home": -0.36,
    "miss_away": 3.29,
    "out_home": [
@@ -690,7 +688,7 @@
     "Tom Beattie (22 mpg, auto 50%)"
    ],
    "line_spread": -7.5,
-   "line_total": 151.5
+   "line_total": 150.5
   },
   {
    "game_id": "401916295",
@@ -701,8 +699,8 @@
    "pts_h": 90.4,
    "pts_a": 58.2,
    "poss": 66.9,
-   "model_spread": -32.3,
-   "model_total": 148.6,
+   "model_spread": -32.2,
+   "model_total": 148.5,
    "win_prob_home": 0.997,
    "miss_home": 0.0,
    "miss_away": -0.32,
@@ -710,8 +708,8 @@
    "out_away": [
     "Raysean Johnson (21 mpg, auto 50%)"
    ],
-   "line_spread": -35.5,
-   "line_total": 150.5
+   "line_spread": -34.5,
+   "line_total": 149.5
   },
   {
    "game_id": "401928355",
@@ -720,16 +718,16 @@
    "away": "UC Santa Barbara Gauchos",
    "neutral": false,
    "pts_h": 69.7,
-   "pts_a": 75.0,
+   "pts_a": 75.1,
    "poss": 65.9,
-   "model_spread": 5.3,
-   "model_total": 144.7,
-   "win_prob_home": 0.326,
+   "model_spread": 5.4,
+   "model_total": 144.8,
+   "win_prob_home": 0.324,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 6.5,
+   "line_spread": 5.5,
    "line_total": 144.5
   },
   {
@@ -739,11 +737,11 @@
    "away": "Temple Owls",
    "neutral": false,
    "pts_h": 73.3,
-   "pts_a": 74.1,
+   "pts_a": 73.9,
    "poss": 65.7,
-   "model_spread": 0.8,
+   "model_spread": 0.6,
    "model_total": 147.3,
-   "win_prob_home": 0.474,
+   "win_prob_home": 0.479,
    "miss_home": -1.49,
    "miss_away": 1.35,
    "out_home": [
@@ -753,8 +751,8 @@
     "Deuce Drake (14 mpg, auto 50%)",
     "Baboucarr Njie (17 mpg, auto 50%)"
    ],
-   "line_spread": 1.5,
-   "line_total": 145.5
+   "line_spread": -1.5,
+   "line_total": 146.5
   },
   {
    "game_id": "401922519",
@@ -762,18 +760,18 @@
    "home": "Drake Bulldogs",
    "away": "Southern Illinois Salukis",
    "neutral": false,
-   "pts_h": 73.9,
+   "pts_h": 74.0,
    "pts_a": 73.2,
    "poss": 67.7,
    "model_spread": -0.8,
-   "model_total": 147.1,
+   "model_total": 147.2,
    "win_prob_home": 0.526,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -3.5,
-   "line_total": 146.5
+   "line_spread": -4.5,
+   "line_total": 147.5
   },
   {
    "game_id": "401921751",
@@ -783,7 +781,7 @@
    "neutral": false,
    "pts_h": 77.9,
    "pts_a": 48.8,
-   "poss": 65.5,
+   "poss": 65.6,
    "model_spread": -29.1,
    "model_total": 126.7,
    "win_prob_home": 0.993,
@@ -792,7 +790,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": -29.5,
-   "line_total": 132.5
+   "line_total": 133.5
   },
   {
    "game_id": "401921147",
@@ -802,10 +800,10 @@
    "neutral": false,
    "pts_h": 73.9,
    "pts_a": 73.4,
-   "poss": 69.1,
-   "model_spread": -0.6,
+   "poss": 69.2,
+   "model_spread": -0.5,
    "model_total": 147.3,
-   "win_prob_home": 0.519,
+   "win_prob_home": 0.515,
    "miss_home": 1.08,
    "miss_away": 0.16,
    "out_home": [
@@ -815,7 +813,7 @@
    "out_away": [
     "Caleb Zhu (15 mpg, auto 50%)"
    ],
-   "line_spread": 1.5,
+   "line_spread": -1.5,
    "line_total": 143.5
   },
   {
@@ -825,11 +823,11 @@
    "away": "Longwood Lancers",
    "neutral": false,
    "pts_h": 86.8,
-   "pts_a": 78.4,
+   "pts_a": 78.6,
    "poss": 75.1,
-   "model_spread": -8.4,
-   "model_total": 165.2,
-   "win_prob_home": 0.762,
+   "model_spread": -8.2,
+   "model_total": 165.4,
+   "win_prob_home": 0.757,
    "miss_home": 2.1,
    "miss_away": 0.0,
    "out_home": [
@@ -837,7 +835,7 @@
    ],
    "out_away": [],
    "line_spread": -10.5,
-   "line_total": 166.5
+   "line_total": 164.5
   },
   {
    "game_id": "401920208",
@@ -845,11 +843,11 @@
    "home": "VCU Rams",
    "away": "Morgan State Bears",
    "neutral": false,
-   "pts_h": 91.8,
+   "pts_h": 91.9,
    "pts_a": 59.0,
    "poss": 71.6,
    "model_spread": -32.8,
-   "model_total": 150.7,
+   "model_total": 150.9,
    "win_prob_home": 0.997,
    "miss_home": 0.0,
    "miss_away": -0.45,
@@ -857,7 +855,7 @@
    "out_away": [
     "John Awoke (22 mpg, auto 50%)"
    ],
-   "line_spread": -35.5,
+   "line_spread": -34.5,
    "line_total": 153.5
   },
   {
@@ -866,19 +864,19 @@
    "home": "George Mason Patriots",
    "away": "Bryant Bulldogs",
    "neutral": false,
-   "pts_h": 76.8,
-   "pts_a": 56.9,
+   "pts_h": 77.0,
+   "pts_a": 56.8,
    "poss": 65.5,
-   "model_spread": -19.9,
+   "model_spread": -20.1,
    "model_total": 133.8,
-   "win_prob_home": 0.954,
+   "win_prob_home": 0.956,
    "miss_home": 1.55,
    "miss_away": 0.0,
    "out_home": [
     "Emmanuel Kanga (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -17.5,
+   "line_spread": -18.5,
    "line_total": 132.5
   },
   {
@@ -887,19 +885,19 @@
    "home": "Charleston Cougars",
    "away": "South Florida Bulls",
    "neutral": false,
-   "pts_h": 81.9,
+   "pts_h": 82.1,
    "pts_a": 87.9,
    "poss": 75.6,
-   "model_spread": 6.0,
-   "model_total": 169.8,
-   "win_prob_home": 0.305,
+   "model_spread": 5.8,
+   "model_total": 170.0,
+   "win_prob_home": 0.311,
    "miss_home": -0.02,
    "miss_away": 0.0,
    "out_home": [
     "Eli Ellis (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 1.5,
+   "line_spread": 2.5,
    "line_total": 172.5
   },
   {
@@ -908,12 +906,12 @@
    "home": "Penn State Nittany Lions",
    "away": "Saint Joseph's Hawks",
    "neutral": true,
-   "pts_h": 73.1,
+   "pts_h": 72.9,
    "pts_a": 74.6,
    "poss": 71.0,
-   "model_spread": 1.5,
-   "model_total": 147.7,
-   "win_prob_home": 0.448,
+   "model_spread": 1.6,
+   "model_total": 147.5,
+   "win_prob_home": 0.445,
    "miss_home": 3.69,
    "miss_away": 0.0,
    "out_home": [
@@ -921,7 +919,7 @@
    ],
    "out_away": [],
    "line_spread": 1.5,
-   "line_total": 149.5
+   "line_total": 147.5
   },
   {
    "game_id": "401911832",
@@ -929,18 +927,18 @@
    "home": "Chattanooga Mocs",
    "away": "Samford Bulldogs",
    "neutral": false,
-   "pts_h": 79.4,
-   "pts_a": 77.2,
-   "poss": 68.4,
+   "pts_h": 79.6,
+   "pts_a": 77.3,
+   "poss": 68.5,
    "model_spread": -2.3,
-   "model_total": 156.6,
+   "model_total": 156.9,
    "win_prob_home": 0.577,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
    "line_spread": -3.5,
-   "line_total": 150.5
+   "line_total": 149.5
   },
   {
    "game_id": "401911830",
@@ -948,12 +946,12 @@
    "home": "East Tennessee State Buccaneers",
    "away": "Furman Paladins",
    "neutral": false,
-   "pts_h": 72.0,
+   "pts_h": 72.1,
    "pts_a": 70.9,
    "poss": 67.1,
-   "model_spread": -1.0,
+   "model_spread": -1.2,
    "model_total": 142.9,
-   "win_prob_home": 0.535,
+   "win_prob_home": 0.54,
    "miss_home": 0.0,
    "miss_away": 0.83,
    "out_home": [],
@@ -970,18 +968,18 @@
    "home": "Miami (OH) RedHawks",
    "away": "Wright State Raiders",
    "neutral": false,
-   "pts_h": 83.3,
-   "pts_a": 78.7,
-   "poss": 71.0,
-   "model_spread": -4.6,
-   "model_total": 162.0,
-   "win_prob_home": 0.65,
+   "pts_h": 83.1,
+   "pts_a": 78.6,
+   "poss": 70.8,
+   "model_spread": -4.5,
+   "model_total": 161.6,
+   "win_prob_home": 0.648,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -3.5,
-   "line_total": 158.5
+   "line_spread": -4.5,
+   "line_total": 159.5
   },
   {
    "game_id": "401911063",
@@ -989,11 +987,11 @@
    "home": "Arkansas Razorbacks",
    "away": "Central Michigan Chippewas",
    "neutral": false,
-   "pts_h": 94.7,
-   "pts_a": 67.2,
+   "pts_h": 94.8,
+   "pts_a": 67.4,
    "poss": 71.1,
-   "model_spread": -27.5,
-   "model_total": 162.0,
+   "model_spread": -27.4,
+   "model_total": 162.3,
    "win_prob_home": 0.99,
    "miss_home": 0.0,
    "miss_away": 1.79,
@@ -1011,12 +1009,12 @@
    "home": "Boston College Eagles",
    "away": "Stonehill Skyhawks",
    "neutral": false,
-   "pts_h": 77.2,
+   "pts_h": 77.4,
    "pts_a": 55.1,
-   "poss": 64.7,
-   "model_spread": -22.1,
-   "model_total": 132.3,
-   "win_prob_home": 0.969,
+   "poss": 64.8,
+   "model_spread": -22.3,
+   "model_total": 132.5,
+   "win_prob_home": 0.97,
    "miss_home": 0.0,
    "miss_away": -0.86,
    "out_home": [],
@@ -1025,7 +1023,7 @@
     "Ewan Steele (15 mpg, auto 50%)"
    ],
    "line_spread": -23.5,
-   "line_total": 134.5
+   "line_total": 131.5
   },
   {
    "game_id": "401920575",
@@ -1038,7 +1036,7 @@
    "poss": 69.5,
    "model_spread": -4.4,
    "model_total": 144.2,
-   "win_prob_home": 0.644,
+   "win_prob_home": 0.647,
    "miss_home": 0.0,
    "miss_away": 0.4,
    "out_home": [],
@@ -1046,28 +1044,7 @@
     "Clyde Walters (15 mpg, auto 50%)"
    ],
    "line_spread": -1.5,
-   "line_total": 145.5
-  },
-  {
-   "game_id": "401925759",
-   "date": "2026-12-22",
-   "home": "Michigan State Spartans",
-   "away": "Oakland Golden Grizzlies",
-   "neutral": false,
-   "pts_h": 90.9,
-   "pts_a": 62.8,
-   "poss": 68.4,
-   "model_spread": -28.1,
-   "model_total": 153.6,
-   "win_prob_home": 0.991,
-   "miss_home": 0.0,
-   "miss_away": 0.29,
-   "out_home": [],
-   "out_away": [
-    "Camden Thompson (22 mpg, auto 50%)"
-   ],
-   "line_spread": -26.5,
-   "line_total": 148.5
+   "line_total": 144.5
   },
   {
    "game_id": "401921813",
@@ -1075,11 +1052,11 @@
    "home": "LSU Tigers",
    "away": "Louisiana Ragin' Cajuns",
    "neutral": false,
-   "pts_h": 85.4,
-   "pts_a": 56.8,
+   "pts_h": 85.3,
+   "pts_a": 56.7,
    "poss": 68.8,
    "model_spread": -28.6,
-   "model_total": 142.2,
+   "model_total": 142.1,
    "win_prob_home": 0.992,
    "miss_home": 0.0,
    "miss_away": 0.33,
@@ -1089,7 +1066,28 @@
     "Josiah Harris (20 mpg, auto 50%)"
    ],
    "line_spread": -27.5,
-   "line_total": 139.5
+   "line_total": 137.5
+  },
+  {
+   "game_id": "401925759",
+   "date": "2026-12-22",
+   "home": "Michigan State Spartans",
+   "away": "Oakland Golden Grizzlies",
+   "neutral": false,
+   "pts_h": 90.9,
+   "pts_a": 62.6,
+   "poss": 68.4,
+   "model_spread": -28.2,
+   "model_total": 153.5,
+   "win_prob_home": 0.992,
+   "miss_home": 0.0,
+   "miss_away": 0.29,
+   "out_home": [],
+   "out_away": [
+    "Camden Thompson (22 mpg, auto 50%)"
+   ],
+   "line_spread": -27.5,
+   "line_total": 145.5
   },
   {
    "game_id": "401909794",
@@ -1097,10 +1095,10 @@
    "home": "Kansas Jayhawks",
    "away": "Indiana State Sycamores",
    "neutral": false,
-   "pts_h": 93.1,
-   "pts_a": 59.1,
-   "poss": 72.6,
-   "model_spread": -34.0,
+   "pts_h": 92.9,
+   "pts_a": 59.2,
+   "poss": 72.5,
+   "model_spread": -33.7,
    "model_total": 152.2,
    "win_prob_home": 0.998,
    "miss_home": 0.87,
@@ -1121,10 +1119,10 @@
    "away": "Norfolk State Spartans",
    "neutral": false,
    "pts_h": 76.6,
-   "pts_a": 62.8,
+   "pts_a": 62.9,
    "poss": 66.8,
    "model_spread": -13.7,
-   "model_total": 139.4,
+   "model_total": 139.5,
    "win_prob_home": 0.878,
    "miss_home": 0.0,
    "miss_away": 4.3,
@@ -1137,7 +1135,7 @@
     "Keon Mitchell (21 mpg, auto 50%)"
    ],
    "line_spread": -7.5,
-   "line_total": 137.5
+   "line_total": 138.5
   },
   {
    "game_id": "401921164",
@@ -1146,19 +1144,19 @@
    "away": "North Carolina A&T Aggies",
    "neutral": false,
    "pts_h": 80.6,
-   "pts_a": 63.8,
+   "pts_a": 63.9,
    "poss": 66.1,
-   "model_spread": -16.9,
-   "model_total": 144.4,
-   "win_prob_home": 0.924,
+   "model_spread": -16.7,
+   "model_total": 144.5,
+   "win_prob_home": 0.921,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [
     "Jordi Rodriguez-Stegemeijer (15 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -15.5,
-   "line_total": 142.5
+   "line_spread": -14.5,
+   "line_total": 144.5
   },
   {
    "game_id": "401919814",
@@ -1167,11 +1165,11 @@
    "away": "Long Island University Sharks",
    "neutral": false,
    "pts_h": 87.4,
-   "pts_a": 58.6,
+   "pts_a": 58.8,
    "poss": 71.3,
-   "model_spread": -28.8,
-   "model_total": 146.0,
-   "win_prob_home": 0.993,
+   "model_spread": -28.6,
+   "model_total": 146.2,
+   "win_prob_home": 0.992,
    "miss_home": 0.0,
    "miss_away": 1.37,
    "out_home": [],
@@ -1179,7 +1177,7 @@
     "Daquan Davis (33 mpg, auto 50%)",
     "Josh Pickett (20 mpg, auto 50%)"
    ],
-   "line_spread": -28.5,
+   "line_spread": -27.5,
    "line_total": 144.5
   },
   {
@@ -1188,12 +1186,12 @@
    "home": "California Golden Bears",
    "away": "Northeastern Huskies",
    "neutral": false,
-   "pts_h": 87.9,
-   "pts_a": 69.8,
+   "pts_h": 87.8,
+   "pts_a": 69.9,
    "poss": 70.4,
-   "model_spread": -18.1,
+   "model_spread": -17.9,
    "model_total": 157.7,
-   "win_prob_home": 0.938,
+   "win_prob_home": 0.936,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
@@ -1207,20 +1205,20 @@
    "home": "Loyola Marymount Lions",
    "away": "Wyoming Cowboys",
    "neutral": false,
-   "pts_h": 69.5,
+   "pts_h": 69.4,
    "pts_a": 73.1,
-   "poss": 66.6,
-   "model_spread": 3.6,
+   "poss": 66.7,
+   "model_spread": 3.7,
    "model_total": 142.5,
-   "win_prob_home": 0.381,
+   "win_prob_home": 0.378,
    "miss_home": -0.22,
    "miss_away": 0.0,
    "out_home": [
     "All Wright (28 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 6.5,
-   "line_total": 140.5
+   "line_spread": 5.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401912219",
@@ -1233,15 +1231,15 @@
    "poss": 69.3,
    "model_spread": -6.1,
    "model_total": 153.1,
-   "win_prob_home": 0.697,
+   "win_prob_home": 0.699,
    "miss_home": 0.0,
    "miss_away": 0.55,
    "out_home": [],
    "out_away": [
     "Greg Jones (23 mpg, auto 50%)"
    ],
-   "line_spread": -3.5,
-   "line_total": 148.5
+   "line_spread": -5.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401911833",
@@ -1249,12 +1247,12 @@
    "home": "Wofford Terriers",
    "away": "Western Carolina Catamounts",
    "neutral": false,
-   "pts_h": 76.8,
-   "pts_a": 74.4,
-   "poss": 67.5,
+   "pts_h": 76.9,
+   "pts_a": 74.5,
+   "poss": 67.7,
    "model_spread": -2.4,
-   "model_total": 151.2,
-   "win_prob_home": 0.58,
+   "model_total": 151.4,
+   "win_prob_home": 0.582,
    "miss_home": 5.32,
    "miss_away": 0.0,
    "out_home": [
@@ -1263,8 +1261,8 @@
     "Brian Sumpter (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -1.5,
-   "line_total": 149.5
+   "line_spread": 1.5,
+   "line_total": 151.5
   },
   {
    "game_id": "401911062",
@@ -1272,12 +1270,12 @@
    "home": "Rhode Island Rams",
    "away": "Buffalo Bulls",
    "neutral": false,
-   "pts_h": 75.1,
+   "pts_h": 75.2,
    "pts_a": 67.5,
    "poss": 65.8,
-   "model_spread": -7.6,
-   "model_total": 142.6,
-   "win_prob_home": 0.741,
+   "model_spread": -7.7,
+   "model_total": 142.8,
+   "win_prob_home": 0.744,
    "miss_home": 1.92,
    "miss_away": 0.0,
    "out_home": [
@@ -1285,7 +1283,7 @@
    ],
    "out_away": [],
    "line_spread": -6.5,
-   "line_total": 144.5
+   "line_total": 143.5
   },
   {
    "game_id": "401909704",
@@ -1294,11 +1292,11 @@
    "away": "Bethune-Cookman Wildcats",
    "neutral": false,
    "pts_h": 89.3,
-   "pts_a": 71.5,
-   "poss": 73.5,
-   "model_spread": -17.8,
+   "pts_a": 71.4,
+   "poss": 73.6,
+   "model_spread": -17.9,
    "model_total": 160.8,
-   "win_prob_home": 0.934,
+   "win_prob_home": 0.936,
    "miss_home": 1.79,
    "miss_away": 1.1,
    "out_home": [
@@ -1309,7 +1307,7 @@
     "Quentin Heady (18 mpg, auto 50%)",
     "Connor Teasley (15 mpg, auto 50%)"
    ],
-   "line_spread": -22.5,
+   "line_spread": -21.5,
    "line_total": 157.5
   },
   {
@@ -1318,12 +1316,12 @@
    "home": "Long Beach State Beach",
    "away": "Portland Pilots",
    "neutral": false,
-   "pts_h": 78.1,
-   "pts_a": 74.7,
+   "pts_h": 78.2,
+   "pts_a": 74.6,
    "poss": 70.9,
-   "model_spread": -3.4,
+   "model_spread": -3.6,
    "model_total": 152.8,
-   "win_prob_home": 0.615,
+   "win_prob_home": 0.619,
    "miss_home": 0.66,
    "miss_away": 0.0,
    "out_home": [
@@ -1331,7 +1329,7 @@
    ],
    "out_away": [],
    "line_spread": -1.5,
-   "line_total": 147.5
+   "line_total": 145.5
   },
   {
    "game_id": "401926139",
@@ -1340,10 +1338,10 @@
    "away": "UC Riverside Highlanders",
    "neutral": false,
    "pts_h": 90.1,
-   "pts_a": 60.0,
+   "pts_a": 59.8,
    "poss": 71.4,
-   "model_spread": -30.1,
-   "model_total": 150.1,
+   "model_spread": -30.3,
+   "model_total": 149.9,
    "win_prob_home": 0.995,
    "miss_home": 3.23,
    "miss_away": 0.37,
@@ -1354,8 +1352,8 @@
     "Devon Malcolm (18 mpg, auto 50%)",
     "James Evans Jr. (14 mpg, auto 50%)"
    ],
-   "line_spread": -29.5,
-   "line_total": 154.5
+   "line_spread": -28.5,
+   "line_total": 152.5
   },
   {
    "game_id": "401929376",
@@ -1363,12 +1361,12 @@
    "home": "Ole Miss Rebels",
    "away": "Southern Miss Golden Eagles",
    "neutral": true,
-   "pts_h": 91.2,
-   "pts_a": 62.9,
-   "poss": 73.3,
-   "model_spread": -28.3,
-   "model_total": 154.1,
-   "win_prob_home": 0.992,
+   "pts_h": 91.1,
+   "pts_a": 63.1,
+   "poss": 73.4,
+   "model_spread": -28.0,
+   "model_total": 154.3,
+   "win_prob_home": 0.991,
    "miss_home": 0.0,
    "miss_away": 2.0,
    "out_home": [],
@@ -1377,7 +1375,7 @@
     "Brewer Carruth (16 mpg, auto 50%)"
    ],
    "line_spread": -27.5,
-   "line_total": 148.5
+   "line_total": 147.5
   },
   {
    "game_id": "401925844",
@@ -1385,12 +1383,12 @@
    "home": "Liberty Flames",
    "away": "Maryland Eastern Shore Hawks",
    "neutral": false,
-   "pts_h": 78.1,
-   "pts_a": 53.5,
-   "poss": 61.9,
-   "model_spread": -24.6,
-   "model_total": 131.6,
-   "win_prob_home": 0.981,
+   "pts_h": 78.6,
+   "pts_a": 52.7,
+   "poss": 62.0,
+   "model_spread": -25.9,
+   "model_total": 131.3,
+   "win_prob_home": 0.986,
    "miss_home": 0.0,
    "miss_away": 0.95,
    "out_home": [],
@@ -1398,7 +1396,7 @@
     "Bobby Gardner (32 mpg, auto 50%)"
    ],
    "line_spread": -25.5,
-   "line_total": 131.5
+   "line_total": 130.5
   },
   {
    "game_id": "401921823",
@@ -1406,12 +1404,12 @@
    "home": "South Carolina Gamecocks",
    "away": "North Carolina Central Eagles",
    "neutral": false,
-   "pts_h": 82.2,
-   "pts_a": 56.8,
-   "poss": 66.6,
-   "model_spread": -25.3,
-   "model_total": 139.0,
-   "win_prob_home": 0.984,
+   "pts_h": 81.3,
+   "pts_a": 56.7,
+   "poss": 66.7,
+   "model_spread": -24.6,
+   "model_total": 137.9,
+   "win_prob_home": 0.981,
    "miss_home": -0.54,
    "miss_away": 0.0,
    "out_home": [
@@ -1419,7 +1417,7 @@
    ],
    "out_away": [],
    "line_spread": -27.5,
-   "line_total": 135.5
+   "line_total": 137.5
   },
   {
    "game_id": "401917584",
@@ -1428,18 +1426,18 @@
    "away": "Cal State Bakersfield Roadrunners",
    "neutral": false,
    "pts_h": 79.7,
-   "pts_a": 68.9,
+   "pts_a": 69.0,
    "poss": 70.9,
-   "model_spread": -10.8,
+   "model_spread": -10.7,
    "model_total": 148.6,
-   "win_prob_home": 0.819,
+   "win_prob_home": 0.817,
    "miss_home": 0.0,
    "miss_away": 0.49,
    "out_home": [],
    "out_away": [
     "Kristian Payne (14 mpg, auto 50%)"
    ],
-   "line_spread": -8.5,
+   "line_spread": -9.5,
    "line_total": 146.5
   },
   {
@@ -1448,18 +1446,18 @@
    "home": "Ohio State Buckeyes",
    "away": "Mississippi Valley State Delta Devils",
    "neutral": false,
-   "pts_h": 90.3,
+   "pts_h": 90.2,
    "pts_a": 58.8,
-   "poss": 67.6,
-   "model_spread": -31.5,
-   "model_total": 149.1,
+   "poss": 67.5,
+   "model_spread": -31.4,
+   "model_total": 149.0,
    "win_prob_home": 0.996,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -36.5,
-   "line_total": 151.5
+   "line_spread": -32.5,
+   "line_total": 152.5
   },
   {
    "game_id": "401911317",
@@ -1468,11 +1466,11 @@
    "away": "Stony Brook Seawolves",
    "neutral": false,
    "pts_h": 65.9,
-   "pts_a": 71.3,
+   "pts_a": 71.1,
    "poss": 65.8,
-   "model_spread": 5.4,
-   "model_total": 137.2,
-   "win_prob_home": 0.323,
+   "model_spread": 5.1,
+   "model_total": 137.0,
+   "win_prob_home": 0.332,
    "miss_home": -0.05,
    "miss_away": -0.28,
    "out_home": [
@@ -1481,8 +1479,8 @@
    "out_away": [
     "Collin O'Connor (27 mpg, auto 50%)"
    ],
-   "line_spread": 4.5,
-   "line_total": 137.5
+   "line_spread": 5.5,
+   "line_total": 136.5
   },
   {
    "game_id": "401909736",
@@ -1490,18 +1488,18 @@
    "home": "Wake Forest Demon Deacons",
    "away": "Presbyterian Blue Hose",
    "neutral": false,
-   "pts_h": 85.3,
-   "pts_a": 66.3,
+   "pts_h": 85.2,
+   "pts_a": 66.4,
    "poss": 67.8,
-   "model_spread": -18.9,
-   "model_total": 151.6,
-   "win_prob_home": 0.946,
+   "model_spread": -18.8,
+   "model_total": 151.5,
+   "win_prob_home": 0.945,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
    "line_spread": -18.5,
-   "line_total": 148.5
+   "line_total": 145.5
   },
   {
    "game_id": "401909724",
@@ -1511,7 +1509,7 @@
    "neutral": false,
    "pts_h": 86.7,
    "pts_a": 57.8,
-   "poss": 66.5,
+   "poss": 66.6,
    "model_spread": -28.9,
    "model_total": 144.5,
    "win_prob_home": 0.993,
@@ -1524,8 +1522,8 @@
    "out_away": [
     "Evan Ashe (22 mpg, auto 50%)"
    ],
-   "line_spread": -29.5,
-   "line_total": 140.5
+   "line_spread": -28.5,
+   "line_total": 142.5
   },
   {
    "game_id": "401926072",
@@ -1533,12 +1531,12 @@
    "home": "Eastern Illinois Panthers",
    "away": "East West Phantoms",
    "neutral": false,
-   "pts_h": 86.6,
+   "pts_h": 86.9,
    "pts_a": 57.6,
    "poss": 72.3,
-   "model_spread": -29.1,
-   "model_total": 144.2,
-   "win_prob_home": 0.993,
+   "model_spread": -29.3,
+   "model_total": 144.5,
+   "win_prob_home": 0.994,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
@@ -1552,12 +1550,12 @@
    "home": "Montana State Bobcats",
    "away": "Northwest University Eagles",
    "neutral": false,
-   "pts_h": 80.8,
+   "pts_h": 81.0,
    "pts_a": 64.8,
    "poss": 67.6,
-   "model_spread": -16.0,
-   "model_total": 145.6,
-   "win_prob_home": 0.913,
+   "model_spread": -16.2,
+   "model_total": 145.7,
+   "win_prob_home": 0.915,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
@@ -1571,12 +1569,12 @@
    "home": "James Madison Dukes",
    "away": "Coppin State Eagles",
    "neutral": false,
-   "pts_h": 79.5,
-   "pts_a": 59.1,
+   "pts_h": 79.4,
+   "pts_a": 59.2,
    "poss": 66.5,
-   "model_spread": -20.4,
+   "model_spread": -20.3,
    "model_total": 138.6,
-   "win_prob_home": 0.958,
+   "win_prob_home": 0.957,
    "miss_home": 0.93,
    "miss_away": 0.33,
    "out_home": [
@@ -1585,8 +1583,8 @@
    "out_away": [
     "Malik Shackleford (15 mpg, auto 50%)"
    ],
-   "line_spread": -18.5,
-   "line_total": 138.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401921040",
@@ -1596,7 +1594,7 @@
    "neutral": false,
    "pts_h": 75.7,
    "pts_a": 59.2,
-   "poss": 69.1,
+   "poss": 69.2,
    "model_spread": -16.5,
    "model_total": 134.9,
    "win_prob_home": 0.919,
@@ -1609,8 +1607,8 @@
    "out_away": [
     "DJ Davis (19 mpg, auto 50%)"
    ],
-   "line_spread": -13.5,
-   "line_total": 135.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401909769",
@@ -1620,16 +1618,16 @@
    "neutral": false,
    "pts_h": 87.6,
    "pts_a": 67.6,
-   "poss": 70.8,
-   "model_spread": -20.0,
-   "model_total": 155.1,
-   "win_prob_home": 0.955,
+   "poss": 70.7,
+   "model_spread": -20.1,
+   "model_total": 155.2,
+   "win_prob_home": 0.956,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -19.5,
-   "line_total": 150.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401925778",
@@ -1637,20 +1635,20 @@
    "home": "Davidson Wildcats",
    "away": "UT Martin Skyhawks",
    "neutral": false,
-   "pts_h": 71.2,
-   "pts_a": 60.3,
-   "poss": 65.0,
-   "model_spread": -10.9,
-   "model_total": 131.5,
-   "win_prob_home": 0.823,
+   "pts_h": 71.6,
+   "pts_a": 60.5,
+   "poss": 64.8,
+   "model_spread": -11.2,
+   "model_total": 132.1,
+   "win_prob_home": 0.828,
    "miss_home": 0.0,
    "miss_away": 0.14,
    "out_home": [],
    "out_away": [
     "Vladimir Khryapa (16 mpg, auto 50%)"
    ],
-   "line_spread": -9.5,
-   "line_total": 136.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401921103",
@@ -1658,12 +1656,12 @@
    "home": "Rice Owls",
    "away": "Texas Southern Tigers",
    "neutral": false,
-   "pts_h": 85.1,
-   "pts_a": 70.2,
+   "pts_h": 85.2,
+   "pts_a": 70.1,
    "poss": 72.9,
-   "model_spread": -14.9,
+   "model_spread": -15.1,
    "model_total": 155.4,
-   "win_prob_home": 0.897,
+   "win_prob_home": 0.9,
    "miss_home": 2.39,
    "miss_away": 0.33,
    "out_home": [
@@ -1673,8 +1671,8 @@
     "Cameron Patterson (16 mpg, auto 50%)",
     "Sayed Sayed (16 mpg, auto 50%)"
    ],
-   "line_spread": -15.5,
-   "line_total": 154.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401918082",
@@ -1682,12 +1680,12 @@
    "home": "Clemson Tigers",
    "away": "Colgate Raiders",
    "neutral": false,
-   "pts_h": 73.0,
+   "pts_h": 73.1,
    "pts_a": 60.9,
-   "poss": 64.3,
+   "poss": 64.4,
    "model_spread": -12.2,
-   "model_total": 133.9,
-   "win_prob_home": 0.849,
+   "model_total": 134.0,
+   "win_prob_home": 0.85,
    "miss_home": 0.16,
    "miss_away": 2.19,
    "out_home": [
@@ -1696,27 +1694,8 @@
    "out_away": [
     "Andrew Alekseyenko (31 mpg, auto 50%)"
    ],
-   "line_spread": -13.5,
-   "line_total": 136.5
-  },
-  {
-   "game_id": "401923314",
-   "date": "2026-12-22",
-   "home": "New Hampshire Wildcats",
-   "away": "Fairfield Stags",
-   "neutral": false,
-   "pts_h": 65.8,
-   "pts_a": 68.0,
-   "poss": 68.4,
-   "model_spread": 2.2,
-   "model_total": 133.9,
-   "win_prob_home": 0.426,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": 3.5,
-   "line_total": 136.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401921807",
@@ -1724,10 +1703,10 @@
    "home": "Kentucky Wildcats",
    "away": "Sacred Heart Pioneers",
    "neutral": false,
-   "pts_h": 96.9,
+   "pts_h": 97.0,
    "pts_a": 63.6,
    "poss": 69.8,
-   "model_spread": -33.3,
+   "model_spread": -33.4,
    "model_total": 160.5,
    "win_prob_home": 0.998,
    "miss_home": 0.0,
@@ -1736,8 +1715,27 @@
    "out_away": [
     "Jo Van Buggenhout (19 mpg, auto 50%)"
    ],
-   "line_spread": -29.5,
-   "line_total": 157.5
+   "line_spread": null,
+   "line_total": null
+  },
+  {
+   "game_id": "401923314",
+   "date": "2026-12-22",
+   "home": "New Hampshire Wildcats",
+   "away": "Fairfield Stags",
+   "neutral": false,
+   "pts_h": 65.8,
+   "pts_a": 68.1,
+   "poss": 68.5,
+   "model_spread": 2.2,
+   "model_total": 133.9,
+   "win_prob_home": 0.425,
+   "miss_home": 0.0,
+   "miss_away": 0.0,
+   "out_home": [],
+   "out_away": [],
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401921759",
@@ -1746,19 +1744,19 @@
    "away": "Towson Tigers",
    "neutral": false,
    "pts_h": 77.2,
-   "pts_a": 65.4,
+   "pts_a": 65.6,
    "poss": 67.6,
-   "model_spread": -11.8,
-   "model_total": 142.6,
-   "win_prob_home": 0.842,
+   "model_spread": -11.6,
+   "model_total": 142.8,
+   "win_prob_home": 0.837,
    "miss_home": 0.39,
    "miss_away": 0.0,
    "out_home": [
     "Isaiah Malone (20 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -10.5,
-   "line_total": 143.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401918965",
@@ -1766,12 +1764,12 @@
    "home": "NC State Wolfpack",
    "away": "Alabama A&M Bulldogs",
    "neutral": false,
-   "pts_h": 89.4,
-   "pts_a": 62.8,
+   "pts_h": 89.5,
+   "pts_a": 62.7,
    "poss": 66.8,
-   "model_spread": -26.5,
+   "model_spread": -26.8,
    "model_total": 152.2,
-   "win_prob_home": 0.988,
+   "win_prob_home": 0.989,
    "miss_home": 0.0,
    "miss_away": 1.35,
    "out_home": [],
@@ -1780,8 +1778,8 @@
     "Bilal Abdur-Rahman (23 mpg, auto 50%)",
     "Diovion Famakinde (20 mpg, auto 50%)"
    ],
-   "line_spread": -28.5,
-   "line_total": 146.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401919013",
@@ -1790,17 +1788,17 @@
    "away": "Western Kentucky Hilltoppers",
    "neutral": true,
    "pts_h": 75.1,
-   "pts_a": 81.2,
+   "pts_a": 81.3,
    "poss": 72.4,
-   "model_spread": 6.1,
-   "model_total": 156.3,
-   "win_prob_home": 0.303,
+   "model_spread": 6.2,
+   "model_total": 156.4,
+   "win_prob_home": 0.299,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 9.5,
-   "line_total": 151.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401918460",
@@ -1808,18 +1806,18 @@
    "home": "William & Mary Tribe",
    "away": "Coastal Carolina Chanticleers",
    "neutral": false,
-   "pts_h": 84.0,
-   "pts_a": 74.4,
+   "pts_h": 83.8,
+   "pts_a": 74.3,
    "poss": 74.5,
    "model_spread": -9.6,
-   "model_total": 158.4,
+   "model_total": 158.1,
    "win_prob_home": 0.792,
    "miss_home": 0.0,
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -7.5,
-   "line_total": 158.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401911387",
@@ -1831,1137 +1829,14 @@
    "pts_a": 78.9,
    "poss": 74.6,
    "model_spread": -2.2,
-   "model_total": 160.1,
-   "win_prob_home": 0.574,
+   "model_total": 160.0,
+   "win_prob_home": 0.575,
    "miss_home": 0.0,
    "miss_away": 1.71,
    "out_home": [],
    "out_away": [
     "Lase Olalere (23 mpg, auto 50%)",
     "Nicholas Errica (22 mpg, auto 50%)"
-   ],
-   "line_spread": -4.5,
-   "line_total": 162.5
-  },
-  {
-   "game_id": "401909748",
-   "date": "2026-12-21",
-   "home": "Arizona Wildcats",
-   "away": "Northern Illinois Huskies",
-   "neutral": false,
-   "pts_h": 91.3,
-   "pts_a": 62.2,
-   "poss": 69.2,
-   "model_spread": -29.1,
-   "model_total": 153.6,
-   "win_prob_home": 0.993,
-   "miss_home": 4.1,
-   "miss_away": -0.08,
-   "out_home": [
-    "Ivan Kharchenkov (33 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Trevor Polite (22 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401932059",
-   "date": "2026-12-21",
-   "home": "UTEP Miners",
-   "away": "Kent State Golden Flashes",
-   "neutral": false,
-   "pts_h": 71.6,
-   "pts_a": 68.1,
-   "poss": 67.1,
-   "model_spread": -3.5,
-   "model_total": 139.7,
-   "win_prob_home": 0.615,
-   "miss_home": 0.0,
-   "miss_away": -0.11,
-   "out_home": [],
-   "out_away": [
-    "Quinn Woidke (16 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401922517",
-   "date": "2026-12-21",
-   "home": "Illinois State Redbirds",
-   "away": "Belmont Bruins",
-   "neutral": false,
-   "pts_h": 74.8,
-   "pts_a": 69.5,
-   "poss": 66.1,
-   "model_spread": -5.3,
-   "model_total": 144.3,
-   "win_prob_home": 0.672,
-   "miss_home": 0.35,
-   "miss_away": 0.0,
-   "out_home": [
-    "Demarion Burch (25 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401906874",
-   "date": "2026-12-21",
-   "home": "Texas Longhorns",
-   "away": "Prairie View A&M Panthers",
-   "neutral": false,
-   "pts_h": 92.5,
-   "pts_a": 60.2,
-   "poss": 71.8,
-   "model_spread": -32.3,
-   "model_total": 152.7,
-   "win_prob_home": 0.997,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401929194",
-   "date": "2026-12-21",
-   "home": "Oregon State Beavers",
-   "away": "New Mexico Lobos",
-   "neutral": true,
-   "pts_h": 82.5,
-   "pts_a": 83.4,
-   "poss": 73.6,
-   "model_spread": 0.8,
-   "model_total": 165.9,
-   "win_prob_home": 0.473,
-   "miss_home": 0.0,
-   "miss_away": 2.5,
-   "out_home": [],
-   "out_away": [
-    "Hudson Mayes (27 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401928810",
-   "date": "2026-12-21",
-   "home": "South Dakota State Jackrabbits",
-   "away": "Green Bay Phoenix",
-   "neutral": false,
-   "pts_h": 77.3,
-   "pts_a": 69.4,
-   "poss": 66.0,
-   "model_spread": -7.9,
-   "model_total": 146.7,
-   "win_prob_home": 0.749,
-   "miss_home": 2.44,
-   "miss_away": 2.5,
-   "out_home": [
-    "Kalen Garry (26 mpg, auto 50%)",
-    "Alec Squires (23 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Orlando Lovejoy (31 mpg, auto 50%)",
-    "Aidan Hadaway (16 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401925093",
-   "date": "2026-12-21",
-   "home": "Texas A&M-Corpus Christi Islanders",
-   "away": "Stephen F. Austin Lumberjacks",
-   "neutral": false,
-   "pts_h": 72.0,
-   "pts_a": 71.8,
-   "poss": 68.5,
-   "model_spread": -0.2,
-   "model_total": 143.8,
-   "win_prob_home": 0.508,
-   "miss_home": 0.0,
-   "miss_away": 3.18,
-   "out_home": [],
-   "out_away": [
-    "Erik Makke (27 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401917958",
-   "date": "2026-12-21",
-   "home": "Austin Peay Governors",
-   "away": "Lipscomb Bisons",
-   "neutral": false,
-   "pts_h": 82.1,
-   "pts_a": 77.0,
-   "poss": 75.3,
-   "model_spread": -5.1,
-   "model_total": 159.1,
-   "win_prob_home": 0.666,
-   "miss_home": 0.63,
-   "miss_away": 3.19,
-   "out_home": [
-    "Felipe Minzer (34 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Devyn Martin (22 mpg, auto 50%)",
-    "Kennedy Okpara (17 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401913103",
-   "date": "2026-12-21",
-   "home": "North Carolina Tar Heels",
-   "away": "The Citadel Bulldogs",
-   "neutral": false,
-   "pts_h": 88.7,
-   "pts_a": 60.8,
-   "poss": 69.5,
-   "model_spread": -28.0,
-   "model_total": 149.5,
-   "win_prob_home": 0.991,
-   "miss_home": 0.32,
-   "miss_away": 0.77,
-   "out_home": [
-    "Neo Avdalas (24 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Keynan Davis (19 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401909805",
-   "date": "2026-12-21",
-   "home": "Kansas State Wildcats",
-   "away": "Lindenwood Lions",
-   "neutral": false,
-   "pts_h": 83.3,
-   "pts_a": 66.9,
-   "poss": 74.9,
-   "model_spread": -16.3,
-   "model_total": 150.2,
-   "win_prob_home": 0.917,
-   "miss_home": 0.43,
-   "miss_away": 0.04,
-   "out_home": [
-    "Matt Gilhool (16 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Makhan Diouf (22 mpg, auto 50%)",
-    "Noah Taitz (18 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401925018",
-   "date": "2026-12-21",
-   "home": "UT Rio Grande Valley Vaqueros",
-   "away": "Lamar Cardinals",
-   "neutral": false,
-   "pts_h": 78.5,
-   "pts_a": 72.2,
-   "poss": 70.0,
-   "model_spread": -6.3,
-   "model_total": 150.7,
-   "win_prob_home": 0.703,
-   "miss_home": 0.0,
-   "miss_away": 2.5,
-   "out_home": [],
-   "out_away": [
-    "Niccolo Moretti (30 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920987",
-   "date": "2026-12-21",
-   "home": "East Texas A&M Lions",
-   "away": "McNeese Cowboys",
-   "neutral": false,
-   "pts_h": 70.2,
-   "pts_a": 82.4,
-   "poss": 68.7,
-   "model_spread": 12.2,
-   "model_total": 152.6,
-   "win_prob_home": 0.151,
-   "miss_home": -0.21,
-   "miss_away": 0.62,
-   "out_home": [
-    "Gasper Skorjanc (28 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Jerrell Colbert (18 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920823",
-   "date": "2026-12-21",
-   "home": "Northwestern State Demons",
-   "away": "SE Louisiana Lions",
-   "neutral": false,
-   "pts_h": 69.4,
-   "pts_a": 64.7,
-   "poss": 64.0,
-   "model_spread": -4.7,
-   "model_total": 134.1,
-   "win_prob_home": 0.655,
-   "miss_home": 0.85,
-   "miss_away": 0.17,
-   "out_home": [
-    "Kordrick Turner (24 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Logan Suber (18 mpg, auto 50%)",
-    "Tybo Bailey (18 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401909692",
-   "date": "2026-12-21",
-   "home": "Duke Blue Devils",
-   "away": "Texas Tech Red Raiders",
-   "neutral": true,
-   "pts_h": 66.9,
-   "pts_a": 65.8,
-   "poss": 66.9,
-   "model_spread": -1.1,
-   "model_total": 132.8,
-   "win_prob_home": 0.537,
-   "miss_home": 3.08,
-   "miss_away": 1.54,
-   "out_home": [
-    "Patrick Ngongba II (25 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Darrion Williams (29 mpg, auto 50%)",
-    "Donovan Atwell (27 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401906777",
-   "date": "2026-12-21",
-   "home": "Florida Gators",
-   "away": "Florida A&M Rattlers",
-   "neutral": false,
-   "pts_h": 95.6,
-   "pts_a": 52.3,
-   "poss": 69.7,
-   "model_spread": -43.3,
-   "model_total": 147.9,
-   "win_prob_home": 1.0,
-   "miss_home": 0.2,
-   "miss_away": 0.69,
-   "out_home": [
-    "Boogie Fland (25 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Antonio Baker Jr. (33 mpg, auto 50%)",
-    "Jayden Joseph (18 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401921771",
-   "date": "2026-12-21",
-   "home": "West Virginia Mountaineers",
-   "away": "South Carolina State Bulldogs",
-   "neutral": false,
-   "pts_h": 85.9,
-   "pts_a": 51.7,
-   "poss": 67.3,
-   "model_spread": -34.2,
-   "model_total": 137.6,
-   "win_prob_home": 0.998,
-   "miss_home": 1.48,
-   "miss_away": -0.03,
-   "out_home": [
-    "Finley Bizjack (27 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Jayden Pretty (15 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401932058",
-   "date": "2026-12-21",
-   "home": "Omaha Mavericks",
-   "away": "Howard Bison",
-   "neutral": true,
-   "pts_h": 72.0,
-   "pts_a": 71.9,
-   "poss": 70.5,
-   "model_spread": -0.1,
-   "model_total": 143.9,
-   "win_prob_home": 0.503,
-   "miss_home": 0.0,
-   "miss_away": -0.47,
-   "out_home": [],
-   "out_away": [
-    "Alex Cotton (26 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401924943",
-   "date": "2026-12-21",
-   "home": "Hofstra Pride",
-   "away": "Bucknell Bison",
-   "neutral": false,
-   "pts_h": 73.0,
-   "pts_a": 60.4,
-   "poss": 63.4,
-   "model_spread": -12.7,
-   "model_total": 133.4,
-   "win_prob_home": 0.858,
-   "miss_home": -0.53,
-   "miss_away": -0.01,
-   "out_home": [
-    "Spence Wewe (18 mpg, auto 50%)",
-    "Trey Boyd III (17 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Kyle Marshall (15 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401924863",
-   "date": "2026-12-21",
-   "home": "Pepperdine Waves",
-   "away": "Quinnipiac Bobcats",
-   "neutral": false,
-   "pts_h": 83.6,
-   "pts_a": 67.7,
-   "poss": 69.6,
-   "model_spread": -15.9,
-   "model_total": 151.3,
-   "win_prob_home": 0.911,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401924725",
-   "date": "2026-12-21",
-   "home": "Monmouth Hawks",
-   "away": "Cornell Big Red",
-   "neutral": false,
-   "pts_h": 78.3,
-   "pts_a": 79.6,
-   "poss": 73.5,
-   "model_spread": 1.3,
-   "model_total": 157.9,
-   "win_prob_home": 0.455,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401922518",
-   "date": "2026-12-21",
-   "home": "Northern Iowa Panthers",
-   "away": "Bradley Braves",
-   "neutral": false,
-   "pts_h": 72.6,
-   "pts_a": 64.2,
-   "poss": 65.5,
-   "model_spread": -8.4,
-   "model_total": 136.8,
-   "win_prob_home": 0.762,
-   "miss_home": 0.0,
-   "miss_away": -0.36,
-   "out_home": [],
-   "out_away": [
-    "Kyle Grill (19 mpg, auto 50%)",
-    "Jackson Seastrunk (14 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401922257",
-   "date": "2026-12-21",
-   "home": "North Alabama Lions",
-   "away": "West Florida Argonauts",
-   "neutral": false,
-   "pts_h": 75.7,
-   "pts_a": 71.0,
-   "poss": 67.7,
-   "model_spread": -4.6,
-   "model_total": 146.7,
-   "win_prob_home": 0.653,
-   "miss_home": -0.51,
-   "miss_away": 0.21,
-   "out_home": [
-    "Cortez Graham-Howard (18 mpg, auto 50%)",
-    "EJ King (20 mpg, auto 50%)",
-    "Jarron Talley (19 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Rodrigo Farias (16 mpg, auto 50%)",
-    "Tim Hall Jr. (14 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401922244",
-   "date": "2026-12-21",
-   "home": "Stetson Hatters",
-   "away": "Tarleton State Texans",
-   "neutral": false,
-   "pts_h": 75.4,
-   "pts_a": 76.7,
-   "poss": 70.8,
-   "model_spread": 1.3,
-   "model_total": 152.1,
-   "win_prob_home": 0.456,
-   "miss_home": 2.2,
-   "miss_away": -0.27,
-   "out_home": [
-    "Collin Kuhl (29 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Brett Freeman (19 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920420",
-   "date": "2026-12-21",
-   "home": "High Point Panthers",
-   "away": "Loyola Maryland Greyhounds",
-   "neutral": false,
-   "pts_h": 87.9,
-   "pts_a": 59.5,
-   "poss": 70.5,
-   "model_spread": -28.4,
-   "model_total": 147.4,
-   "win_prob_home": 0.992,
-   "miss_home": 0.0,
-   "miss_away": 0.1,
-   "out_home": [],
-   "out_away": [
-    "D'Andre Harrison (25 mpg, auto 50%)",
-    "Gage Howard (19 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401919038",
-   "date": "2026-12-21",
-   "home": "Wichita State Shockers",
-   "away": "Jacksonville State Gamecocks",
-   "neutral": false,
-   "pts_h": 81.9,
-   "pts_a": 64.8,
-   "poss": 67.3,
-   "model_spread": -17.1,
-   "model_total": 146.7,
-   "win_prob_home": 0.926,
-   "miss_home": 4.43,
-   "miss_away": 0.56,
-   "out_home": [
-    "William Berg (27 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Naas Cunningham (28 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401917974",
-   "date": "2026-12-21",
-   "home": "Florida Gulf Coast Eagles",
-   "away": "Abilene Christian Wildcats",
-   "neutral": false,
-   "pts_h": 81.6,
-   "pts_a": 73.7,
-   "poss": 69.5,
-   "model_spread": -7.9,
-   "model_total": 155.3,
-   "win_prob_home": 0.749,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401917910",
-   "date": "2026-12-21",
-   "home": "West Georgia Wolves",
-   "away": "Queens University Royals",
-   "neutral": false,
-   "pts_h": 80.9,
-   "pts_a": 87.4,
-   "poss": 74.7,
-   "model_spread": 6.5,
-   "model_total": 168.3,
-   "win_prob_home": 0.292,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401911247",
-   "date": "2026-12-21",
-   "home": "Richmond Spiders",
-   "away": "Lafayette Leopards",
-   "neutral": false,
-   "pts_h": 83.1,
-   "pts_a": 67.5,
-   "poss": 70.0,
-   "model_spread": -15.6,
-   "model_total": 150.5,
-   "win_prob_home": 0.907,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401909715",
-   "date": "2026-12-21",
-   "home": "Pittsburgh Panthers",
-   "away": "Cleveland State Vikings",
-   "neutral": false,
-   "pts_h": 89.7,
-   "pts_a": 62.3,
-   "poss": 69.7,
-   "model_spread": -27.3,
-   "model_total": 152.0,
-   "win_prob_home": 0.99,
-   "miss_home": 0.0,
-   "miss_away": 0.57,
-   "out_home": [],
-   "out_away": [
-    "Derek Vorst (18 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401906767",
-   "date": "2026-12-21",
-   "home": "Iowa Hawkeyes",
-   "away": "Alabama Crimson Tide",
-   "neutral": true,
-   "pts_h": 81.0,
-   "pts_a": 78.8,
-   "poss": 68.5,
-   "model_spread": -2.2,
-   "model_total": 159.7,
-   "win_prob_home": 0.575,
-   "miss_home": 0.0,
-   "miss_away": 2.04,
-   "out_home": [],
-   "out_away": [
-    "Jamarion Davis-Fleming (15 mpg, auto 50%)",
-    "Keitenn Bristow (17 mpg, auto 50%)",
-    "Tarris Bouie (14 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401911216",
-   "date": "2026-12-21",
-   "home": "George Washington Revolutionaries",
-   "away": "Utah State Aggies",
-   "neutral": true,
-   "pts_h": 73.4,
-   "pts_a": 85.9,
-   "poss": 71.1,
-   "model_spread": 12.4,
-   "model_total": 159.3,
-   "win_prob_home": 0.146,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920408",
-   "date": "2026-12-21",
-   "home": "Virginia Tech Hokies",
-   "away": "VMI Keydets",
-   "neutral": false,
-   "pts_h": 91.5,
-   "pts_a": 62.0,
-   "poss": 70.4,
-   "model_spread": -29.5,
-   "model_total": 153.6,
-   "win_prob_home": 0.994,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920347",
-   "date": "2026-12-21",
-   "home": "Purdue Boilermakers",
-   "away": "California Baptist Lancers",
-   "neutral": false,
-   "pts_h": 80.3,
-   "pts_a": 57.9,
-   "poss": 62.2,
-   "model_spread": -22.4,
-   "model_total": 138.3,
-   "win_prob_home": 0.971,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401909781",
-   "date": "2026-12-21",
-   "home": "Iowa State Cyclones",
-   "away": "Northern Arizona Lumberjacks",
-   "neutral": false,
-   "pts_h": 82.8,
-   "pts_a": 55.9,
-   "poss": 64.5,
-   "model_spread": -26.9,
-   "model_total": 138.7,
-   "win_prob_home": 0.989,
-   "miss_home": 1.27,
-   "miss_away": -0.78,
-   "out_home": [
-    "Dominykas Pleta (17 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Max Majerle (26 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401917583",
-   "date": "2026-12-21",
-   "home": "Boise State Broncos",
-   "away": "Santa Clara Broncos",
-   "neutral": true,
-   "pts_h": 86.5,
-   "pts_a": 80.6,
-   "poss": 75.3,
-   "model_spread": -5.9,
-   "model_total": 167.1,
-   "win_prob_home": 0.691,
-   "miss_home": 0.0,
-   "miss_away": 1.42,
-   "out_home": [],
-   "out_away": [
-    "Sash Gavalyugov (27 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401921829",
-   "date": "2026-12-21",
-   "home": "Vanderbilt Commodores",
-   "away": "Milwaukee Panthers",
-   "neutral": false,
-   "pts_h": 94.3,
-   "pts_a": 60.5,
-   "poss": 69.4,
-   "model_spread": -33.8,
-   "model_total": 154.8,
-   "win_prob_home": 0.998,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401929051",
-   "date": "2026-12-21",
-   "home": "Western Illinois Leathernecks",
-   "away": "East West Phantoms",
-   "neutral": false,
-   "pts_h": 85.6,
-   "pts_a": 57.9,
-   "poss": 73.6,
-   "model_spread": -27.7,
-   "model_total": 143.5,
-   "win_prob_home": 0.991,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401925735",
-   "date": "2026-12-21",
-   "home": "Michigan Wolverines",
-   "away": "Detroit Mercy Titans",
-   "neutral": false,
-   "pts_h": 97.9,
-   "pts_a": 61.1,
-   "poss": 73.7,
-   "model_spread": -36.9,
-   "model_total": 159.0,
-   "win_prob_home": 0.999,
-   "miss_home": 2.17,
-   "miss_away": 0.19,
-   "out_home": [
-    "Moustapha Thiam (24 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Dante Favor (16 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401917677",
-   "date": "2026-12-21",
-   "home": "San Francisco Dons",
-   "away": "Tulsa Golden Hurricane",
-   "neutral": true,
-   "pts_h": 68.1,
-   "pts_a": 71.3,
-   "poss": 66.7,
-   "model_spread": 3.2,
-   "model_total": 139.3,
-   "win_prob_home": 0.394,
-   "miss_home": 2.9,
-   "miss_away": 0.0,
-   "out_home": [
-    "Gustav Knudsen (35 mpg, auto 50%)",
-    "Ben Oosterbaan (33 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401918985",
-   "date": "2026-12-21",
-   "home": "East Carolina Pirates",
-   "away": "Virginia Lynchburg Dragons",
-   "neutral": false,
-   "pts_h": 122.7,
-   "pts_a": 61.3,
-   "poss": 83.3,
-   "model_spread": -61.4,
-   "model_total": 184.0,
-   "win_prob_home": 1.0,
-   "miss_home": 0.0,
-   "miss_away": -0.19,
-   "out_home": [],
-   "out_away": [
-    "Mohamed Diaby (35 mpg, auto 50%)",
-    "Teryck White (19 mpg, auto 50%)",
-    "Isaiah Dennis (14 mpg, auto 50%)",
-    "Jeremiah Streeter (22 mpg, auto 50%)",
-    "Jordan Barr (29 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401928628",
-   "date": "2026-12-21",
-   "home": "Missouri State Bears",
-   "away": "UIC Flames",
-   "neutral": false,
-   "pts_h": 65.3,
-   "pts_a": 68.0,
-   "poss": 64.2,
-   "model_spread": 2.7,
-   "model_total": 133.3,
-   "win_prob_home": 0.409,
-   "miss_home": 2.33,
-   "miss_away": 0.0,
-   "out_home": [
-    "Trey Williams Jr. (35 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401921016",
-   "date": "2026-12-21",
-   "home": "Kansas City Roos",
-   "away": "SIU Edwardsville Cougars",
-   "neutral": false,
-   "pts_h": 71.1,
-   "pts_a": 68.7,
-   "poss": 67.8,
-   "model_spread": -2.4,
-   "model_total": 139.8,
-   "win_prob_home": 0.581,
-   "miss_home": 0.92,
-   "miss_away": 0.0,
-   "out_home": [
-    "Atuka Bakhtadze (17 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401919027",
-   "date": "2026-12-21",
-   "home": "UAB Blazers",
-   "away": "UNC Asheville Bulldogs",
-   "neutral": false,
-   "pts_h": 81.4,
-   "pts_a": 70.3,
-   "poss": 68.0,
-   "model_spread": -11.1,
-   "model_total": 151.7,
-   "win_prob_home": 0.826,
-   "miss_home": 1.41,
-   "miss_away": 0.0,
-   "out_home": [
-    "Justyn Fernandez (26 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401911343",
-   "date": "2026-12-21",
-   "home": "Air Force Falcons",
-   "away": "Eastern Kentucky Colonels",
-   "neutral": false,
-   "pts_h": 82.3,
-   "pts_a": 80.2,
-   "poss": 73.6,
-   "model_spread": -2.1,
-   "model_total": 162.5,
-   "win_prob_home": 0.571,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401920814",
-   "date": "2026-12-21",
-   "home": "Texas A&M Aggies",
-   "away": "North Florida Ospreys",
-   "neutral": false,
-   "pts_h": 102.0,
-   "pts_a": 71.8,
-   "poss": 80.9,
-   "model_spread": -30.2,
-   "model_total": 173.7,
-   "win_prob_home": 0.995,
-   "miss_home": 4.02,
-   "miss_away": 0.0,
-   "out_home": [
-    "PJ Haggerty (28 mpg, auto 50%)",
-    "Zach Clemence (18 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401932195",
-   "date": "2026-12-21",
-   "home": "Florida International Panthers",
-   "away": "Trinity College of Jacksonville Eagles",
-   "neutral": false,
-   "pts_h": 86.6,
-   "pts_a": 65.2,
-   "poss": 74.5,
-   "model_spread": -21.4,
-   "model_total": 151.9,
-   "win_prob_home": 0.965,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401928392",
-   "date": "2026-12-21",
-   "home": "Grambling Tigers",
-   "away": "App State Mountaineers",
-   "neutral": false,
-   "pts_h": 64.8,
-   "pts_a": 71.9,
-   "poss": 66.4,
-   "model_spread": 7.1,
-   "model_total": 136.7,
-   "win_prob_home": 0.272,
-   "miss_home": 2.23,
-   "miss_away": 0.51,
-   "out_home": [
-    "Isaiah Miranda (20 mpg, auto 50%)",
-    "Antonio Shannon (24 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Eren Banks (29 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401923310",
-   "date": "2026-12-21",
-   "home": "Maine Black Bears",
-   "away": "Merrimack Warriors",
-   "neutral": false,
-   "pts_h": 59.0,
-   "pts_a": 64.9,
-   "poss": 63.2,
-   "model_spread": 5.8,
-   "model_total": 123.9,
-   "win_prob_home": 0.31,
-   "miss_home": -0.25,
-   "miss_away": -0.17,
-   "out_home": [
-    "Villiam Garcia Adsten (22 mpg, auto 50%)"
-   ],
-   "out_away": [
-    "Todd Brogna (32 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401919791",
-   "date": "2026-12-21",
-   "home": "Notre Dame Fighting Irish",
-   "away": "Le Moyne Dolphins",
-   "neutral": false,
-   "pts_h": 89.5,
-   "pts_a": 62.1,
-   "poss": 69.5,
-   "model_spread": -27.5,
-   "model_total": 151.6,
-   "win_prob_home": 0.99,
-   "miss_home": 0.0,
-   "miss_away": 0.51,
-   "out_home": [],
-   "out_away": [
-    "Jayden Teat (26 mpg, auto 50%)"
-   ],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401921726",
-   "date": "2026-12-21",
-   "home": "Miami Hurricanes",
-   "away": "South Carolina Upstate Spartans",
-   "neutral": false,
-   "pts_h": 92.2,
-   "pts_a": 54.0,
-   "poss": 71.3,
-   "model_spread": -38.2,
-   "model_total": 146.2,
-   "win_prob_home": 0.999,
-   "miss_home": 1.34,
-   "miss_away": 0.0,
-   "out_home": [
-    "Robert Miller III (15 mpg, auto 50%)"
-   ],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401925715",
-   "date": "2026-12-21",
-   "home": "Winthrop Eagles",
-   "away": "Toccoa Falls Eagles",
-   "neutral": false,
-   "pts_h": 90.9,
-   "pts_a": 76.2,
-   "poss": 76.1,
-   "model_spread": -14.7,
-   "model_total": 167.2,
-   "win_prob_home": 0.894,
-   "miss_home": 0.0,
-   "miss_away": 0.0,
-   "out_home": [],
-   "out_away": [],
-   "line_spread": null,
-   "line_total": null
-  },
-  {
-   "game_id": "401924996",
-   "date": "2026-12-21",
-   "home": "Incarnate Word Cardinals",
-   "away": "LSU New Orleans Privateers",
-   "neutral": false,
-   "pts_h": 75.2,
-   "pts_a": 74.2,
-   "poss": 71.4,
-   "model_spread": -1.0,
-   "model_total": 149.4,
-   "win_prob_home": 0.533,
-   "miss_home": 0.0,
-   "miss_away": -0.28,
-   "out_home": [],
-   "out_away": [
-    "Yohandry Ortiz (17 mpg, auto 50%)",
-    "Enzo Boudouma (20 mpg, auto 50%)"
    ],
    "line_spread": null,
    "line_total": null
