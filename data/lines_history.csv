@@ -4845,3 +4845,12 @@ game_id,date,home_id,away_id,home,away,neutral,spread_home,total,provider,fetche
 401911194,2026-12-24,2168,2545,Dayton Flyers,SE Louisiana Lions,False,-17.5,142.5,DraftKings,2026-12-23T00:55
 401920577,2026-12-24,2550,2599,Seton Hall Pirates,St. John's Red Storm,False,7.5,142.5,DraftKings,2026-12-23T00:55
 401921738,2026-12-24,9,70,Arizona State Sun Devils,Idaho Vandals,False,-21.5,146.5,DraftKings,2026-12-23T00:55
+401920874,2026-12-23,2681,2885,Wagner Seahawks,NJIT Highlanders,False,-2.5,131.5,Draft Kings,2026-12-23T06:23
+401928827,2026-12-23,2523,195,Robert Morris Colonials,Ohio Bobcats,False,5.5,147.5,Draft Kings,2026-12-23T06:23
+401920578,2026-12-23,41,46,UConn Huskies,Georgetown Hoyas,False,-15.5,148.5,Draft Kings,2026-12-23T06:23
+401929173,2026-12-23,68,167,Boise State Broncos,New Mexico Lobos,True,2.5,163.5,Draft Kings,2026-12-23T06:23
+401920576,2026-12-23,2086,269,Butler Bulldogs,Marquette Golden Eagles,False,8.5,146.5,Draft Kings,2026-12-23T06:23
+401917589,2026-12-23,204,2541,Oregon State Beavers,Santa Clara Broncos,True,-2.5,167.5,Draft Kings,2026-12-23T06:23
+401911194,2026-12-24,2168,2545,Dayton Flyers,SE Louisiana Lions,False,-17.5,142.5,Draft Kings,2026-12-23T06:23
+401920577,2026-12-24,2550,2599,Seton Hall Pirates,St. John's Red Storm,False,8.5,142.5,Draft Kings,2026-12-23T06:23
+401921738,2026-12-24,9,70,Arizona State Sun Devils,Idaho Vandals,False,-21.5,145.5,Draft Kings,2026-12-23T06:23
