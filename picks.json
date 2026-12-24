@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 13:31:04.469112",
+ "generated": "2026-12-23 18:03:13.288057",
  "data_through": "2026-12-22",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -23,8 +23,8 @@
     "Simeon Wilcher (22 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 7.5,
-   "line_total": 140.5
+   "line_spread": 8.5,
+   "line_total": 139.5
   },
   {
    "game_id": "401921738",
@@ -42,8 +42,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -21.5,
-   "line_total": 145.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401911194",
@@ -64,8 +64,8 @@
     "Logan Suber (18 mpg, auto 50%)",
     "Tybo Bailey (18 mpg, auto 50%)"
    ],
-   "line_spread": -16.5,
-   "line_total": 142.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401920576",
@@ -85,8 +85,8 @@
     "Jalen Jackson (29 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 8.5,
-   "line_total": 146.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917589",
@@ -106,8 +106,8 @@
    "out_away": [
     "Sash Gavalyugov (27 mpg, auto 50%)"
    ],
-   "line_spread": -2.5,
-   "line_total": 167.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401929173",
@@ -125,8 +125,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 3.5,
-   "line_total": 162.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401920578",
