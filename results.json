@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 17:29",
+ "generated": "2026-12-28 00:11",
  "yesterday": {
   "date": "2026-12-27",
   "summary": {
@@ -1227,8 +1227,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "North Carolina Tar Heels +2.5 W",
-      "Merrimack Warriors +27.5 L"
+      "Merrimack Warriors +27.5 L",
+      "North Carolina Tar Heels +2.5 W"
      ]
     }
    },
@@ -1403,8 +1403,8 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Over 152.5 (Virginia/UCF) L",
       "Fresno State Bulldogs -6.5 L",
+      "Over 152.5 (Virginia/UCF) L",
       "San Diego State Aztecs +6.5 W"
      ]
     },
@@ -1413,8 +1413,8 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Over 152.5 (Virginia/UCF) L",
       "Fresno State Bulldogs -6.5 L",
+      "Over 152.5 (Virginia/UCF) L",
       "San Diego State Aztecs +6.5 W",
       "Over 143.5 (NC/Ole) W",
       "Over 144.5 (Radford/UNC) W",
@@ -1500,8 +1500,8 @@
       "Over 149.5 (Samford/Chattanooga) W",
       "Over 145.5 (Oklahoma/SMU) L",
       "Over 145.5 (Portland/Long) W",
-      "Over 155.5 (Central/Arkansas) L",
-      "Over 147.5 (Southern/Ole) L"
+      "Over 147.5 (Southern/Ole) L",
+      "Over 155.5 (Central/Arkansas) L"
      ]
     }
    },
