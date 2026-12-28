@@ -1,88 +1,88 @@
 {
- "generated": "2026-12-27 12:32",
+ "generated": "2026-12-27 17:29",
  "yesterday": {
-  "date": "2026-12-23",
+  "date": "2026-12-27",
   "summary": {
-   "games": 9,
-   "with_lines": 9,
+   "games": 1,
+   "with_lines": 0,
    "spread_all": {
-    "w": 5,
-    "l": 4,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": 0.55,
-    "pct": 0.556
+    "units": 0.0,
+    "pct": null
    },
    "spread_edge": {
-    "w": 2,
-    "l": 1,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": 0.82,
-    "pct": 0.667
+    "units": 0.0,
+    "pct": null
    },
    "total_all": {
-    "w": 5,
-    "l": 4,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": 0.55,
-    "pct": 0.556
+    "units": 0.0,
+    "pct": null
    },
    "total_edge": {
     "w": 0,
-    "l": 1,
+    "l": 0,
     "p": 0,
-    "units": -1.0,
-    "pct": 0.0
+    "units": 0.0,
+    "pct": null
    },
    "buckets": [
     {
      "bucket": "0-2",
      "spread": {
-      "w": 2,
-      "l": 1,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": 0.82,
-      "pct": 0.667
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 4,
-      "l": 3,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": 0.64,
-      "pct": 0.571
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "2-4",
      "spread": {
-      "w": 2,
-      "l": 2,
-      "p": 0,
-      "units": -0.18,
-      "pct": 0.5
-     },
-     "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
+     },
+     "total": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "4-6",
      "spread": {
-      "w": 1,
-      "l": 1,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": -0.09,
-      "pct": 0.5
+      "units": 0.0,
+      "pct": null
      },
      "total": {
       "w": 0,
-      "l": 1,
+      "l": 0,
       "p": 0,
-      "units": -1.0,
-      "pct": 0.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
@@ -122,54 +122,54 @@
    ],
    "curve": [
     {
-     "date": "2026-12-23",
-     "spread": 0.82,
-     "total": -1.0
+     "date": "2026-12-27",
+     "spread": 0.0,
+     "total": 0.0
     }
    ],
    "pbuckets": [
     {
      "bucket": "<3",
      "spread": {
-      "w": 2,
-      "l": 1,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": 0.82,
-      "pct": 0.667
+      "units": 0.0,
+      "pct": null
      },
      "total": {
-      "w": 4,
-      "l": 3,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": 0.64,
-      "pct": 0.571
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "3-6",
      "spread": {
-      "w": 1,
-      "l": 1,
-      "p": 0,
-      "units": -0.09,
-      "pct": 0.5
-     },
-     "total": {
-      "w": 1,
+      "w": 0,
       "l": 0,
       "p": 0,
-      "units": 0.91,
-      "pct": 1.0
+      "units": 0.0,
+      "pct": null
+     },
+     "total": {
+      "w": 0,
+      "l": 0,
+      "p": 0,
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "6-9",
      "spread": {
-      "w": 1,
-      "l": 1,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": -0.09,
-      "pct": 0.5
+      "units": 0.0,
+      "pct": null
      },
      "total": {
       "w": 0,
@@ -190,20 +190,20 @@
      },
      "total": {
       "w": 0,
-      "l": 1,
+      "l": 0,
       "p": 0,
-      "units": -1.0,
-      "pct": 0.0
+      "units": 0.0,
+      "pct": null
      }
     },
     {
      "bucket": "12+",
      "spread": {
-      "w": 1,
-      "l": 1,
+      "w": 0,
+      "l": 0,
       "p": 0,
-      "units": -0.09,
-      "pct": 0.5
+      "units": 0.0,
+      "pct": null
      },
      "total": {
       "w": 0,
@@ -215,202 +215,57 @@
     }
    ],
    "spread_pct": {
-    "w": 2,
-    "l": 2,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": -0.18,
-    "pct": 0.5
+    "units": 0.0,
+    "pct": null
    },
    "total_pct": {
     "w": 0,
-    "l": 1,
+    "l": 0,
     "p": 0,
-    "units": -1.0,
-    "pct": 0.0
+    "units": 0.0,
+    "pct": null
    },
    "cum": [
     {
-     "date": "2026-12-23",
-     "sw": 2,
-     "sl": 1,
+     "date": "2026-12-27",
+     "sw": 0,
+     "sl": 0,
      "tw": 0,
-     "tl": 1,
-     "asw": 5,
-     "asl": 4,
-     "atw": 5,
-     "atl": 4
+     "tl": 0,
+     "asw": 0,
+     "asl": 0,
+     "atw": 0,
+     "atl": 0
     }
    ],
-   "mae_margin": 7.27,
-   "mae_total": 13.42,
-   "bias_margin": 4.51,
-   "bias_total": 0.96,
-   "su": 0.889
+   "mae_margin": 7.4,
+   "mae_total": 7.2,
+   "bias_margin": -7.4,
+   "bias_total": -7.2,
+   "su": 1.0
   },
-  "plays": [
-   {
-    "date": "2026-12-23",
-    "game": "NJIT Highlanders @ Wagner Seahawks",
-    "final": "69-71",
-    "kind": "Spread",
-    "pick": "Wagner Seahawks -2.5",
-    "edge": 5.4,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-12-23",
-    "game": "Idaho Vandals @ Arizona State Sun Devils",
-    "final": "60-72",
-    "kind": "Spread",
-    "pick": "Idaho Vandals +21.5",
-    "edge": 5.4,
-    "result": "W",
-    "units": 0.91
-   },
-   {
-    "date": "2026-12-23",
-    "game": "Idaho Vandals @ Arizona State Sun Devils",
-    "final": "60-72",
-    "kind": "Total",
-    "pick": "Over 145.5",
-    "edge": 5.0,
-    "result": "L",
-    "units": -1.0
-   },
-   {
-    "date": "2026-12-23",
-    "game": "St. John's Red Storm @ Seton Hall Pirates",
-    "final": "75-68",
-    "kind": "Spread",
-    "pick": "Seton Hall Pirates +8.5",
-    "edge": 3.0,
-    "result": "W",
-    "units": 0.91
-   }
-  ],
+  "plays": [],
   "games": [
    {
-    "away": "NJIT Highlanders",
-    "home": "Wagner Seahawks",
-    "final": "69-71",
-    "model_margin": 7.9,
-    "model_total": 130.9,
-    "line_spread": -2.5,
-    "line_total": 131.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 5.9,
-    "err_total": -9.1
-   },
-   {
-    "away": "Georgetown Hoyas",
-    "home": "UConn Huskies",
-    "final": "63-87",
-    "model_margin": 16.4,
-    "model_total": 150.2,
-    "line_spread": -15.5,
-    "line_total": 148.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -7.6,
-    "err_total": 0.2
-   },
-   {
-    "away": "Ohio Bobcats",
-    "home": "Robert Morris Colonials",
-    "final": "92-74",
-    "model_margin": -3.3,
-    "model_total": 147.0,
-    "line_spread": 5.5,
-    "line_total": 147.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 14.7,
-    "err_total": -19.0
-   },
-   {
-    "away": "New Mexico Lobos",
-    "home": "Boise State Broncos",
-    "final": "73-61",
-    "model_margin": -0.6,
-    "model_total": 163.5,
-    "line_spread": 3.5,
-    "line_total": 162.5,
-    "ats": "L",
-    "tot": "L",
-    "err_margin": 11.4,
-    "err_total": 29.5
-   },
-   {
-    "away": "Santa Clara Broncos",
-    "home": "Oregon State Beavers",
-    "final": "100-85",
-    "model_margin": 0.4,
-    "model_total": 170.0,
-    "line_spread": -2.5,
-    "line_total": 167.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 15.4,
-    "err_total": -15.0
-   },
-   {
-    "away": "SE Louisiana Lions",
-    "home": "Dayton Flyers",
-    "final": "54-71",
-    "model_margin": 16.3,
-    "model_total": 141.5,
-    "line_spread": -16.5,
-    "line_total": 142.5,
-    "ats": "L",
-    "tot": "W",
-    "err_margin": -0.7,
-    "err_total": 16.5
-   },
-   {
-    "away": "Marquette Golden Eagles",
-    "home": "Butler Bulldogs",
-    "final": "80-77",
-    "model_margin": -7.1,
-    "model_total": 147.3,
-    "line_spread": 8.5,
-    "line_total": 146.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -4.1,
-    "err_total": -9.7
-   },
-   {
-    "away": "Idaho Vandals",
-    "home": "Arizona State Sun Devils",
-    "final": "60-72",
-    "model_margin": 16.1,
-    "model_total": 150.5,
-    "line_spread": -21.5,
-    "line_total": 145.5,
-    "ats": "W",
-    "tot": "L",
-    "err_margin": 4.1,
-    "err_total": 18.5
-   },
-   {
-    "away": "St. John's Red Storm",
-    "home": "Seton Hall Pirates",
-    "final": "75-68",
-    "model_margin": -5.5,
-    "model_total": 139.7,
-    "line_spread": 8.5,
-    "line_total": 139.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": 1.5,
-    "err_total": -3.3
+    "away": "Our Lady of the Lake Saints",
+    "home": "Sam Houston Bearkats",
+    "final": "70-94",
+    "model_margin": 16.6,
+    "model_total": 156.8,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -7.4,
+    "err_total": -7.2
    }
   ]
  },
  "season": {
-  "games": 1726,
+  "games": 1727,
   "with_lines": 1664,
   "spread_all": {
    "w": 816,
@@ -725,6 +580,11 @@
    },
    {
     "date": "2026-12-23",
+    "spread": -59.82,
+    "total": -42.0
+   },
+   {
+    "date": "2026-12-27",
     "spread": -59.82,
     "total": -42.0
    }
@@ -1270,12 +1130,23 @@
     "asl": 848,
     "atw": 822,
     "atl": 842
+   },
+   {
+    "date": "2026-12-27",
+    "sw": 251,
+    "sl": 288,
+    "tw": 264,
+    "tl": 282,
+    "asw": 816,
+    "asl": 848,
+    "atw": 822,
+    "atl": 842
    }
   ],
   "mae_margin": 10.33,
   "mae_total": 13.87,
-  "bias_margin": -0.51,
-  "bias_total": 0.52,
+  "bias_margin": -0.52,
+  "bias_total": 0.51,
   "su": 0.746
  },
  "parlays": {

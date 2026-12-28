@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 12:32:27.888581",
+ "generated": "2026-12-27 17:29:20.613102",
  "data_through": "2026-12-23",
  "sigma_margin": 11.79,
  "sigma_total": 17.1,
@@ -1390,7 +1390,7 @@
     "Rodrigo Farias (16 mpg, auto 50%)",
     "Tim Hall Jr. (14 mpg, auto 50%)"
    ],
-   "line_spread": -7.5,
+   "line_spread": -6.5,
    "line_total": 143.5
   },
   {
@@ -1453,7 +1453,7 @@
     "Harry Beauchamp (24 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -13.5,
+   "line_spread": -14.5,
    "line_total": 156.5
   },
   {
@@ -1472,8 +1472,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -16.5,
-   "line_total": 153.5
+   "line_spread": -18.5,
+   "line_total": 152.5
   },
   {
    "game_id": "401921041",
@@ -1558,7 +1558,7 @@
    "out_away": [
     "Nicholas Errica (22 mpg, auto 50%)"
    ],
-   "line_spread": -13.5,
+   "line_spread": -12.5,
    "line_total": 144.5
   },
   {
