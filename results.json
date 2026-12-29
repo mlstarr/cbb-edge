@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28 00:11",
+ "generated": "2026-12-28 17:09",
  "yesterday": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "summary": {
-   "games": 1,
-   "with_lines": 0,
+   "games": 4,
+   "with_lines": 1,
    "spread_all": {
     "w": 0,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": -1.0,
+    "pct": 0.0
    },
    "spread_edge": {
     "w": 0,
@@ -20,11 +20,11 @@
     "pct": null
    },
    "total_all": {
-    "w": 0,
+    "w": 1,
     "l": 0,
     "p": 0,
-    "units": 0.0,
-    "pct": null
+    "units": 0.91,
+    "pct": 1.0
    },
    "total_edge": {
     "w": 0,
@@ -38,10 +38,10 @@
      "bucket": "0-2",
      "spread": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      },
      "total": {
       "w": 0,
@@ -61,11 +61,11 @@
       "pct": null
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
@@ -122,7 +122,7 @@
    ],
    "curve": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "spread": 0.0,
      "total": 0.0
     }
@@ -132,10 +132,10 @@
      "bucket": "<3",
      "spread": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      },
      "total": {
       "w": 0,
@@ -155,11 +155,11 @@
       "pct": null
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
@@ -230,48 +230,87 @@
    },
    "cum": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "sw": 0,
      "sl": 0,
      "tw": 0,
      "tl": 0,
      "asw": 0,
-     "asl": 0,
-     "atw": 0,
+     "asl": 1,
+     "atw": 1,
      "atl": 0
     }
    ],
-   "mae_margin": 7.4,
-   "mae_total": 7.2,
-   "bias_margin": -7.4,
-   "bias_total": -7.2,
+   "mae_margin": 15.67,
+   "mae_total": 14.2,
+   "bias_margin": 2.23,
+   "bias_total": 4.6,
    "su": 1.0
   },
   "plays": [],
   "games": [
    {
-    "away": "Our Lady of the Lake Saints",
-    "home": "Sam Houston Bearkats",
-    "final": "70-94",
-    "model_margin": 16.6,
-    "model_total": 156.8,
+    "away": "Charleston Southern Buccaneers",
+    "home": "Old Dominion Monarchs",
+    "final": "83-84",
+    "model_margin": 14.0,
+    "model_total": 147.8,
+    "line_spread": -12.5,
+    "line_total": 144.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 13.0,
+    "err_total": -19.2
+   },
+   {
+    "away": "Southern New Orleans Knights",
+    "home": "Southern Jaguars",
+    "final": "67-89",
+    "model_margin": 1.8,
+    "model_total": 156.9,
     "line_spread": null,
     "line_total": null,
     "ats": "",
     "tot": "",
-    "err_margin": -7.4,
-    "err_total": -7.2
+    "err_margin": -20.2,
+    "err_total": 0.9
+   },
+   {
+    "away": "College of Biblical Studies Ambassadors",
+    "home": "Grambling Tigers",
+    "final": "70-77",
+    "model_margin": 29.8,
+    "model_total": 166.2,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": 22.8,
+    "err_total": 19.2
+   },
+   {
+    "away": "Florida Tech Panthers",
+    "home": "Florida Gulf Coast Eagles",
+    "final": "55-78",
+    "model_margin": 16.3,
+    "model_total": 150.5,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -6.7,
+    "err_total": 17.5
    }
   ]
  },
  "season": {
-  "games": 1727,
-  "with_lines": 1664,
+  "games": 1731,
+  "with_lines": 1665,
   "spread_all": {
    "w": 816,
-   "l": 848,
+   "l": 849,
    "p": 0,
-   "units": -106.18,
+   "units": -107.18,
    "pct": 0.49
   },
   "spread_edge": {
@@ -282,10 +321,10 @@
    "pct": 0.466
   },
   "total_all": {
-   "w": 822,
+   "w": 823,
    "l": 842,
    "p": 0,
-   "units": -94.73,
+   "units": -93.82,
    "pct": 0.494
   },
   "total_edge": {
@@ -300,10 +339,10 @@
     "bucket": "0-2",
     "spread": {
      "w": 392,
-     "l": 410,
+     "l": 411,
      "p": 0,
-     "units": -53.64,
-     "pct": 0.489
+     "units": -54.64,
+     "pct": 0.488
     },
     "total": {
      "w": 309,
@@ -323,11 +362,11 @@
      "pct": 0.538
     },
     "total": {
-     "w": 249,
+     "w": 250,
      "l": 252,
      "p": 0,
-     "units": -25.64,
-     "pct": 0.497
+     "units": -24.73,
+     "pct": 0.498
     }
    },
    {
@@ -587,6 +626,11 @@
     "date": "2026-12-27",
     "spread": -59.82,
     "total": -42.0
+   },
+   {
+    "date": "2026-12-28",
+    "spread": -59.82,
+    "total": -42.0
    }
   ],
   "pbuckets": [
@@ -594,10 +638,10 @@
     "bucket": "<3",
     "spread": {
      "w": 340,
-     "l": 347,
+     "l": 348,
      "p": 0,
-     "units": -37.91,
-     "pct": 0.495
+     "units": -38.91,
+     "pct": 0.494
     },
     "total": {
      "w": 364,
@@ -617,11 +661,11 @@
      "pct": 0.512
     },
     "total": {
-     "w": 158,
+     "w": 159,
      "l": 164,
      "p": 0,
-     "units": -20.36,
-     "pct": 0.491
+     "units": -19.45,
+     "pct": 0.492
     }
    },
    {
@@ -1141,13 +1185,24 @@
     "asl": 848,
     "atw": 822,
     "atl": 842
+   },
+   {
+    "date": "2026-12-28",
+    "sw": 251,
+    "sl": 288,
+    "tw": 264,
+    "tl": 282,
+    "asw": 816,
+    "asl": 849,
+    "atw": 823,
+    "atl": 842
    }
   ],
-  "mae_margin": 10.33,
+  "mae_margin": 10.34,
   "mae_total": 13.87,
-  "bias_margin": -0.52,
-  "bias_total": 0.51,
-  "su": 0.746
+  "bias_margin": -0.51,
+  "bias_total": 0.52,
+  "su": 0.747
  },
  "parlays": {
   "days": [
@@ -1227,8 +1282,8 @@
       "Over 150.5 (Samford/Presbyterian) L",
       "Cal State Fullerton Titans +22.5 L",
       "Campbell Fighting Camels -6.5 L",
-      "Merrimack Warriors +27.5 L",
-      "North Carolina Tar Heels +2.5 W"
+      "North Carolina Tar Heels +2.5 W",
+      "Merrimack Warriors +27.5 L"
      ]
     }
    },
@@ -1403,8 +1458,8 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Fresno State Bulldogs -6.5 L",
       "Over 152.5 (Virginia/UCF) L",
+      "Fresno State Bulldogs -6.5 L",
       "San Diego State Aztecs +6.5 W"
      ]
     },
@@ -1413,8 +1468,8 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
-      "Fresno State Bulldogs -6.5 L",
       "Over 152.5 (Virginia/UCF) L",
+      "Fresno State Bulldogs -6.5 L",
       "San Diego State Aztecs +6.5 W",
       "Over 143.5 (NC/Ole) W",
       "Over 144.5 (Radford/UNC) W",
@@ -1500,8 +1555,8 @@
       "Over 149.5 (Samford/Chattanooga) W",
       "Over 145.5 (Oklahoma/SMU) L",
       "Over 145.5 (Portland/Long) W",
-      "Over 147.5 (Southern/Ole) L",
-      "Over 155.5 (Central/Arkansas) L"
+      "Over 155.5 (Central/Arkansas) L",
+      "Over 147.5 (Southern/Ole) L"
      ]
     }
    },
@@ -1601,6 +1656,14 @@
    "market_m": 8.13,
    "model_t": 13.13,
    "market_t": 13.02
+  },
+  {
+   "week": "2026-12-28",
+   "n": 1,
+   "model_m": 13.0,
+   "market_m": 11.5,
+   "model_t": 19.2,
+   "market_t": 22.5
   }
  ],
  "model_only": {
@@ -1880,7 +1943,7 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 1553,
+  "n_games": 1554,
   "spread": {
    "n": 493,
    "avg": 0.57,
