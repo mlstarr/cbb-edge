@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-28 20:23",
+ "generated": "2026-12-29 00:33",
  "yesterday": {
   "date": "2026-12-28",
   "summary": {
-   "games": 14,
-   "with_lines": 9,
+   "games": 16,
+   "with_lines": 11,
    "spread_all": {
     "w": 3,
-    "l": 6,
+    "l": 8,
     "p": 0,
-    "units": -3.27,
-    "pct": 0.333
+    "units": -5.27,
+    "pct": 0.273
    },
    "spread_edge": {
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "units": -1.0,
+    "units": -2.0,
     "pct": 0.0
    },
    "total_all": {
-    "w": 4,
-    "l": 5,
+    "w": 5,
+    "l": 6,
     "p": 0,
-    "units": -1.36,
-    "pct": 0.444
+    "units": -1.45,
+    "pct": 0.455
    },
    "total_edge": {
     "w": 1,
@@ -38,17 +38,17 @@
      "bucket": "0-2",
      "spread": {
       "w": 2,
-      "l": 4,
+      "l": 5,
       "p": 0,
-      "units": -2.18,
-      "pct": 0.333
+      "units": -3.18,
+      "pct": 0.286
      },
      "total": {
       "w": 1,
-      "l": 3,
+      "l": 4,
       "p": 0,
-      "units": -2.09,
-      "pct": 0.25
+      "units": -3.09,
+      "pct": 0.2
      }
     },
     {
@@ -61,21 +61,21 @@
       "pct": 0.333
      },
      "total": {
-      "w": 2,
+      "w": 3,
       "l": 1,
       "p": 0,
-      "units": 0.82,
-      "pct": 0.667
+      "units": 1.73,
+      "pct": 0.75
      }
     },
     {
      "bucket": "4-6",
      "spread": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      },
      "total": {
       "w": 1,
@@ -123,7 +123,7 @@
    "curve": [
     {
      "date": "2026-12-28",
-     "spread": -1.0,
+     "spread": -2.0,
      "total": -0.09
     }
    ],
@@ -132,17 +132,17 @@
      "bucket": "<3",
      "spread": {
       "w": 2,
-      "l": 4,
+      "l": 5,
       "p": 0,
-      "units": -2.18,
-      "pct": 0.333
+      "units": -3.18,
+      "pct": 0.286
      },
      "total": {
       "w": 1,
-      "l": 3,
+      "l": 4,
       "p": 0,
-      "units": -2.09,
-      "pct": 0.25
+      "units": -3.09,
+      "pct": 0.2
      }
     },
     {
@@ -155,11 +155,11 @@
       "pct": 0.5
      },
      "total": {
-      "w": 2,
+      "w": 3,
       "l": 1,
       "p": 0,
-      "units": 0.82,
-      "pct": 0.667
+      "units": 1.73,
+      "pct": 0.75
      }
     },
     {
@@ -183,10 +183,10 @@
      "bucket": "9-12",
      "spread": {
       "w": 0,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": -1.0,
+      "pct": 0.0
      },
      "total": {
       "w": 1,
@@ -216,9 +216,9 @@
    ],
    "spread_pct": {
     "w": 0,
-    "l": 1,
+    "l": 2,
     "p": 0,
-    "units": -1.0,
+    "units": -2.0,
     "pct": 0.0
    },
    "total_pct": {
@@ -232,19 +232,19 @@
     {
      "date": "2026-12-28",
      "sw": 0,
-     "sl": 1,
+     "sl": 2,
      "tw": 1,
      "tl": 1,
      "asw": 3,
-     "asl": 6,
-     "atw": 4,
-     "atl": 5
+     "asl": 8,
+     "atw": 5,
+     "atl": 6
     }
    ],
-   "mae_margin": 12.26,
-   "mae_total": 10.11,
-   "bias_margin": -0.03,
-   "bias_total": 4.36,
+   "mae_margin": 11.7,
+   "mae_total": 9.89,
+   "bias_margin": -0.14,
+   "bias_total": 4.59,
    "su": 1.0
   },
   "plays": [
@@ -265,6 +265,16 @@
     "kind": "Total",
     "pick": "Over 151.5",
     "edge": 4.6,
+    "result": "L",
+    "units": -1.0
+   },
+   {
+    "date": "2026-12-28",
+    "game": "Cornell Big Red @ Washington Huskies",
+    "final": "64-85",
+    "kind": "Spread",
+    "pick": "Cornell Big Red +16.5",
+    "edge": 4.2,
     "result": "L",
     "units": -1.0
    },
@@ -318,6 +328,19 @@
     "tot": "W",
     "err_margin": -9.6,
     "err_total": 0.4
+   },
+   {
+    "away": "Cornell Big Red",
+    "home": "Washington Huskies",
+    "final": "64-85",
+    "model_margin": 12.3,
+    "model_total": 163.5,
+    "line_spread": -16.5,
+    "line_total": 162.5,
+    "ats": "L",
+    "tot": "L",
+    "err_margin": -8.7,
+    "err_total": 14.5
    },
    {
     "away": "Campbell Fighting Camels",
@@ -398,6 +421,32 @@
     "err_total": 7.1
    },
    {
+    "away": "Incarnate Word Cardinals",
+    "home": "Arizona Wildcats",
+    "final": "61-91",
+    "model_margin": 36.9,
+    "model_total": 149.9,
+    "line_spread": -36.5,
+    "line_total": 153.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 6.9,
+    "err_total": -2.1
+   },
+   {
+    "away": "Florida Tech Panthers",
+    "home": "Florida Gulf Coast Eagles",
+    "final": "55-78",
+    "model_margin": 16.3,
+    "model_total": 150.5,
+    "line_spread": null,
+    "line_total": null,
+    "ats": "",
+    "tot": "",
+    "err_margin": -6.7,
+    "err_total": 17.5
+   },
+   {
     "away": "Southern New Orleans Knights",
     "home": "Southern Jaguars",
     "final": "67-89",
@@ -448,44 +497,31 @@
     "tot": "",
     "err_margin": -17.2,
     "err_total": 12.6
-   },
-   {
-    "away": "Florida Tech Panthers",
-    "home": "Florida Gulf Coast Eagles",
-    "final": "55-78",
-    "model_margin": 16.3,
-    "model_total": 150.5,
-    "line_spread": null,
-    "line_total": null,
-    "ats": "",
-    "tot": "",
-    "err_margin": -6.7,
-    "err_total": 17.5
    }
   ]
  },
  "season": {
-  "games": 1741,
-  "with_lines": 1673,
+  "games": 1743,
+  "with_lines": 1675,
   "spread_all": {
    "w": 819,
-   "l": 854,
+   "l": 856,
    "p": 0,
-   "units": -109.45,
-   "pct": 0.49
+   "units": -111.45,
+   "pct": 0.489
   },
   "spread_edge": {
    "w": 251,
-   "l": 289,
+   "l": 290,
    "p": 0,
-   "units": -60.82,
-   "pct": 0.465
+   "units": -61.82,
+   "pct": 0.464
   },
   "total_all": {
-   "w": 826,
-   "l": 847,
+   "w": 827,
+   "l": 848,
    "p": 0,
-   "units": -96.09,
+   "units": -96.18,
    "pct": 0.494
   },
   "total_edge": {
@@ -500,17 +536,17 @@
     "bucket": "0-2",
     "spread": {
      "w": 394,
-     "l": 414,
+     "l": 415,
      "p": 0,
-     "units": -55.82,
-     "pct": 0.488
+     "units": -56.82,
+     "pct": 0.487
     },
     "total": {
      "w": 310,
-     "l": 311,
+     "l": 312,
      "p": 0,
-     "units": -29.18,
-     "pct": 0.499
+     "units": -30.18,
+     "pct": 0.498
     }
    },
    {
@@ -523,21 +559,21 @@
      "pct": 0.537
     },
     "total": {
-     "w": 251,
+     "w": 252,
      "l": 253,
      "p": 0,
-     "units": -24.82,
-     "pct": 0.498
+     "units": -23.91,
+     "pct": 0.499
     }
    },
    {
     "bucket": "4-6",
     "spread": {
      "w": 84,
-     "l": 133,
+     "l": 134,
      "p": 0,
-     "units": -56.64,
-     "pct": 0.387
+     "units": -57.64,
+     "pct": 0.385
     },
     "total": {
      "w": 142,
@@ -790,7 +826,7 @@
    },
    {
     "date": "2026-12-28",
-    "spread": -60.82,
+    "spread": -61.82,
     "total": -42.09
    }
   ],
@@ -799,17 +835,17 @@
     "bucket": "<3",
     "spread": {
      "w": 342,
-     "l": 351,
+     "l": 352,
      "p": 0,
-     "units": -40.09,
-     "pct": 0.494
+     "units": -41.09,
+     "pct": 0.493
     },
     "total": {
      "w": 365,
-     "l": 365,
+     "l": 366,
      "p": 0,
-     "units": -33.18,
-     "pct": 0.5
+     "units": -34.18,
+     "pct": 0.499
     }
    },
    {
@@ -822,11 +858,11 @@
      "pct": 0.512
     },
     "total": {
-     "w": 160,
+     "w": 161,
      "l": 165,
      "p": 0,
-     "units": -19.55,
-     "pct": 0.492
+     "units": -18.64,
+     "pct": 0.494
     }
    },
    {
@@ -850,10 +886,10 @@
     "bucket": "9-12",
     "spread": {
      "w": 86,
-     "l": 89,
+     "l": 90,
      "p": 0,
-     "units": -10.82,
-     "pct": 0.491
+     "units": -11.82,
+     "pct": 0.489
     },
     "total": {
      "w": 89,
@@ -883,9 +919,9 @@
   ],
   "spread_pct": {
    "w": 267,
-   "l": 297,
+   "l": 298,
    "p": 0,
-   "units": -54.27,
+   "units": -55.27,
    "pct": 0.473
   },
   "total_pct": {
@@ -1350,20 +1386,20 @@
    {
     "date": "2026-12-28",
     "sw": 251,
-    "sl": 289,
+    "sl": 290,
     "tw": 265,
     "tl": 283,
     "asw": 819,
-    "asl": 854,
-    "atw": 826,
-    "atl": 847
+    "asl": 856,
+    "atw": 827,
+    "atl": 848
    }
   ],
   "mae_margin": 10.34,
-  "mae_total": 13.84,
+  "mae_total": 13.83,
   "bias_margin": -0.51,
-  "bias_total": 0.54,
-  "su": 0.748
+  "bias_total": 0.55,
+  "su": 0.749
  },
  "parlays": {
   "days": [
@@ -1456,8 +1492,8 @@
      "result": "W",
      "pnl": 2.64,
      "legs": [
-      "Belmont Bruins +1.5 W",
-      "Over 165.5 (Queens/Sacred) W"
+      "Over 165.5 (Queens/Sacred) W",
+      "Belmont Bruins +1.5 W"
      ]
     },
     "lotto": {
@@ -1465,8 +1501,8 @@
      "result": "W",
      "pnl": 43.86,
      "legs": [
-      "Belmont Bruins +1.5 W",
       "Over 165.5 (Queens/Sacred) W",
+      "Belmont Bruins +1.5 W",
       "Winthrop Eagles +22.5 W",
       "Over 153.5 (Santa/McNeese) W",
       "Over 145.5 (Denver/Utah) W",
@@ -1689,8 +1725,8 @@
       "Over 149.5 (Samford/Chattanooga) W",
       "Over 145.5 (Oklahoma/SMU) L",
       "Over 145.5 (Portland/Long) W",
-      "Over 147.5 (Southern/Ole) L",
-      "Over 155.5 (Central/Arkansas) L"
+      "Over 155.5 (Central/Arkansas) L",
+      "Over 147.5 (Southern/Ole) L"
      ]
     }
    },
@@ -1728,8 +1764,8 @@
      "result": "L",
      "pnl": -1.0,
      "legs": [
-      "Over 138.5 (West/Tarleton) W",
-      "Over 151.5 (Washington/LSU) L"
+      "Cornell Big Red +16.5 L",
+      "Over 138.5 (West/Tarleton) W"
      ]
     },
     "lotto": {
@@ -1737,22 +1773,22 @@
      "result": "L",
      "pnl": -0.25,
      "legs": [
+      "Cornell Big Red +16.5 L",
       "Over 138.5 (West/Tarleton) W",
       "Over 151.5 (Washington/LSU) L",
       "Campbell Fighting Camels +18.5 L",
       "Kentucky Wildcats -30.5 L",
       "UL Monroe Warhawks +27.5 W",
-      "Over 144.5 (Charleston/Old) W",
-      "Over 141.5 (Jackson/Ole) W",
-      "Mississippi Valley State Delta Devils +37.5 L"
+      "Under 153.5 (Incarnate/Arizona) W",
+      "Over 144.5 (Charleston/Old) W"
      ]
     }
    }
   ],
   "small": {
    "n": 41,
-   "hit": 5,
-   "units": -19.46
+   "hit": 6,
+   "units": -12.51
   },
   "lotto": {
    "n": 41,
@@ -1820,11 +1856,11 @@
   },
   {
    "week": "2026-12-28",
-   "n": 9,
-   "model_m": 9.16,
-   "market_m": 8.61,
-   "model_t": 9.0,
-   "market_t": 9.17
+   "n": 11,
+   "model_m": 8.91,
+   "market_m": 8.05,
+   "model_t": 8.87,
+   "market_t": 8.86
   }
  ],
  "model_only": {
@@ -2104,7 +2140,7 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 1562,
+  "n_games": 1564,
   "spread": {
    "n": 493,
    "avg": 0.57,
@@ -2118,15 +2154,15 @@
    }
   },
   "total": {
-   "n": 479,
-   "avg": 0.32,
-   "beat": 0.415,
-   "lost": 0.305,
+   "n": 480,
+   "avg": 0.33,
+   "beat": 0.417,
+   "lost": 0.304,
    "at_open": {
     "w": 246,
-    "l": 233,
-    "pct": 0.514,
-    "units": -9.36
+    "l": 234,
+    "pct": 0.512,
+    "units": -10.36
    }
   },
   "spread_split": {
@@ -2160,12 +2196,12 @@
   },
   "total_split": {
    "market moved toward us": {
-    "n": 199,
+    "n": 200,
     "rec": {
      "w": 113,
-     "l": 86,
-     "pct": 0.568,
-     "units": 16.73
+     "l": 87,
+     "pct": 0.565,
+     "units": 15.73
     }
    },
    "no move": {
@@ -2188,36 +2224,36 @@
    }
   },
   "moves_spread": {
-   "n": 238,
+   "n": 239,
    "follow": {
-    "w": 120,
+    "w": 121,
     "l": 118,
-    "pct": 0.504,
-    "units": -8.91
+    "pct": 0.506,
+    "units": -8.0
    },
    "fade": {
     "w": 118,
-    "l": 120,
-    "pct": 0.496,
-    "units": -12.73
+    "l": 121,
+    "pct": 0.494,
+    "units": -13.73
    },
-   "z": 0.13
+   "z": 0.19
   },
   "moves_total": {
-   "n": 469,
+   "n": 471,
    "follow": {
     "w": 229,
-    "l": 240,
-    "pct": 0.488,
-    "units": -31.82
+    "l": 242,
+    "pct": 0.486,
+    "units": -33.82
    },
    "fade": {
-    "w": 240,
+    "w": 242,
     "l": 229,
-    "pct": 0.512,
-    "units": -10.82
+    "pct": 0.514,
+    "units": -9.0
    },
-   "z": -0.51
+   "z": -0.6
   },
   "verdict": "Large line moves show no reliable tendency to continue or revert yet (sample too small).",
   "note": "Open = first line the job saw, close = last one before tip (3 snapshots a day, so approximate). CLV above 0 means the market later moved our way. Free feeds carry no ticket/handle percentages, so the public side cannot be identified directly; this tests whether line moves themselves continue or revert."
