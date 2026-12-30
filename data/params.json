@@ -9,22 +9,35 @@
  "s": 1.0186406859368358,
  "s_pace": 0.9737290023333527,
  "s_ftp": 0.7727900173194877,
- "tot_bias": 13.73857756202582,
- "margin_bias": 0.7134600461107689,
+ "tot_bias": 13.216,
+ "margin_bias": 1.401,
  "ppp_scale": 0.9235705684211846,
  "hca_scale": 1.0,
  "k_off": 0.32,
  "k_opp": 0.04,
- "sigma_margin": 11.79,
- "sigma_total": 17.1,
+ "sigma_margin": 12.64,
+ "sigma_total": 17.18,
  "early_margin": 2.4,
  "early_total": 1.0,
  "early_full_days": 10,
  "early_end_days": 14,
- "margin_stretch": 1.05,
+ "margin_stretch": 1.0815,
  "recal": {
-  "last": "2026-12-02",
-  "history": []
+  "last": "2026-12-30",
+  "history": [
+   {
+    "date": "2026-12-30",
+    "n": 987,
+    "resid_margin": 1.16,
+    "resid_total": -0.84,
+    "slope": 1.082,
+    "margin_bias": 1.401,
+    "tot_bias": 13.216,
+    "margin_stretch": 1.0815,
+    "sigma_margin": 12.64,
+    "sigma_total": 17.18
+   }
+  ]
  },
  "k_conf": 0.25,
  "k_tr": 1.2,
