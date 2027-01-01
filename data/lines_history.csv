@@ -5431,3 +5431,48 @@ game_id,date,home_id,away_id,home,away,neutral,spread_home,total,provider,fetche
 401924031,2027-01-01,2344,2127,Longwood Lancers,Charleston Southern Buccaneers,False,-5.5,163.5,DraftKings,2027-01-01T07:26
 401922527,2027-01-01,2057,82,Belmont Bruins,UIC Flames,False,1.5,136.5,DraftKings,2027-01-01T07:26
 401924768,2027-01-02,2520,2217,Rider Broncs,Fairfield Stags,False,9.5,139.5,DraftKings,2027-01-01T07:26
+401924031,2027-01-01,2344,2127,Longwood Lancers,Charleston Southern Buccaneers,False,-4.5,162.5,DraftKings,2027-01-01T21:39
+401922527,2027-01-01,2057,82,Belmont Bruins,UIC Flames,False,1.5,134.5,DraftKings,2027-01-01T21:39
+401924768,2027-01-02,2520,2217,Rider Broncs,Fairfield Stags,False,9.5,138.5,DraftKings,2027-01-01T21:39
+401922769,2027-01-02,66,12,Iowa State Cyclones,Arizona Wildcats,False,-4.5,150.5,DraftKings,2027-01-01T21:39
+401922774,2027-01-02,2132,2641,Cincinnati Bearcats,Texas Tech Red Raiders,False,-1.5,136.5,DraftKings,2027-01-01T21:39
+401922772,2027-01-02,239,2306,Baylor Bears,Kansas State Wildcats,False,-15.5,152.5,DraftKings,2027-01-01T21:39
+401921898,2027-01-02,2509,164,Purdue Boilermakers,Rutgers Scarlet Knights,False,-8.5,152.5,DraftKings,2027-01-01T21:39
+401921893,2027-01-02,2294,194,Iowa Hawkeyes,Ohio State Buckeyes,False,-3.5,140.5,DraftKings,2027-01-01T21:39
+401920585,2027-01-02,2752,2550,Xavier Musketeers,Seton Hall Pirates,False,-8.5,140.5,DraftKings,2027-01-01T21:39
+401918105,2027-01-02,183,59,Syracuse Orange,Georgia Tech Yellow Jackets,False,-16.5,149.5,DraftKings,2027-01-01T21:39
+401905219,2027-01-02,2097,119,Campbell Fighting Camels,Towson Tigers,False,-1.5,139.5,DraftKings,2027-01-01T21:39
+401927217,2027-01-02,2670,2184,VCU Rams,Duquesne Dukes,False,-13.5,142.5,DraftKings,2027-01-01T21:39
+401902308,2027-01-02,145,61,Ole Miss Rebels,Georgia Bulldogs,False,-8.5,148.5,DraftKings,2027-01-01T21:39
+401918104,2027-01-02,152,228,NC State Wolfpack,Clemson Tigers,False,-7.5,140.5,DraftKings,2027-01-01T21:39
+401911839,2027-01-02,2643,236,The Citadel Bulldogs,Chattanooga Mocs,False,8.5,143.5,DraftKings,2027-01-01T21:39
+401922776,2027-01-02,2305,277,Kansas Jayhawks,West Virginia Mountaineers,False,-7.5,147.5,DraftKings,2027-01-01T21:39
+401921782,2027-01-02,84,30,Indiana Hoosiers,USC Trojans,False,-6.5,154.5,DraftKings,2027-01-01T21:39
+401918103,2027-01-02,221,2390,Pittsburgh Panthers,Miami Hurricanes,False,5.5,150.5,DraftKings,2027-01-01T21:39
+401921897,2027-01-02,213,2483,Penn State Nittany Lions,Oregon Ducks,False,1.5,154.5,DraftKings,2027-01-01T21:39
+401921895,2027-01-02,130,264,Michigan Wolverines,Washington Huskies,False,-11.5,162.5,DraftKings,2027-01-01T21:39
+401920584,2027-01-02,305,2507,DePaul Blue Demons,Providence Friars,False,-1.5,137.5,DraftKings,2027-01-01T21:39
+401918100,2027-01-02,150,25,Duke Blue Devils,California Golden Bears,False,-16.5,145.5,DraftKings,2027-01-01T21:39
+401902304,2027-01-02,99,2579,LSU Tigers,South Carolina Gamecocks,False,-12.5,149.5,DraftKings,2027-01-01T21:39
+401918106,2027-01-02,154,259,Wake Forest Demon Deacons,Virginia Tech Hokies,False,-1.5,152.5,DraftKings,2027-01-01T21:39
+401921896,2027-01-02,158,127,Nebraska Cornhuskers,Michigan State Spartans,False,-3.5,149.5,DraftKings,2027-01-01T21:39
+401902306,2027-01-02,201,96,Oklahoma Sooners,Kentucky Wildcats,False,1.5,142.5,DraftKings,2027-01-01T21:39
+401922775,2027-01-02,2116,254,UCF Knights,Utah Utes,False,-11.5,148.5,DraftKings,2027-01-01T21:39
+401918107,2027-01-02,103,153,Boston College Eagles,North Carolina Tar Heels,False,1.5,146.5,DraftKings,2027-01-01T21:39
+401902303,2027-01-02,8,142,Arkansas Razorbacks,Missouri Tigers,False,-7.5,152.5,DraftKings,2027-01-01T21:39
+401911422,2027-01-02,23,62,San José State Spartans,Hawai'i Rainbow Warriors,False,-3.5,147.5,DraftKings,2027-01-01T21:39
+401902310,2027-01-02,251,57,Texas Longhorns,Florida Gators,False,-2.5,155.5,DraftKings,2027-01-01T21:39
+401918102,2027-01-02,258,2567,Virginia Cavaliers,SMU Mustangs,False,-14.5,150.5,DraftKings,2027-01-01T21:39
+401921894,2027-01-02,120,26,Maryland Terrapins,UCLA Bruins,False,5.5,147.5,DraftKings,2027-01-01T21:39
+401918101,2027-01-02,97,24,Louisville Cardinals,Stanford Cardinal,False,-11.5,139.5,DraftKings,2027-01-01T21:39
+401902305,2027-01-02,344,333,Mississippi State Bulldogs,Alabama Crimson Tide,False,1.5,164.5,DraftKings,2027-01-01T21:39
+401917597,2027-01-03,279,2541,Pacific Tigers,Santa Clara Broncos,False,4.5,151.5,DraftKings,2027-01-01T21:39
+401921836,2027-01-03,275,356,Wisconsin Badgers,Illinois Fighting Illini,False,13.5,167.5,DraftKings,2027-01-01T21:39
+401922773,2027-01-03,248,2628,Houston Cougars,TCU Horned Frogs,False,-13.5,143.5,DraftKings,2027-01-01T21:39
+401902309,2027-01-03,2633,238,Tennessee Volunteers,Vanderbilt Commodores,False,2.5,145.5,DraftKings,2027-01-01T21:39
+401922771,2027-01-03,197,38,Oklahoma State Cowboys,Colorado Buffaloes,False,-12.5,155.5,DraftKings,2027-01-01T21:39
+401902307,2027-01-03,245,2,Texas A&M Aggies,Auburn Tigers,False,-4.5,165.5,DraftKings,2027-01-01T21:39
+401922770,2027-01-03,9,252,Arizona State Sun Devils,BYU Cougars,False,1.5,152.5,DraftKings,2027-01-01T21:39
+401917596,2027-01-03,2547,2351,Seattle U Redhawks,Loyola Marymount Lions,False,-12.5,143.5,DraftKings,2027-01-01T21:39
+401917595,2027-01-03,2608,301,Saint Mary's Gaels,San Diego Toreros,False,-11.5,152.5,DraftKings,2027-01-01T21:39
+401917392,2027-01-03,16,2934,Sacramento State Hornets,Cal State Bakersfield Roadrunners,False,-2.5,155.5,DraftKings,2027-01-01T21:39
