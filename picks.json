@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 14:18:06.965130",
+ "generated": "2026-12-31 18:46:52.962987",
  "data_through": "2026-12-30",
  "sigma_margin": 12.64,
  "sigma_total": 17.18,
@@ -3104,7 +3104,7 @@
    "out_away": [
     "Phoenix Glassnor (19 mpg, auto 50%)"
    ],
-   "line_spread": -4.5,
+   "line_spread": -3.5,
    "line_total": 131.5
   },
   {
@@ -3230,7 +3230,7 @@
    "out_home": [],
    "out_away": [],
    "line_spread": 9.5,
-   "line_total": 139.5
+   "line_total": 140.5
   },
   {
    "game_id": "401911711",
@@ -3250,8 +3250,8 @@
     "Afan Trnka (26 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 8.5,
-   "line_total": 149.5
+   "line_spread": 9.5,
+   "line_total": 150.5
   },
   {
    "game_id": "401927753",
@@ -3271,8 +3271,8 @@
     "William Berg (27 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -9.5,
-   "line_total": 146.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401924727",
@@ -3294,8 +3294,8 @@
    "out_away": [
     "Anthony Nimani (26 mpg, auto 50%)"
    ],
-   "line_spread": -32.5,
-   "line_total": 167.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401913427",
@@ -3313,8 +3313,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": -6.5,
-   "line_total": 154.5
+   "line_spread": -5.5,
+   "line_total": 155.5
   },
   {
    "game_id": "401920583",
@@ -3336,8 +3336,8 @@
     "Nik Khamenia (19 mpg, auto 50%)",
     "Solo Ball (17 mpg, auto 50%)"
    ],
-   "line_spread": 8.5,
-   "line_total": 143.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401927752",
@@ -3357,8 +3357,8 @@
    "out_away": [
     "Jordi Rodriguez-Stegemeijer (15 mpg, auto 50%)"
    ],
-   "line_spread": 2.5,
-   "line_total": 151.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917388",
@@ -3378,8 +3378,8 @@
     "JJ Gray (17 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": 9.5,
-   "line_total": 144.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401913428",
@@ -3402,8 +3402,8 @@
    "out_away": [
     "Manning Shareef (21 mpg, auto 50%)"
    ],
-   "line_spread": -5.5,
-   "line_total": 144.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401905605",
@@ -3421,8 +3421,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 1.5,
-   "line_total": 157.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401929147",
@@ -3465,8 +3465,8 @@
    "out_away": [
     "Nigel James Jr. (26 mpg, auto 50%)"
    ],
-   "line_spread": -1.5,
-   "line_total": 147.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917387",
@@ -3490,8 +3490,8 @@
     "Treysen Eaglestaff (26 mpg, auto 50%)",
     "Tom Beattie (22 mpg, auto 50%)"
    ],
-   "line_spread": -6.5,
-   "line_total": 165.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917386",
@@ -3514,8 +3514,8 @@
    "out_away": [
     "Guzman Vasilic (25 mpg, auto 50%)"
    ],
-   "line_spread": -1.5,
-   "line_total": 162.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401913426",
@@ -3538,8 +3538,8 @@
    "out_away": [
     "Juok Riak (15 mpg, auto 50%)"
    ],
-   "line_spread": -5.5,
-   "line_total": 149.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401905604",
@@ -3559,8 +3559,8 @@
     "Naas Cunningham (28 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -1.5,
-   "line_total": 139.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401911547",
@@ -3578,8 +3578,8 @@
    "miss_away": 0.0,
    "out_home": [],
    "out_away": [],
-   "line_spread": 4.5,
-   "line_total": 139.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401922259",
@@ -3600,8 +3600,8 @@
     "Tim Hall Jr. (14 mpg, auto 50%)"
    ],
    "out_away": [],
-   "line_spread": -1.5,
-   "line_total": 148.5
+   "line_spread": null,
+   "line_total": null
   },
   {
    "game_id": "401917975",
