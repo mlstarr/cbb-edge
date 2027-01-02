@@ -1,63 +1,63 @@
 {
- "generated": "2027-01-01 14:40",
+ "generated": "2027-01-01 18:47",
  "yesterday": {
   "date": "2027-01-01",
   "summary": {
-   "games": 6,
-   "with_lines": 6,
+   "games": 11,
+   "with_lines": 11,
    "spread_all": {
-    "w": 3,
-    "l": 3,
+    "w": 7,
+    "l": 4,
     "p": 0,
-    "units": -0.27,
-    "pct": 0.5
+    "units": 2.36,
+    "pct": 0.636
    },
    "spread_edge": {
-    "w": 1,
+    "w": 2,
     "l": 0,
     "p": 0,
-    "units": 0.91,
+    "units": 1.82,
     "pct": 1.0
    },
    "total_all": {
-    "w": 4,
+    "w": 9,
     "l": 2,
     "p": 0,
-    "units": 1.64,
-    "pct": 0.667
+    "units": 6.18,
+    "pct": 0.818
    },
    "total_edge": {
-    "w": 1,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "units": -0.09,
-    "pct": 0.5
+    "units": 1.73,
+    "pct": 0.75
    },
    "buckets": [
     {
      "bucket": "0-2",
      "spread": {
-      "w": 1,
-      "l": 3,
+      "w": 3,
+      "l": 4,
       "p": 0,
-      "units": -2.09,
-      "pct": 0.25
+      "units": -1.27,
+      "pct": 0.429
      },
      "total": {
-      "w": 0,
+      "w": 3,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 2.73,
+      "pct": 1.0
      }
     },
     {
      "bucket": "2-4",
      "spread": {
-      "w": 1,
+      "w": 2,
       "l": 0,
       "p": 0,
-      "units": 0.91,
+      "units": 1.82,
       "pct": 1.0
      },
      "total": {
@@ -71,18 +71,18 @@
     {
      "bucket": "4-6",
      "spread": {
-      "w": 1,
+      "w": 2,
       "l": 0,
       "p": 0,
-      "units": 0.91,
+      "units": 1.82,
       "pct": 1.0
      },
      "total": {
-      "w": 0,
+      "w": 2,
       "l": 1,
       "p": 0,
-      "units": -1.0,
-      "pct": 0.0
+      "units": 0.82,
+      "pct": 0.667
      }
     },
     {
@@ -123,35 +123,35 @@
    "curve": [
     {
      "date": "2027-01-01",
-     "spread": 0.91,
-     "total": -0.09
+     "spread": 1.82,
+     "total": 1.73
     }
    ],
    "pbuckets": [
     {
      "bucket": "<3",
      "spread": {
-      "w": 1,
-      "l": 3,
+      "w": 2,
+      "l": 4,
       "p": 0,
-      "units": -2.09,
-      "pct": 0.25
+      "units": -2.18,
+      "pct": 0.333
      },
      "total": {
-      "w": 0,
+      "w": 3,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 2.73,
+      "pct": 1.0
      }
     },
     {
      "bucket": "3-6",
      "spread": {
-      "w": 1,
+      "w": 3,
       "l": 0,
       "p": 0,
-      "units": 0.91,
+      "units": 2.73,
       "pct": 1.0
      },
      "total": {
@@ -172,11 +172,11 @@
       "pct": null
      },
      "total": {
-      "w": 1,
+      "w": 2,
       "l": 2,
       "p": 0,
-      "units": -1.09,
-      "pct": 0.333
+      "units": -0.18,
+      "pct": 0.5
      }
     },
     {
@@ -189,20 +189,20 @@
       "pct": null
      },
      "total": {
-      "w": 0,
+      "w": 1,
       "l": 0,
       "p": 0,
-      "units": 0.0,
-      "pct": null
+      "units": 0.91,
+      "pct": 1.0
      }
     },
     {
      "bucket": "12+",
      "spread": {
-      "w": 1,
+      "w": 2,
       "l": 0,
       "p": 0,
-      "units": 0.91,
+      "units": 1.82,
       "pct": 1.0
      },
      "total": {
@@ -215,37 +215,37 @@
     }
    ],
    "spread_pct": {
-    "w": 1,
+    "w": 2,
     "l": 0,
     "p": 0,
-    "units": 0.91,
+    "units": 1.82,
     "pct": 1.0
    },
    "total_pct": {
-    "w": 1,
+    "w": 3,
     "l": 1,
     "p": 0,
-    "units": -0.09,
-    "pct": 0.5
+    "units": 1.73,
+    "pct": 0.75
    },
    "cum": [
     {
      "date": "2027-01-01",
-     "sw": 1,
+     "sw": 2,
      "sl": 0,
-     "tw": 1,
+     "tw": 3,
      "tl": 1,
-     "asw": 3,
-     "asl": 3,
-     "atw": 4,
+     "asw": 7,
+     "asl": 4,
+     "atw": 9,
      "atl": 2
     }
    ],
-   "mae_margin": 7.05,
-   "mae_total": 5.3,
-   "bias_margin": -5.48,
-   "bias_total": -0.6,
-   "su": 1.0
+   "mae_margin": 6.38,
+   "mae_total": 5.54,
+   "bias_margin": -3.8,
+   "bias_total": 0.48,
+   "su": 0.909
   },
   "plays": [
    {
@@ -270,6 +270,36 @@
    },
    {
     "date": "2027-01-01",
+    "game": "UIC Flames @ Belmont Bruins",
+    "final": "66-78",
+    "kind": "Spread",
+    "pick": "Belmont Bruins +1.5",
+    "edge": 5.6,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2027-01-01",
+    "game": "Presbyterian Blue Hose @ Radford Highlanders",
+    "final": "69-77",
+    "kind": "Total",
+    "pick": "Over 139.5",
+    "edge": 5.3,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2027-01-01",
+    "game": "Iona Gaels @ Siena Saints",
+    "final": "71-84",
+    "kind": "Total",
+    "pick": "Under 162.5",
+    "edge": 4.8,
+    "result": "W",
+    "units": 0.91
+   },
+   {
+    "date": "2027-01-01",
     "game": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
     "final": "60-61",
     "kind": "Total",
@@ -280,6 +310,32 @@
    }
   ],
   "games": [
+   {
+    "away": "Drake Bulldogs",
+    "home": "Murray State Racers",
+    "final": "67-88",
+    "model_margin": 17.6,
+    "model_total": 153.8,
+    "line_spread": -16.5,
+    "line_total": 153.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -3.4,
+    "err_total": -1.2
+   },
+   {
+    "away": "Iona Gaels",
+    "home": "Siena Saints",
+    "final": "71-84",
+    "model_margin": 10.7,
+    "model_total": 157.7,
+    "line_spread": -8.5,
+    "line_total": 162.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -2.3,
+    "err_total": 2.7
+   },
    {
     "away": "Saint Peter's Peacocks",
     "home": "Quinnipiac Bobcats",
@@ -346,6 +402,19 @@
     "err_total": -1.8
    },
    {
+    "away": "Presbyterian Blue Hose",
+    "home": "Radford Highlanders",
+    "final": "69-77",
+    "model_margin": 3.2,
+    "model_total": 144.8,
+    "line_spread": -1.5,
+    "line_total": 139.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -4.8,
+    "err_total": -1.2
+   },
+   {
     "away": "Canisius Golden Griffins",
     "home": "Marist Red Foxes",
     "final": "54-82",
@@ -357,65 +426,91 @@
     "tot": "L",
     "err_margin": -13.1,
     "err_total": -8.4
+   },
+   {
+    "away": "Charleston Southern Buccaneers",
+    "home": "Longwood Lancers",
+    "final": "75-71",
+    "model_margin": 5.5,
+    "model_total": 162.3,
+    "line_spread": -4.5,
+    "line_total": 162.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 9.5,
+    "err_total": 16.3
+   },
+   {
+    "away": "UIC Flames",
+    "home": "Belmont Bruins",
+    "final": "66-78",
+    "model_margin": 4.1,
+    "model_total": 136.3,
+    "line_spread": 1.5,
+    "line_total": 134.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -7.9,
+    "err_total": -7.7
    }
   ]
  },
  "season": {
-  "games": 1893,
-  "with_lines": 1820,
+  "games": 1898,
+  "with_lines": 1825,
   "spread_all": {
-   "w": 887,
-   "l": 933,
+   "w": 891,
+   "l": 934,
    "p": 0,
-   "units": -126.64,
-   "pct": 0.487
+   "units": -124.0,
+   "pct": 0.488
   },
   "spread_edge": {
-   "w": 263,
+   "w": 264,
    "l": 311,
    "p": 0,
-   "units": -71.91,
-   "pct": 0.458
+   "units": -71.0,
+   "pct": 0.459
   },
   "total_all": {
-   "w": 895,
+   "w": 900,
    "l": 925,
    "p": 0,
-   "units": -111.36,
-   "pct": 0.492
+   "units": -106.82,
+   "pct": 0.493
   },
   "total_edge": {
-   "w": 284,
+   "w": 286,
    "l": 307,
    "p": 0,
-   "units": -48.82,
-   "pct": 0.481
+   "units": -47.0,
+   "pct": 0.482
   },
   "buckets": [
    {
     "bucket": "0-2",
     "spread": {
-     "w": 434,
-     "l": 461,
+     "w": 436,
+     "l": 462,
      "p": 0,
-     "units": -66.45,
-     "pct": 0.485
+     "units": -65.64,
+     "pct": 0.486
     },
     "total": {
-     "w": 338,
+     "w": 341,
      "l": 343,
      "p": 0,
-     "units": -35.73,
-     "pct": 0.496
+     "units": -33.0,
+     "pct": 0.499
     }
    },
    {
     "bucket": "2-4",
     "spread": {
-     "w": 311,
+     "w": 312,
      "l": 273,
      "p": 0,
-     "units": 9.73,
+     "units": 10.64,
      "pct": 0.533
     },
     "total": {
@@ -429,18 +524,18 @@
    {
     "bucket": "4-6",
     "spread": {
-     "w": 91,
+     "w": 92,
      "l": 142,
      "p": 0,
-     "units": -59.27,
-     "pct": 0.391
+     "units": -58.36,
+     "pct": 0.393
     },
     "total": {
-     "w": 155,
+     "w": 157,
      "l": 157,
      "p": 0,
-     "units": -16.09,
-     "pct": 0.497
+     "units": -14.27,
+     "pct": 0.5
     }
    },
    {
@@ -706,36 +801,36 @@
    },
    {
     "date": "2027-01-01",
-    "spread": -71.91,
-    "total": -48.82
+    "spread": -71.0,
+    "total": -47.0
    }
   ],
   "pbuckets": [
    {
     "bucket": "<3",
     "spread": {
-     "w": 398,
-     "l": 422,
+     "w": 399,
+     "l": 423,
      "p": 0,
-     "units": -60.18,
+     "units": -60.27,
      "pct": 0.485
     },
     "total": {
-     "w": 402,
+     "w": 405,
      "l": 404,
      "p": 0,
-     "units": -38.55,
-     "pct": 0.499
+     "units": -35.82,
+     "pct": 0.501
     }
    },
    {
     "bucket": "3-6",
     "spread": {
-     "w": 197,
+     "w": 199,
      "l": 177,
      "p": 0,
-     "units": 2.09,
-     "pct": 0.527
+     "units": 3.91,
+     "pct": 0.529
     },
     "total": {
      "w": 171,
@@ -755,11 +850,11 @@
      "pct": 0.525
     },
     "total": {
-     "w": 123,
+     "w": 124,
      "l": 119,
      "p": 0,
-     "units": -7.18,
-     "pct": 0.508
+     "units": -6.27,
+     "pct": 0.51
     }
    },
    {
@@ -772,21 +867,21 @@
      "pct": 0.42
     },
     "total": {
-     "w": 99,
+     "w": 100,
      "l": 101,
      "p": 0,
-     "units": -11.0,
-     "pct": 0.495
+     "units": -10.09,
+     "pct": 0.498
     }
    },
    {
     "bucket": "12+",
     "spread": {
-     "w": 89,
+     "w": 90,
      "l": 114,
      "p": 0,
-     "units": -33.09,
-     "pct": 0.438
+     "units": -32.18,
+     "pct": 0.441
     },
     "total": {
      "w": 100,
@@ -798,18 +893,18 @@
    }
   ],
   "spread_pct": {
-   "w": 253,
+   "w": 254,
    "l": 293,
    "p": 0,
-   "units": -63.0,
-   "pct": 0.463
+   "units": -62.09,
+   "pct": 0.464
   },
   "total_pct": {
-   "w": 271,
+   "w": 273,
    "l": 289,
    "p": 0,
-   "units": -42.64,
-   "pct": 0.484
+   "units": -40.82,
+   "pct": 0.486
   },
   "cum": [
    {
@@ -1309,20 +1404,20 @@
    },
    {
     "date": "2027-01-01",
-    "sw": 263,
+    "sw": 264,
     "sl": 311,
-    "tw": 284,
+    "tw": 286,
     "tl": 307,
-    "asw": 887,
-    "asl": 933,
-    "atw": 895,
+    "asw": 891,
+    "asl": 934,
+    "atw": 900,
     "atl": 925
    }
   ],
-  "mae_margin": 10.27,
-  "mae_total": 13.82,
+  "mae_margin": 10.26,
+  "mae_total": 13.8,
   "bias_margin": -0.45,
-  "bias_total": 0.41,
+  "bias_total": 0.42,
   "su": 0.75
  },
  "parlays": {
@@ -1689,20 +1784,22 @@
      "pnl": 2.64,
      "legs": [
       "Winthrop Eagles -5.5 W",
-      "Over 153.5 (Niagara/Sacred) W"
+      "Belmont Bruins +1.5 W"
      ]
     },
     "lotto": {
-     "k": 6,
+     "k": 8,
      "result": "L",
      "pnl": -0.25,
      "legs": [
       "Winthrop Eagles -5.5 W",
+      "Belmont Bruins +1.5 W",
       "Over 153.5 (Niagara/Sacred) W",
+      "Over 139.5 (Presbyterian/Radford) W",
+      "Under 162.5 (Iona/Siena) W",
       "Over 130.5 (Saint/Quinnipiac) L",
       "Under 131.5 (Canisius/Marist) L",
-      "Under 144.5 (UNC/South) W",
-      "Over 133.5 (Merrimack/Manhattan) W"
+      "Under 144.5 (UNC/South) W"
      ]
     }
    }
@@ -1778,11 +1875,11 @@
   },
   {
    "week": "2026-12-28",
-   "n": 156,
-   "model_m": 9.2,
-   "market_m": 8.82,
-   "model_t": 13.15,
-   "market_t": 12.69
+   "n": 161,
+   "model_m": 9.09,
+   "market_m": 8.78,
+   "model_t": 12.93,
+   "market_t": 12.56
   }
  ],
  "model_only": {
@@ -2071,29 +2168,29 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 1701,
+  "n_games": 1705,
   "spread": {
-   "n": 521,
+   "n": 522,
    "avg": 0.56,
-   "beat": 0.428,
+   "beat": 0.427,
    "lost": 0.184,
    "at_open": {
-    "w": 265,
+    "w": 266,
     "l": 256,
-    "pct": 0.509,
-    "units": -15.09
+    "pct": 0.51,
+    "units": -14.18
    }
   },
   "total": {
-   "n": 518,
-   "avg": 0.35,
-   "beat": 0.419,
+   "n": 519,
+   "avg": 0.34,
+   "beat": 0.418,
    "lost": 0.295,
    "at_open": {
-    "w": 263,
+    "w": 264,
     "l": 255,
-    "pct": 0.508,
-    "units": -15.91
+    "pct": 0.509,
+    "units": -15.0
    }
   },
   "spread_split": {
@@ -2107,12 +2204,12 @@
     }
    },
    "no move": {
-    "n": 202,
+    "n": 203,
     "rec": {
-     "w": 99,
+     "w": 100,
      "l": 103,
-     "pct": 0.49,
-     "units": -13.0
+     "pct": 0.493,
+     "units": -12.09
     }
    },
    "market moved against us": {
@@ -2136,12 +2233,12 @@
     }
    },
    "no move": {
-    "n": 148,
+    "n": 149,
     "rec": {
-     "w": 72,
+     "w": 73,
      "l": 76,
-     "pct": 0.486,
-     "units": -10.55
+     "pct": 0.49,
+     "units": -9.64
     }
    },
    "market moved against us": {
@@ -2171,20 +2268,20 @@
    "z": 0.0
   },
   "moves_total": {
-   "n": 509,
+   "n": 510,
    "follow": {
     "w": 250,
-    "l": 259,
-    "pct": 0.491,
-    "units": -31.73
+    "l": 260,
+    "pct": 0.49,
+    "units": -32.73
    },
    "fade": {
-    "w": 259,
+    "w": 260,
     "l": 250,
-    "pct": 0.509,
-    "units": -14.55
+    "pct": 0.51,
+    "units": -13.64
    },
-   "z": -0.4
+   "z": -0.44
   },
   "verdict": "Large line moves show no reliable tendency to continue or revert yet (sample too small).",
   "note": "Open = first line the job saw, close = last one before tip (3 snapshots a day, so approximate). CLV above 0 means the market later moved our way. Free feeds carry no ticket/handle percentages, so the public side cannot be identified directly; this tests whether line moves themselves continue or revert."
