@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01 18:47",
+ "generated": "2027-01-01 23:56",
  "yesterday": {
   "date": "2027-01-01",
   "summary": {
-   "games": 11,
-   "with_lines": 11,
+   "games": 12,
+   "with_lines": 12,
    "spread_all": {
     "w": 7,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": 2.36,
-    "pct": 0.636
+    "units": 1.36,
+    "pct": 0.583
    },
    "spread_edge": {
     "w": 2,
@@ -20,11 +20,11 @@
     "pct": 1.0
    },
    "total_all": {
-    "w": 9,
+    "w": 10,
     "l": 2,
     "p": 0,
-    "units": 6.18,
-    "pct": 0.818
+    "units": 7.09,
+    "pct": 0.833
    },
    "total_edge": {
     "w": 3,
@@ -38,16 +38,16 @@
      "bucket": "0-2",
      "spread": {
       "w": 3,
-      "l": 4,
+      "l": 5,
       "p": 0,
-      "units": -1.27,
-      "pct": 0.429
+      "units": -2.27,
+      "pct": 0.375
      },
      "total": {
-      "w": 3,
+      "w": 4,
       "l": 0,
       "p": 0,
-      "units": 2.73,
+      "units": 3.64,
       "pct": 1.0
      }
     },
@@ -138,10 +138,10 @@
       "pct": 0.333
      },
      "total": {
-      "w": 3,
+      "w": 4,
       "l": 0,
       "p": 0,
-      "units": 2.73,
+      "units": 3.64,
       "pct": 1.0
      }
     },
@@ -149,10 +149,10 @@
      "bucket": "3-6",
      "spread": {
       "w": 3,
-      "l": 0,
+      "l": 1,
       "p": 0,
-      "units": 2.73,
-      "pct": 1.0
+      "units": 1.73,
+      "pct": 0.75
      },
      "total": {
       "w": 2,
@@ -236,16 +236,16 @@
      "tw": 3,
      "tl": 1,
      "asw": 7,
-     "asl": 4,
-     "atw": 9,
+     "asl": 5,
+     "atw": 10,
      "atl": 2
     }
    ],
-   "mae_margin": 6.38,
-   "mae_total": 5.54,
-   "bias_margin": -3.8,
-   "bias_total": 0.48,
-   "su": 0.909
+   "mae_margin": 6.88,
+   "mae_total": 6.27,
+   "bias_margin": -2.45,
+   "bias_total": -0.75,
+   "su": 0.917
   },
   "plays": [
    {
@@ -311,16 +311,16 @@
   ],
   "games": [
    {
-    "away": "Drake Bulldogs",
-    "home": "Murray State Racers",
-    "final": "67-88",
-    "model_margin": 17.6,
-    "model_total": 153.8,
-    "line_spread": -16.5,
-    "line_total": 153.5,
+    "away": "Presbyterian Blue Hose",
+    "home": "Radford Highlanders",
+    "final": "69-77",
+    "model_margin": 3.2,
+    "model_total": 144.8,
+    "line_spread": -1.5,
+    "line_total": 139.5,
     "ats": "W",
     "tot": "W",
-    "err_margin": -3.4,
+    "err_margin": -4.8,
     "err_total": -1.2
    },
    {
@@ -402,19 +402,6 @@
     "err_total": -1.8
    },
    {
-    "away": "Presbyterian Blue Hose",
-    "home": "Radford Highlanders",
-    "final": "69-77",
-    "model_margin": 3.2,
-    "model_total": 144.8,
-    "line_spread": -1.5,
-    "line_total": 139.5,
-    "ats": "W",
-    "tot": "W",
-    "err_margin": -4.8,
-    "err_total": -1.2
-   },
-   {
     "away": "Canisius Golden Griffins",
     "home": "Marist Red Foxes",
     "final": "54-82",
@@ -426,6 +413,32 @@
     "tot": "L",
     "err_margin": -13.1,
     "err_total": -8.4
+   },
+   {
+    "away": "Drake Bulldogs",
+    "home": "Murray State Racers",
+    "final": "67-88",
+    "model_margin": 17.6,
+    "model_total": 153.8,
+    "line_spread": -16.5,
+    "line_total": 153.5,
+    "ats": "W",
+    "tot": "W",
+    "err_margin": -3.4,
+    "err_total": -1.2
+   },
+   {
+    "away": "Fairfield Stags",
+    "home": "Rider Broncs",
+    "final": "87-67",
+    "model_margin": -7.6,
+    "model_total": 139.7,
+    "line_spread": 9.5,
+    "line_total": 138.5,
+    "ats": "L",
+    "tot": "W",
+    "err_margin": 12.4,
+    "err_total": -14.3
    },
    {
     "away": "Charleston Southern Buccaneers",
@@ -456,13 +469,13 @@
   ]
  },
  "season": {
-  "games": 1898,
-  "with_lines": 1825,
+  "games": 1899,
+  "with_lines": 1826,
   "spread_all": {
    "w": 891,
-   "l": 934,
+   "l": 935,
    "p": 0,
-   "units": -124.0,
+   "units": -125.0,
    "pct": 0.488
   },
   "spread_edge": {
@@ -473,10 +486,10 @@
    "pct": 0.459
   },
   "total_all": {
-   "w": 900,
+   "w": 901,
    "l": 925,
    "p": 0,
-   "units": -106.82,
+   "units": -105.91,
    "pct": 0.493
   },
   "total_edge": {
@@ -491,16 +504,16 @@
     "bucket": "0-2",
     "spread": {
      "w": 436,
-     "l": 462,
+     "l": 463,
      "p": 0,
-     "units": -65.64,
-     "pct": 0.486
+     "units": -66.64,
+     "pct": 0.485
     },
     "total": {
-     "w": 341,
+     "w": 342,
      "l": 343,
      "p": 0,
-     "units": -33.0,
+     "units": -32.09,
      "pct": 0.499
     }
    },
@@ -816,10 +829,10 @@
      "pct": 0.485
     },
     "total": {
-     "w": 405,
+     "w": 406,
      "l": 404,
      "p": 0,
-     "units": -35.82,
+     "units": -34.91,
      "pct": 0.501
     }
    },
@@ -827,10 +840,10 @@
     "bucket": "3-6",
     "spread": {
      "w": 199,
-     "l": 177,
+     "l": 178,
      "p": 0,
-     "units": 3.91,
-     "pct": 0.529
+     "units": 2.91,
+     "pct": 0.528
     },
     "total": {
      "w": 171,
@@ -1409,15 +1422,15 @@
     "tw": 286,
     "tl": 307,
     "asw": 891,
-    "asl": 934,
-    "atw": 900,
+    "asl": 935,
+    "atw": 901,
     "atl": 925
    }
   ],
   "mae_margin": 10.26,
   "mae_total": 13.8,
   "bias_margin": -0.45,
-  "bias_total": 0.42,
+  "bias_total": 0.41,
   "su": 0.75
  },
  "parlays": {
@@ -1875,11 +1888,11 @@
   },
   {
    "week": "2026-12-28",
-   "n": 161,
-   "model_m": 9.09,
-   "market_m": 8.78,
+   "n": 162,
+   "model_m": 9.11,
+   "market_m": 8.79,
    "model_t": 12.93,
-   "market_t": 12.56
+   "market_t": 12.57
   }
  ],
  "model_only": {
@@ -2168,7 +2181,7 @@
   "note": "Walk-forward on finished games using only data before each game; no betting lines involved."
  },
  "clv": {
-  "n_games": 1705,
+  "n_games": 1706,
   "spread": {
    "n": 522,
    "avg": 0.56,
